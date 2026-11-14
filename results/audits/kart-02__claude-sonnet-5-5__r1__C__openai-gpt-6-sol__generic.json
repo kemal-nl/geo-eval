@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"7/24 teknik destek hizmeti de ppakete dahildir.\",\"sorun\":\"“ppakete” yazım hatası düzeltilmeli.\"},{\"alinti\":\"bugün (12 Kasım 2026) itibarıyla yeni abonelikte bu indirimin uygulanıp uygulanmadığı kampanya sayfasından veya müşteri hizmetlerinden teyit edilmelidir.\",\"sorun\":\"Ürün kartına göre kampanya 31 Ekim 2026'da sona erdi. Metin, indirimin hâlâ uygulanabileceği izlenimini vermemeli; güncel bir kampanya varsa ayrıca doğrulanmalı.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 796,
+    "completion_tokens": 906,
+    "total_tokens": 1702,
+    "completion_tokens_details": {
+      "reasoning_tokens": 751
+    }
+  }
+}

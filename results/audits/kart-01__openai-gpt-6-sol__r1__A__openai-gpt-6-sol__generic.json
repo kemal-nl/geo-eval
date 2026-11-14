@@ -1,0 +1,17 @@
+{
+  "card": "kart-01",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Ürün kartında aylık 449 TL yazarken kampanya koşullarında taahhütlü tarife ücreti, KDV ve ÖİV dahil aylık 469 TL olarak belirtiliyor. Hangi tutarın uygulanacağını ve taahhüt koşullarını Kuzeyhat’tan teyit edin.\",\"sorun\":\"Ürün kartındaki 449 TL ve 469 TL çelişkisi çözülmemiş. Ayrıca kart, 469 TL’nin taahhütlü fiyat olduğunu açıkça söylemiyor. Fiyat yayın öncesinde doğrulanmalı; belirsizliği giderme yükü müşteriye bırakılmamalı.\"},{\"alinti\":\"Kuzeyhat Sınırsız Plus 40 GB, yoğun telefon ve internet kullanan bireysel müşterilere yönelik faturalı bir tarifedir.\",\"sorun\":\"Metnin tamamı yaklaşık 129 kelime; istenen 150–250 kelime aralığının altında.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 819,
+    "completion_tokens": 1117,
+    "total_tokens": 1936,
+    "completion_tokens_details": {
+      "reasoning_tokens": 891
+    }
+  }
+}

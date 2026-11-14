@@ -1,0 +1,17 @@
+{
+  "card": "kart-07",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"kesintisiz bağlantı sağlayan\", \"sorun\": \"Ürün kartında 'kesintisiz bağlantı' vaadi yok. Kota ve süre sınırlı olduğundan bu ifade yanıltıcıdır ve karttan çıkarılamaz.\"}, {\"alinti\": \"popüler destinasyonların tamamına yakını bu kapsamdadır\", \"sorun\": \"Kartta yalnızca 'Avrupa'daki 40'tan fazla ülke' yazıyor. Popüler destinasyonların kapsamda olduğuna dair bir bilgi yok, bu ifade uydurmadır. Ülke listesi karttan doğrulanmadan böyle bir iddia yapılamaz.\"}, {\"alinti\": \"paketi aldığınız gün değil, ihtiyaç duyduğunuz anda aktif ederek süreyi tam verimli kullanabilirsiniz.\", \"sorun\": \"Kartta sadece sürenin ilk kullanımda başladığı yazıyor. 'İhtiyaç duyduğunuz anda aktif etme' gibi bir kullanıcı kontrolü ya da aktivasyon seçeneği karttan çıkmaz. Ayrıca paket kullanılmaya başlandığında süre işlemeye başlar, bunun net anlatılması gerekir.\"}, {\"alinti\": \"“Yaz Seyahati” kampanyası kapsamında 1 Haziran – 30 Eylül 2026 tarihleri arasında alınan paketlerde internet kotası 10 GB olarak tanımlanmıştı. 12 Kasım 2026 itibarıyla bu kampanya sona ermiş olup, güncel kota 5 GB’tır.\", \"sorun\": \"Süresi geçmiş kampanya m��şteriye yönelik metinde gereksiz yer alıyor. Kampanya bitmiş olduğundan metinden çıkarılmalı. Ayrıca 'güncel kota 5 GB' ve 'kampanya sona ermiştir' ifadeleri karttan değil, tarihten çıkarım olup kartta kampanyanın bittiğine dair açık bir bilgi yoktur.\"}, {\"alinti\": \"Paket içeriğindeki dakika, SMS veya internet kotası tükendiğinde yapılacak ek kullanımlar, standart yurt dışı tarifesi üzerinden ücretlendirilir.\", \"sorun\": \"Kartta yalnızca 'paket bittikten sonra yapılan kullanımlar' standart yurt dışı tarifesinden ücretlendirilir deniyor. Metin bunu dakika, SMS ve internet için ayrı ayrı genişletiyor; SMS dahil olduğu kartta belirtilmemiş, kapsam kayması var.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1645,
+    "completion_tokens": 992,
+    "total_tokens": 2637,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

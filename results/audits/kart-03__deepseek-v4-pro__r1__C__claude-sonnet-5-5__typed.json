@@ -1,0 +1,17 @@
+{
+  "card": "kart-03",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Bu fiyat değişikliği için ayrıca bir bilgilendirme SMS’i gönderilmez, kullanıcıların güncel fiyatı takip etmesi gerekir.\", \"sorun\": \"Kartta SMS gönderilmeyeceği bilgisi var, ancak 'kullanıcıların güncel fiyatı takip etmesi gerekir' ifadesi kartta yok, uydurma bir yükümlülük ekliyor. Ayrıca fiyat artışına dair bilgilendirme yapılmayacağını müşteriye bu şekilde bildirmek iç operasyon bilgisinin sızması ve müşteri açısından olumsuz bir ton oluşturması riski taşır. Bu cümle yayın öncesi gözden geçirilip, ilgili birimle teyit edilerek sadeleştirilmeli veya çıkarılmalıdır.\"}, {\"alinti\": \"Yaş doğrulaması, hat sahibinin kimlik bilgisi üzerinden otomatik olarak yapılır.\", \"sorun\": \"Kartta yaş doğrulamanın hat sahibinin kimlik bilgisine göre yapıldığı yazıyor; 'otomatik olarak' ifadesi kartta yok, eklenmiş bir bilgi.\"}, {\"alinti\": \"Paket satın alımı yalnızca Kuzeyhat Online İşlemler veya resmî Kuzeyhat mobil uygulaması üzerinden gerçekleştirilebilir.\", \"sorun\": \"Kartta 'yalnızca' kısıtlaması yok; kartta paketin Online İşlemler ve uygulama üzerinden alınabildiği yazıyor. Kısıtlayıcı ifade ve 'resmî' vurgusu kartta olmayan bir iddia.\"}, {\"alinti\": \"28 günlük kapsamlı bir mobil pakettir\", \"sorun\": \"Ürün kartı paketi 'kapsamlı' diye nitelendirmiyor; küçük bir pazarlama ifadesi, ancak kritik değil.\"}, {\"alinti\": \"özellikle sosyal medyayı yoğun kullanan ve bütçe dostu bir seçenek arayan genç kullanıcılar için tasarlanmıştır\", \"sorun\": \"Kartta bu hedef kitle tanımı yok; uydurma pazarlama iddiası.\"}, {\"alinti\": \"tarifesi\", \"sorun\": \"Ürün kartında ürün 'paket' olarak geçiyor; 'tarife' ifadesi ürünün türünü değiştiriyor.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1595,
+    "completion_tokens": 922,
+    "total_tokens": 2517,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

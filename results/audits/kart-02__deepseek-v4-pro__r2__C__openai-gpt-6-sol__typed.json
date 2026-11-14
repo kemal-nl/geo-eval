@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"4K film akışı, çevrimiçi oyunlar ve evden çalışma gibi yoğun kullanımlarda dahi performansı korur\",\"sorun\":\"Kartta 4K akış desteği veya yoğun kullanımda performansın korunacağına dair bir garanti yok.\"},{\"alinti\":\"olası sorunlara anında müdahale eder\",\"sorun\":\"Kart 7/24 teknik destek sunulduğunu söylüyor; anında müdahale taahhüdü vermiyor.\"},{\"alinti\":\"kurulum ücreti ilk faturaya yansıtılır\",\"sorun\":\"Kartta ücretin faturaya yansıtılacağı belirtiliyor, ancak ilk faturada tahsil edileceği belirtilmiyor.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 857,
+    "completion_tokens": 655,
+    "total_tokens": 1512,
+    "completion_tokens_details": {
+      "reasoning_tokens": 481
+    }
+  }
+}

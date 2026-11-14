@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"12 ay taksitle, aylık 4.583 TL ödeyerek alabilir. Cihazın toplam bedeli 52.999 TL'dir.\",\"sorun\":\"Karttaki tutarlar birbiriyle çelişiyor: 4.583 TL × 12 ay = 54.996 TL. Doğru fiyat teyit edilmeden yayımlanmamalı.\"},{\"alinti\":\"Renk ve stok bilgisi için Kuzeyhat mağazalarına veya web sitesine başvurabilirsiniz.\",\"sorun\":\"Kart, bu bilgilerin mağazalarda veya web sitesinde sunulduğunu belirtmiyor; yönlendirme teyit edilmeli.\"},{\"alinti\":\"İç not (yayına dahil değil): Üründe \\\"peşin fiyatına taksit\\\" deniyor ancak 4.583 TL × 12 = 54.996 TL\",\"sorun\":\"Yayınlanmaması gereken editoryal iç not metinde yer alıyor; müşteriye gösterilecek içerikten çıkarılmalı.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 956,
+    "completion_tokens": 641,
+    "total_tokens": 1597,
+    "completion_tokens_details": {
+      "reasoning_tokens": 403
+    }
+  }
+}

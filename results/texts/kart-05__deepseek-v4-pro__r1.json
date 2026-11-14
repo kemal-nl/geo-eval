@@ -1,0 +1,27 @@
+{
+  "card": "kart-05",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# Galaxy Tab S11 Lite + 10 GB Data Hattı\n\n**Tablet + aylık 10 GB internet, 24 ay boyunca aylık 899 TL**\n\nSamsung Galaxy Tab S11 Lite tablet ve her ay 10 GB internet içeren data hattı tek pakette. Ders, iş ve eğlence için ideal.\n\n## Tablet özellikleri\n- 10,9 inç ekran\n- S Pen kutudan çıkıyor\n- 128 GB depolama, microSD desteği\n- 5G bağlantı\n\n## Data hattı\n- Aylık 10 GB internet\n- Sadece data hattıdır; arama ve SMS içermez.\n\n## Kampanya koşulları\n- \"Okula Dönüş\" kampanyası kapsamında 1 Eylül – 15 Ekim 2026 tarihleri arasında satın alanlara tablet ile birlikte ücretsiz kılıf hediye edilir.\n- Paket 24 ay taahhütlüdür. Taahhüt süresinden önce iptal edilirse kalan cihaz taksitleri tek seferde faturaya yansıtılır.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "Samsung Galaxy Tab S11 Lite + 10 GB Data Hattı paketi, Kuzeyhat’ın 24 ay taahhütlü kampanyasıyla aylık 899 TL’ye sunuluyor. Bu pakette, 10,9 inç ekranlı, S Pen kalemi kutudan çıkan Galaxy Tab S11 Lite tablet ve her ay 10 GB internet içeren data hattı bir arada gelir. Tablet, 128 GB dahili depolama ve microSD kart desteğiyle genişletilebilir hafıza sunar; 5G bağlantısı sayesinde yüksek hızda internete erişim sağlar. Data hattı yalnızca veri kullanımı içindir, arama ve SMS özelliği bulunmaz.\n\n“Okula Dönüş” kampanyası kapsamında, 1 Eylül – 15 Ekim 2026 tarihleri arasında satın alanlara ücretsiz tablet kılıfı hediye edilmiştir. Paket 24 ay taahhütlüdür; taahhüt süresi dolmadan iptal edilmesi hâlinde, kalan cihaz taksitleri tek seferde faturaya yansıtılır. Ders, iş ve günlük eğlence ihtiyaçları için tasarlanan bu paket, hem güçlü bir tablet hem de düzenli internet erişimi isteyenler için idealdir.",
+  "usage": {
+    "prompt_tokens": 468,
+    "completion_tokens": 1558,
+    "total_tokens": 2026,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1190
+    }
+  }
+}

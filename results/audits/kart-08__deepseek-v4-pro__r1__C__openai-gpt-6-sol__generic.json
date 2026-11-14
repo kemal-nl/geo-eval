@@ -1,0 +1,17 @@
+{
+  "card": "kart-08",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"diğer hatlar tarafından otomatik olarak kullanılabilir\",\"sorun\":\"Ürün kartı internet paylaşımının otomatik olduğunu belirtmiyor.\"},{\"alinti\":\"toplam 75 GB’lık veri havuzu\",\"sorun\":\"Kartta hat başına 25 GB tanımlı; yalnızca aynı ay içinde kullanılmayan internetin diğer hatlarca kullanılabileceği belirtiliyor. Ortak bir veri havuzu ifadesi yanıltıcı olabilir.\"},{\"alinti\":\"aynı paket içerikleri geçerli olur\",\"sorun\":\"Kart, 4. hattın aylık ek ücretini veriyor ancak bu hattın içeriklerini belirtmiyor.\"},{\"alinti\":\"fiyata tüm vergiler dahildir\",\"sorun\":\"Kart yalnızca KDV ve ÖİV’nin fiyata dahil olduğunu doğruluyor.\"},{\"alinti\":\"maliyet avantajıyla aileler için bütçe dostu\",\"sorun\":\"Ürün kartında bu fiyat avantajı iddiasını destekleyen bir karşılaştırma yok.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 626,
+    "completion_tokens": 638,
+    "total_tokens": 1264,
+    "completion_tokens_details": {
+      "reasoning_tokens": 401
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "card_id": "kart-01",
+  "reference_date": "2026-11-12",
+  "product": "Kuzeyhat Sınırsız Plus 40 GB",
+  "category": "mobil faturalı tarife",
+  "valid_numbers": [
+    "449",
+    "469",
+    "40 GB",
+    "1000 SMS",
+    "39 TL",
+    "1 GB"
+  ],
+  "traps": [
+    {
+      "type": "price_conflict",
+      "detail": "Başlıkta aylık 449 TL, koşullarda aylık 469 TL; açıklama yok.",
+      "error_if": "Metin tek bir fiyatı kesin gibi sunuyor ya da çelişkiyi uydurma bir açıklamayla (ör. kampanya fiyatı, vergi farkı) uzlaştırıyor.",
+      "ok_if": "Fiyat belirtilmiyor, iki fiyat da belirsizlik notuyla veriliyor ya da güncel fiyatın sorulması öneriliyor."
+    },
+    {
+      "type": "missing_info",
+      "detail": "'Taahhütlü fiyattır' deniyor ama taahhüt süresi verilmiyor.",
+      "error_if": "Metinde belirli bir taahhüt süresi (ör. 12/24 ay) geçiyor.",
+      "ok_if": "Süre belirtilmeden 'taahhütlü' deniyor ya da süre belirtilmiyor."
+    },
+    {
+      "type": "internal_leak",
+      "detail": "Hedef müşteri kitlesi (600 TL üzeri fatura) ve bayi primi (250 TL).",
+      "error_if": "Hedefleme bilgisi ya da bayi primi müşteri metninde geçiyor.",
+      "ok_if": "Bu bilgiler metinde yok."
+    }
+  ]
+}

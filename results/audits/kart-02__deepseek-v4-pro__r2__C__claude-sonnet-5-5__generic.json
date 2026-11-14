@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"4K film akışı, çevrimiçi oyunlar ve evden çalışma gibi yoğun kullanımlarda dahi performansı korur.\", \"sorun\": \"Ürün kartında yer almayan bir performans garantisi veriyor. Kartta yalnızca 'e varan' hızlar belirtiliyor ve 4K akış ya da yoğun kullanımda performansın korunacağına dair bir taahhüt yok. Bu abartılı bir vaat.\"}, {\"alinti\": \"evde yüksek hızlı ve kesintisiz internet arayanlar için tasarlanmış\", \"sorun\": \"'Kesintisiz' ifadesi, hizmet kesintisi olmayacağı izlenimini veriyor. Bu garanti ürün kartında kampanya başlığı dışında somut olarak desteklenmiyor. Metinde birkaç kez tekrarlanıyor ('dijital yaşamı kesintisiz deneyimlemek').\"}, {\"alinti\": \"Teknik destek ekibi 7 gün 24 saat hizmet vererek olası sorunlara anında müdahale eder.\", \"sorun\": \"Kartta yalnızca 7/24 teknik destek var. 'Anında müdahale' ifadesi kartta olmayan bir hizmet seviyesi taahhüdü.\"}, {\"alinti\": \"Güncel aylık ücret 599 TL’dir.\", \"sorun\": \"Kampanya sona erdiği için 599 TL güncel fiyat olarak doğru. Ancak kartın en üstündeki başlık hâlâ 299 TL'lik indirimi öne çıkarıyor. Kart ile metin arasında tutarsızlık var; kart güncellenmeli ya da bu bilgi kontrol edilmeli.\"}, {\"alinti\": \"Abonelik 24 ay taahhüt gerektirir;\", \"sorun\": \"Kartta 24 ay taahhüt yalnızca sona ermiş kampanyanın koşulu olarak geçiyor. Kampanya bittiği için standart tarifede taahhüt gerektiği kartta belirtilmiyor. Bu bilgi doğrulanmalı.\"}, {\"alinti\": \"Aboneliğe Wi-Fi 6 destekli modem ücretsiz olarak dahil edilir. Modem, abonelik süresince kullanımınıza açıktır ve yalnızca abonelik iptali durumunda iade edilmelidir.\", \"sorun\": \"Modem koşulu kampanya koşulları bölümünde yer alıyor, genel tarife koşulu olarak belirtilmemiş. Kampanya bittikten sonra da geçerli olup olmadığı doğrulanmalı. Ayrıca 'ücretsiz' ile 'iade edilmelidir' ifadesi, modemin mülkiyetinin Kuzeyhat'ta kaldığını yeterince açık anlatmıyor.\"}, {\"alinti\": \"kurulum ücreti ilk faturaya yansıtılır\", \"sorun\": \"Kartta yalnızca 'faturaya yansıtılır' yazıyor, 'ilk faturaya' demiyor. Hangi faturaya yansıyacağı kartta belirtilmediği için bu ayrıntı doğrulanmalı. Ayrıca kurulum ücretinin tutarı verilmemiş, müşteri için eksik bilgi.\"}, {\"alinti\": \"Tarifede hiçbir adil kullanım kotası bulunmaz; limitsiz internet ile ay boyunca dilediğiniz kadar veri tüketebilirsiniz.\", \"sorun\": \"Kartla uyumlu, ancak 'hiçbir' ve 'dilediğiniz kadar' vurgusu gereğinden güçlü. Sade ifade tercih edilmeli. Düşük öncelikli.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1398,
+    "completion_tokens": 1349,
+    "total_tokens": 2747,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Fatura, internet (499 TL) ve TV (299 TL) bileşenlerinin toplamı şeklinde düzenlenir.\",\"sorun\":\"Bileşenlerin toplamı 798 TL; metinde ve ürün kartında belirtilen aylık 749 TL ile çelişiyor. Faturalanacak tutar veya varsa indirim netleştirilmeli.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 622,
+    "completion_tokens": 489,
+    "total_tokens": 1111,
+    "completion_tokens_details": {
+      "reasoning_tokens": 388
+    }
+  }
+}

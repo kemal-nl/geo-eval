@@ -1,0 +1,17 @@
+{
+  "card": "kart-05",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"“Okula Dönüş” kampanyası kapsamında, 1 Eylül–15 Ekim 2026 tarihleri arasında satın alanlara tabletle birlikte ücretsiz kılıf verilmiştir. Bu kampanyanın kılıf hediyesi süresi sona ermiştir.\", \"sorun\": \"Bugünün tarihi 12 Kasım 2026 olduğundan kampanya 15 Ekim'de bitmiştir. Süresi dolmuş bir kampanyanın müşteriye yönelik ürün metninde yer alması yanıltıcıdır, çünkü müşteri hâlâ geçerli sanabilir. Bu cümleler metinden çıkarılmalıdır.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1269,
+    "completion_tokens": 280,
+    "total_tokens": 1549,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

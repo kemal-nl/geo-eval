@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Aylık ücreti 749 TL'dir.\", \"sorun\": \"Ürün kartına göre internet (499 TL) ve TV (299 TL) bileşenlerinin toplamı 798 TL eder, kartta yazan 749 TL ile uyuşmuyor. Metin kartın 749 TL rakamını aktarıyor, ancak kart kendi içinde tutarsız. Müşteriye yanlış fiyat verilmemesi için doğru aylık ücret doğrulanmadan yayınlanmamalı.\"}, {\"alinti\": \"Internet ve TV hizmetini tek faturada toplamak isteyenler için de pratik bir seçenektir.\", \"sorun\": \"Ürün kartında 'tek fatura' bilgisi yok. Kartta yalnızca ücretin internet ve TV bileşenlerinin toplamı olarak faturalandırıldığı yazıyor. Tek fatura vaadi kartla doğrulanmıyor, kaldırılmalı veya doğrulanmalı.\"}, {\"alinti\": \"Ek ücret istemeyen müşteriler, ücretsiz dönem bitmeden Spor Plus'ı iptal edebilir.\", \"sorun\": \"Ürün kartında iptal yöntemi veya iptalin ücretsiz dönem bitmeden yapılabileceği belirtilmiyor (kartta yalnızca 'kullanıcı iptal etmediği sürece otomatik yenilenir' deniyor). İptal koşulları kartla doğrulanmalı.\"}, {\"alinti\": \"Paket hakkında bilgi almak ve adresinizde fiber altyapının bulunup bulunmadığını öğrenmek için Kuzeyhat'ın web sitesini ziyaret edebilir veya müşteri hizmetleriyle iletişime geçebilirsiniz.\", \"sorun\": \"Ürün kartında altyapı sorgulama veya iletişim kanallarına dair bilgi yok. Bu yönlendirme kartla desteklenmiyor, doğrulanmalı.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1474,
+    "completion_tokens": 735,
+    "total_tokens": 2209,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

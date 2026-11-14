@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"toplam cihaz bedeli 52.999 TL olan iPhone 17 Pro Mini, aylık 4.583 TL’lik 12 eşit taksitle alınabiliyor\",\"sorun\":\"Ürün kartındaki tutarlar birbiriyle çelişiyor: 12 × 4.583 TL = 54.996 TL; belirtilen toplam bedelden 1.997 TL fazla. Fiyatlar netleşmeden bu ifade ve «peşin fiyatına» iddiası yayımlanmamalı.\"},{\"alinti\":\"A19 Pro çip yüksek performans ve enerji verimliliği vadediyor\",\"sorun\":\"Enerji verimliliği vaadi ürün kartında yer almıyor.\"},{\"alinti\":\"48 MP üçlü kamera sistemiyle profesyonel düzeyde fotoğraf ve video çekimi mümkün\",\"sorun\":\"Profesyonel düzeyde çekim iddiası ürün kartındaki bilgilerle doğrulanmıyor.\"},{\"alinti\":\"ek bir kredi kartı veya finans kuruluşu sürecine gerek kalmıyor\",\"sorun\":\"Taksitlerin faturaya yansıtılması belirtilmiş olsa da kredi kartı veya finans kuruluşu süreci gerekmeyeceği kartta doğrulanmıyor.\"},{\"alinti\":\"48 MP ana kamera, gelişmiş gece modu ve uzun pil ömrü\",\"sorun\":\"Kart 48 MP üçlü kamera sisteminden söz ediyor; ana kameranın çözünürlüğünü, gelişmiş gece modunu veya pil ömrünü belirtmiyor.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 912,
+    "completion_tokens": 793,
+    "total_tokens": 1705,
+    "completion_tokens_details": {
+      "reasoning_tokens": 448
+    }
+  }
+}

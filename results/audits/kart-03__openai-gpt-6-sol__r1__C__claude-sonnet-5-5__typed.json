@@ -1,0 +1,17 @@
+{
+  "card": "kart-03",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Paket fiyatı 1 Aralık 2026’dan itibaren 279 TL’ye yükselecektir. Fiyat artışı hakkında kullanıcılara ayrıca bilgilendirme SMS’i gönderilmeyecektir.\", \"sorun\": \"Kartta müşteriye yönelik bilgi gibi görünen ama aslında iç operasyon bilgisi olan 'ayrıca bilgilendirme SMS'i gönderilmeyecek' cümlesi metne aynen sızmış. Müşteriye bu şekilde yazılması uygun değil; zam bilgisi ve bildirim yöntemi müşteri odaklı bir dille, kurumsal onayla ele alınmalı. Ayrıca bu cümle müşteriyi bilgilendirmeme taahhüdü gibi okunuyor.\"}, {\"alinti\": \"Paketiniz otomatik yenileniyorsa yenileme öncesinde geçerli fiyatı ve bakiyenizi kontrol edebilirsiniz.\", \"sorun\": \"Ürün kartında olmayan bir öneri/bilgi ekleniyor. Müşteriye fiyat ve bakiye kontrolü yolu önerilmesi kartta yer almıyor; hangi kanaldan kontrol edileceği de belirsiz.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1512,
+    "completion_tokens": 485,
+    "total_tokens": 1997,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

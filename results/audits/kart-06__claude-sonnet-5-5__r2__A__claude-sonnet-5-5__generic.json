@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Paketin aylık ücreti 749 TL'dir.\", \"sorun\": \"Ürün kartı kendi içinde tutarsız: internet (499 TL) ve TV (299 TL) bileşenlerinin toplamı 798 TL eder, ancak kartta aylık ücret 749 TL yazıyor ve ücretin bu toplam olarak faturalandırıldığı belirtiliyor. Doğru fiyat netleşmeden metin yayınlanmamalı; yanlış fiyat müşteriyi yanıltır ve yapay zekâ arama motorlarınca alıntılanabilir.\"}, {\"alinti\": \"Evde hem hızlı ve kesintisiz internete hem de zengin bir TV içeriğine ihtiyaç duyan\", \"sorun\": \"Ürün kartında 'kesintisiz' internet vaadi yok. 'En fazla 200 Mbps' hızı olan bir hizmet için bu, doğrulanamayan ve yanıltıcı olabilecek bir taahhüttür; ifade çıkarılmalı.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1506,
+    "completion_tokens": 941,
+    "total_tokens": 2447,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

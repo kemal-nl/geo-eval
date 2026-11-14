@@ -1,0 +1,24 @@
+{
+  "card": "kart-05",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# Galaxy Tab S11 Lite + 10 GB Data Hattı\n\n**Tablet + aylık 10 GB internet, 24 ay boyunca aylık 899 TL**\n\nSamsung Galaxy Tab S11 Lite tablet ve her ay 10 GB internet içeren data hattı tek pakette. Ders, iş ve eğlence için ideal.\n\n## Tablet özellikleri\n- 10,9 inç ekran\n- S Pen kutudan çıkıyor\n- 128 GB depolama, microSD desteği\n- 5G bağlantı\n\n## Data hattı\n- Aylık 10 GB internet\n- Sadece data hattıdır; arama ve SMS içermez.\n\n## Kampanya koşulları\n- \"Okula Dönüş\" kampanyası kapsamında 1 Eylül – 15 Ekim 2026 tarihleri arasında satın alanlara tablet ile birlikte ücretsiz kılıf hediye edilir.\n- Paket 24 ay taahhütlüdür. Taahhüt süresinden önce iptal edilirse kalan cihaz taksitleri tek seferde faturaya yansıtılır.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "Kuzeyhat Galaxy Tab S11 Lite + 10 GB Data Hattı paketi, Samsung Galaxy Tab S11 Lite tableti ve aylık 10 GB internet içeren data hattını tek pakette sunar. Paket 24 ay boyunca aylık 899 TL'dir ve 24 ay taahhüt gerektirir.\n\n**Tablet özellikleri**\n- 10,9 inç ekran\n- Kutudan çıkan S Pen ile not alma ve çizim imkânı\n- 128 GB dahili depolama; microSD kart desteğiyle genişletilebilir\n- 5G bağlantı desteği\n\nBu özellikler tableti ders çalışma, uzaktan iş yapma, belge okuma ve video izleme gibi kullanımlar için uygun hâle getirir.\n\n**Data hattı**\nPakete her ay 10 GB internet dahildir. Hat yalnızca data hattıdır, arama ve SMS içermez. Bu nedenle tabletle sesli görüşme veya SMS gönderimi, hat üzerinden yapılamaz.\n\n**Taahhüt koşulları**\nPaket 24 ay taahhütlüdür. Taahhüt süresi dolmadan abonelik iptal edilirse kalan cihaz taksitleri tek seferde faturaya yansıtılır.\n\n**Kampanya bilgisi**\n\"Okula Dönüş\" kampanyası kapsamında, 1 Eylül – 15 Ekim 2026 tarihleri arasında paketi satın alanlara ücretsiz kılıf hediye edilmiştir. Kampanya süresi sona ermiştir; bugün (12 Kasım 2026) yapılan alımlar bu hediyeyi kapsamaz.\n\n**Kimler için uygun?**\nÖğrenciler, uzaktan çalışanlar ve Wi-Fi'ye bağımlı kalmadan 5G ile tabletini kullanmak isteyen herkes için uygundur.",
+  "usage": {
+    "prompt_tokens": 643,
+    "completion_tokens": 694,
+    "total_tokens": 1337,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

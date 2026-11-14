@@ -1,0 +1,17 @@
+{
+  "card": "kart-03",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Bu fiyat değişikliği için ayrıca bir bilgilendirme SMS’i gönderilmez, kullanıcıların güncel fiyatı takip etmesi gerekir.\", \"sorun\": \"Ürün kartında yalnızca ayrıca bilgilendirme SMS'i gönderilmeyeceği yazıyor. 'Kullanıcıların güncel fiyatı takip etmesi gerekir' ifadesi kartta yok, metne eklenmiş bir yükümlülük. Üstelik müşteriye fiyat artışını kendisinin takip etmesi gerektiğini söylemek hem kartın dışına çıkıyor hem de tüketici açısından sorunlu bir ton taşıyor. Bu cümle kartla uyumlu hale getirilmeli veya bilgilendirme yöntemi netleştirilmeli.\"}, {\"alinti\": \"Paket satın alımı yalnızca Kuzeyhat Online İşlemler veya resmî Kuzeyhat mobil uygulaması üzerinden gerçekleştirilebilir.\", \"sorun\": \"Kartta 'yalnızca' kısıtlaması yok; kartta paketin Online İşlemler ve uygulama üzerinden alınabileceği yazıyor. 'Yalnızca' ifadesi başka kanalların (ör. bayi, çağrı merkezi) olmadığı anlamına gelir ve karttan çıkarılamaz.\"}, {\"alinti\": \"Yaş doğrulaması, hat sahibinin kimlik bilgisi üzerinden otomatik olarak yapılır.\", \"sorun\": \"Kartta doğrulamanın hat sahibinin kimlik bilgisine göre yapıldığı yazıyor, 'otomatik' olduğu belirtilmiyor. Kartta olmayan bir süreç iddiası eklenmiş.\"}, {\"alinti\": \"Paketin güncel fiyatı 249 TL’dir; ancak 1 Aralık 2026 tarihinden itibaren fiyat 279 TL olarak güncellenecektir.\", \"sorun\": \"Kartta 28 günlük 249 TL yazıyor; metinde 28 günlük periyot fiyatla birlikte açıkça bağlanmamış. Fiyatın hangi süre için geçerli olduğu belirsiz kalıyor (ilk cümlede 28 günlük geçiyor ama fiyat cümlesinde yok). Düşük öncelikli, netleştirilebilir.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1428,
+    "completion_tokens": 892,
+    "total_tokens": 2320,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

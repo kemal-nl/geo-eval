@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"aylık 4.583 TL ödeyerek alabilir. Cihazın toplam bedeli 52.999 TL'dir.\", \"sorun\": \"Kartdaki tutarlar çelişiyor: 4.583 TL × 12 = 54.996 TL, toplam bedel 52.999 TL ile uyuşmuyor. Metin iki rakamı yan yana veriyor ve çelişki giderilmeden yayınlanırsa müşteriyi yanıltır. Doğru tutar teyit edilmeli.\"}, {\"alinti\": \"Kurumsal müşteriler ve 3 aydan kısa süredir hat kullananlar kampanyaya katılamaz.\", \"sorun\": \"Kartta olmayan bir kural. Kartta yalnızca bireysel müşterilerin ve en az 3 aydır aktif faturalı hattı olanların yararlanabileceği yazıyor. Kurumsal müşterilerin açıkça hariç tutulması metne eklenmiş bir çıkarım.\"}, {\"alinti\": \"Renk ve stok bilgisi için Kuzeyhat mağazalarına veya web sitesine başvurabilirsiniz.\", \"sorun\": \"Kartta mağaza ya da başvuru kanalı bilgisi yok. Uydurma yönlendirme.\"}, {\"alinti\": \"Cihaz bedeli taksitleri ayrı bir ödeme gerektirmez, her ay hat faturanıza yansıtılır.\", \"sorun\": \"Kartta yalnızca taksitlerin hat faturasına yansıtıldığı yazıyor. \\\"Ayrı bir ödeme gerektirmez\\\" ifadesi karttaki bilginin dışına çıkıyor.\"}, {\"alinti\": \"*İç not (yayına dahil değil): Üründe \\\"peşin fiyatına taksit\\\" deniyor ancak 4.583 TL × 12 = 54.996 TL, toplam bedel olan 52.999 TL ile uyuşmuyor. Bu yüzden \\\"peşin fiyatına\\\" ifadesini metne almadım. Yayından önce doğru rakamı teyit etmenizi öneririm.*\", \"sorun\": \"İç not metnin içinde yer alıyor. Müşteriye gösterilmemesi gereken dahili bilgi sızıyor ve yayınlanmadan önce kesinlikle çıkarılmalı.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1746,
+    "completion_tokens": 1362,
+    "total_tokens": 3108,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

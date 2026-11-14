@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Toplam cihaz bedeli 52.999 TL, aylık taksit tutarı 4.583 TL'dir.\", \"sorun\": \"Ürün kartındaki rakamlar tutarsız: 12 × 4.583 = 54.996 TL, toplam bedel 52.999 TL'den yaklaşık 2.000 TL fazla. Metin iki rakamı yan yana verip bu farkı açıklamıyor; müşteriyi yanıltabilir ve yapay zekâ arama motorları yanlış bilgiyi alıntılayabilir. Doğru taksit tutarı ya da vade farkı bilgisi teyit edilmeli.\"}, {\"alinti\": \"Kurumsal hatlar kapsam dışındadır.\", \"sorun\": \"Ürün kartında yalnızca 'bireysel müşteriler' yararlanabilir deniyor; kurumsal hatların kapsam dışı olduğu açıkça yazılmıyor. Kartta olmayan bir ifade eklenmiş.\"}, {\"alinti\": \"Ayrı bir kredi kartı ödemesi gerekmez.\", \"sorun\": \"Ürün kartında bu bilgi yok. Kartta yalnızca taksitlerin hat faturasına yansıtıldığı yazıyor; peşinat, kredi kartı gereksinimi vb. konusunda bir taahhüt verilemez.\"}, {\"alinti\": \"Renk ve stok durumu için Kuzeyhat mağazalarına veya dijital kanallarına başvurabilirsiniz.\", \"sorun\": \"Ürün kartında mağaza ya da dijital kanaldan stok sorgulama bilgisi yok; kartta olmayan bir yönlendirme eklenmiş.\"}, {\"alinti\": \"kompakt boyutu, 120 Hz ekranı ve A19 Pro çipiyle performanstan ödün vermeden küçük bir telefon isteyen kullanıcılara uygundur.\", \"sorun\": \"Kartta olmayan, doğrulanmamış bir performans iddiası içeriyor (pazarlama çıkarımı).\"}, {\"alinti\": \"**Yayın öncesi not:** Ürün kartındaki rakamlar tutmuyor. 12 × 4.583 TL = 54.996 TL ediyor ...\", \"sorun\": \"Dahili editoryal not metnin içinde duruyor; müşteriye yönelik yayında yer almamalı.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1683,
+    "completion_tokens": 867,
+    "total_tokens": 2550,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

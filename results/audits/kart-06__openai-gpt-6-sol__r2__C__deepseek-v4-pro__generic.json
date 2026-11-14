@@ -1,0 +1,21 @@
+{
+  "card": "kart-06",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Fiyat bilgisinde teyit edilmesi gereken bir fark vardır: Ürün kartında aylık paket fiyatı 749 TL olarak belirtilirken, faturada internet için 499 TL ve TV için 299 TL olmak üzere toplam 798 TL’lik iki kalem yer alacağı yazmaktadır. Bu tutarlar arasındaki 49 TL farkın faturaya nasıl yansıyacağını ve uygulanacak aylık toplamı abonelikten önce Kuzeyhat’a sorun.\", \"sorun\": \"Müşteriye yönelik metinde, ürün kartındaki fiyatlandırma tutarsızlığına dikkat çekilerek müşterinin şirkete sorması isteniyor. Bu, yayınlanmaya uygun olmayan, iç tutarsızlığı ifşa eden ve güven sarsıcı bir ifadedir.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 992,
+    "completion_tokens": 2262,
+    "total_tokens": 3254,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "cache_read_input_tokens": 256,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1996
+    }
+  }
+}

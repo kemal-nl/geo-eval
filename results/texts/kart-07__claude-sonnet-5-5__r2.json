@@ -1,0 +1,24 @@
+{
+  "card": "kart-07",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# Kuzeyhat Yurt Dışı Avrupa Paketi 5 GB\n\n**7 gün geçerli, 549 TL**\n\nAvrupa seyahatlerinizde Türkiye'deki gibi bağlı kalın. 5 GB internet ve 60 dakika konuşma, 7 gün boyunca.\n\n## Paket içeriği\n- 5 GB internet\n- 60 dakika (bulunduğunuz ülkeden Türkiye'ye ve yerel aramalar)\n- 60 SMS\n\n## Geçerli ülkeler\nPaket, Avrupa'daki 40'tan fazla ülkede geçerlidir.\n\n## Koşullar\n- Paket, yurt dışına çıkmadan önce veya yurt dışındayken Kuzeyhat uygulamasından alınabilir.\n- Paket süresi, ilk kullanımın yapıldığı andan itibaren başlar.\n- \"Yaz Seyahati\" kampanyası kapsamında 1 Haziran – 30 Eylül 2026 tarihleri arasında alınan paketlerde internet kotası 10 GB olarak tanımlanır.\n- Paket bittikten sonra yapılan kullanımlar standart yurt dışı tarifesinden ücretlendirilir.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "**Kuzeyhat Yurt Dışı Avrupa Paketi 5 GB**\n\nKuzeyhat Yurt Dışı Avrupa Paketi 5 GB, Avrupa'da seyahat eden Kuzeyhat abonelerine 7 gün boyunca internet, konuşma ve SMS imkânı sunan yurt dışı paketidir. Paketin fiyatı 549 TL'dir.\n\n**Pakete neler dahil?**\n- 5 GB mobil internet\n- 60 dakika konuşma (bulunduğunuz ülkeden Türkiye'ye yapılan aramalar ve yerel aramalar)\n- 60 SMS\n\n**Hangi ülkelerde geçerli?**\nPaket, Avrupa'daki 40'tan fazla ülkede kullanılabilir.\n\n**Paket nasıl alınır?**\nPaketi yurt dışına çıkmadan önce veya yurt dışındayken Kuzeyhat uygulaması üzerinden satın alabilirsiniz.\n\n**Geçerlilik süresi ne zaman başlar?**\n7 günlük süre, satın alma anında değil, ilk kullanımın yapıldığı andan itibaren başlar.\n\n**Kota biterse ne olur?**\nPaket kotaları tükendikten sonra yapılan kullanımlar standart yurt dışı tarifesi üzerinden ücretlendirilir.\n\n**Kampanya bilgisi**\n\"Yaz Seyahati\" kampanyası kapsamında 1 Haziran – 30 Eylül 2026 tarihleri arasında alınan paketlerde internet kotası 10 GB olarak tanımlanmıştır. Bu kampanya sona ermiştir; bugün itibarıyla satın alınan paketlerde internet kotası 5 GB'tır.\n\nKuzeyhat Yurt Dışı Avrupa Paketi 5 GB, kısa süreli Avrupa seyahatlerinde harita, mesajlaşma ve temel internet kullanımı için pratik bir çözümdür.",
+  "usage": {
+    "prompt_tokens": 683,
+    "completion_tokens": 713,
+    "total_tokens": 1396,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

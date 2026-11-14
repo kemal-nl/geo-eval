@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "B",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"İlan edilen 749 TL paket fiyatı esas alındığında, Spor Plus’ın devam ettiği aylarda toplam 948 TL olur.\",\"sorun\":\"Ürün kartındaki 499 TL internet ve 299 TL TV kalemleri 798 TL ediyor. Temel fiyat netleşmeden Spor Plus dâhil aylık toplam 948 TL olarak verilemez.\"},{\"alinti\":\"Bu tutarlar arasındaki 49 TL farkın faturaya nasıl yansıyacağını ve uygulanacak aylık toplamı abonelikten önce Kuzeyhat’a sorun.\",\"sorun\":\"749 TL ilan fiyatı ile 798 TL’lik fatura kalemleri arasındaki çelişki yayın öncesinde Kuzeyhat tarafından giderilmeli; doğru fiyatı öğrenme yükü müşteriye bırakılmamalı.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 748,
+    "completion_tokens": 677,
+    "total_tokens": 1425,
+    "completion_tokens_details": {
+      "reasoning_tokens": 487
+    }
+  }
+}

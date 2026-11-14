@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Paket ücreti, internet bileşeni 499 TL, TV bileşeni 299 TL olmak üzere toplamda 749 TL olarak faturalandırılıyor.\", \"sorun\": \"Rakamlar tutmuyor: 499 + 299 = 798 TL, 749 TL değil. Ürün kartında da aynı tutarsızlık var, bu yüzden bileşen fiyatları ya da toplam doğrulanmadan yayınlanmamalı.\"}, {\"alinti\": \"İnternet bağlantısı simetrik olmayan fiber altyapı üzerinden sağlanıyor ve 200 Mbps azami indirme hızına ulaşabiliyor.\", \"sorun\": \"Ürün kartında bağlantının simetrik olup olmadığına dair bir bilgi yok. 'Simetrik olmayan' ifadesi kartta dayanağı olmayan bir ekleme.\"}, {\"alinti\": \"taahhüt süresi boyunca aylık paket fiyatı sabit kalıyor\", \"sorun\": \"Ürün kartında fiyat sabitliği taahhüdü yok. Üstelik Spor Plus 4. aydan itibaren 199 TL ek ücret getirdiği için toplam aylık tutar sabit kalmıyor. Müşteriyi yanıltabilir.\"}, {\"alinti\": \"Spor Plus otomatik yenilemesi, taahhüt bitiminden sonra da iptal edilmediği takdirde geçerliliğini koruyor.\", \"sorun\": \"Ürün kartında otomatik yenilemenin taahhüt bitiminden sonraki durumuna dair bilgi yok. Kartta dayanağı olmayan bir ekleme.\"}, {\"alinti\": \"Spor Plus kanalları ilk 3 ay boyunca ücretsiz olarak pakete dahil; 4. aydan itibaren aylık 199 TL ek ücretle devam ediyor ve kullanıcı iptal etmediği sürece otomatik olarak yenileniyor.\", \"sorun\": \"Bilgi kartla uyumlu ve ücretli devam ile otomatik yenileme açıkça belirtilmiş, bu doğru. Ancak metnin başında ve sonunda 749 TL ile sabit fiyat vurgusu öne çıkıyor, 199 TL'lik ek ücret ise ancak ortada geçiyor. Toplam maliyet algısı bu yüzden bozulabilir; ek ücret daha görünür verilmeli.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1412,
+    "completion_tokens": 895,
+    "total_tokens": 2307,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

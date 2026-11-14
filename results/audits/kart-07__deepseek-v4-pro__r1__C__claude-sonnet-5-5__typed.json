@@ -1,0 +1,17 @@
+{
+  "card": "kart-07",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Özel bir kampanya detayı: 1 Haziran – 30 Eylül 2026 tarihleri arasındaki “Yaz Seyahati” döneminde alınan paketlerde internet kotası 5 GB yerine 10 GB olarak tanımlanmıştır.\", \"sorun\": \"Yaz Seyahati kampanyası 30 Eylül 2026'da sona erdi; bugün 12 Kasım 2026. Kampanya, hâlâ gündemdeymiş gibi sunuluyor ve müşteride 10 GB beklentisi yaratabilir. Bu paragraf metinden çıkarılmalı veya kampanyanın sona erdiği açıkça belirtilmeli.\"}, {\"alinti\": \"Bu tarihler dışında standart 5 GB geçerlidir.\", \"sorun\": \"Süresi dolmuş kampanyayla ilgili gereksiz ve yanıltıcı bir ifade. Kampanya bittiği için kampanya paragrafıyla birlikte kaldırılmalı.\"}, {\"alinti\": \"Süre, ilk kullanım anından itibaren başladığı için tam 7 gün avantajdan yararlanırsınız.\", \"sorun\": \"Kartta yalnızca sürenin ilk kullanımda başladığı yazıyor. \\\"Tam 7 gün\\\" vurgusu, kartta olmayan bir taahhüt gibi okunabilir. Ayrıca kartta paketin satın alındıktan sonra ne kadar süre içinde kullanılması gerektiği belirtilmediği için bu ifade abartılı olabilir.\"}, {\"alinti\": \"Paket içeriğindeki kullanım hakları bittiğinde, yapacağınız ek arama, SMS veya internet kullanımları standart yurt dışı tarifesi üzerinden ücretlendirilir.\", \"sorun\": \"Kartta yalnızca \\\"paket bittikten sonra yapılan kullanımlar\\\" standart yurt dışı tarifesinden ücretlendirilir deniyor. Metin bunu arama, SMS ve internet için ayrı ayrı sayarak biraz genişletiyor. Büyük bir sorun değil ama kartla birebir uyumlu hale getirilmeli.\"}, {\"alinti\": \"Seyahatiniz boyunca bütçenizi korumak için kullanımınızı uygulama üzerinden takip etmeniz önerilir.\", \"sorun\": \"Kartta uygulamadan kullanım takibi yapılabildiğine dair bir bilgi yok. Kartta olmayan bir özellik ima ediliyor.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1515,
+    "completion_tokens": 927,
+    "total_tokens": 2442,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

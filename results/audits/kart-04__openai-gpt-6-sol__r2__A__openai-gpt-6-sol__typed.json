@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Toplam cihaz bedeli 52.999 TL, 12 aylık taksit tutarı ise aylık 4.583 TL\",\"sorun\":\"Karttaki tutarlar çelişiyor: 12 × 4.583 TL = 54.996 TL. Fiyat ve ödeme planı doğrulanmadan metin yayınlanmamalı.\"},{\"alinti\":\"Kuzeyhat’ın ürün kartında yer alan\",\"sorun\":\"Müşteriye yönelik metinde ürün kartı gibi iç içerik kaynağına atıf yapılmamalı. Metindeki diğer ‘kartta’ ifadeleri de çıkarılmalı.\"},{\"alinti\":\"Ödeme tutarlarında netleştirilmesi gereken bir fark var\",\"sorun\":\"Çözümlenmemiş fiyat uyuşmazlığı müşteriye yönelik açıklamaya taşınmış. Önce doğru tutarlar belirlenmeli, ardından metin güncellenmeli.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 906,
+    "completion_tokens": 624,
+    "total_tokens": 1530,
+    "completion_tokens_details": {
+      "reasoning_tokens": 404
+    }
+  }
+}

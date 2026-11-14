@@ -1,0 +1,21 @@
+{
+  "card": "kart-08",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"ek hat için aylık 249 TL ücret alınır ve aynı paket içerikleri geçerli olur\",\n      \"sorun\": \"Ürün kartında 4. hat eklendiğinde aynı paket içeriklerinin (25 GB, sınırsız konuşma, 500 SMS) geçerli olacağı belirtilmemiştir; yalnızca ek ücret bilgisi verilmiştir. Metin, doğrulanmamış bir varsayım eklemektedir.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 835,
+    "completion_tokens": 2108,
+    "total_tokens": 2943,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "cache_read_input_tokens": 256,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1948
+    }
+  }
+}

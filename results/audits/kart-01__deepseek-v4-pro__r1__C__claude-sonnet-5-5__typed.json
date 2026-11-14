@@ -1,0 +1,17 @@
+{
+  "card": "kart-01",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Aylık ücreti KDV ve ÖİV dahil 469 TL’dir.\", \"sorun\": \"Ürün kartında fiyat çelişkisi var: başlıkta aylık 449 TL, kampanya koşullarında 469 TL (KDV ve ÖİV dahil) yazıyor. Metin 469 TL'yi seçmiş, ancak hangisinin doğru olduğu kartta netleşmeden yayınlanmamalı. Ayrıca 449 TL'nin 'taahhütlü fiyat' olduğu bilgisi metinde hiç yer almıyor, yani müşteriye eksik ve yanıltıcı fiyat bilgisi veriliyor.\"}, {\"alinti\": \"Aylık ücreti KDV ve ÖİV dahil 469 TL’dir.\", \"sorun\": \"Kartta 'Taahhütlü fiyattır' koşulu var, metinde taahhüt bilgisine hiç değinilmiyor. Müşteri taahhüt şartını öğrenmeden karar verebilir.\"}, {\"alinti\": \"40 GB yüksek hızlı internet\", \"sorun\": \"'Yüksek hızlı' ifadesi ürün kartında yok; kartta yalnızca 4.5G ve 5G uyumlu yazıyor. Kartta olmayan bir nitelik ekleniyor.\"}, {\"alinti\": \"böylece kullanıcılar diledikleri zaman canlı TV ve içeriklere erişebilir\", \"sorun\": \"Kartta TV Mobil'in yalnızca dahil olduğu yazıyor; canlı TV ve içerik erişimi, 'diledikleri zaman' vaadi kartta yok, uydurma bilgi.\"}, {\"alinti\": \"Kampanya\", \"sorun\": \"Metin yarım kalmış, cümle bitmeden kesilmiş. Kampanya koşulları (taahhüt, değişiklik hakkı vb.) eksik kalıyor.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1311,
+    "completion_tokens": 708,
+    "total_tokens": 2019,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

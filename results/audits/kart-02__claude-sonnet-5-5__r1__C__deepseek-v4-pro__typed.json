@@ -1,0 +1,21 @@
+{
+  "card": "kart-02",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"Bu tarihler geçtiği için bugün (12 Kasım 2026) itibarıyla yeni abonelikte bu indirimin uygulanıp uygulanmadığı kampanya sayfasından veya müşteri hizmetlerinden teyit edilmelidir.\",\n      \"sorun\": \"Müşteriye yönelik metinde, süresi geçmiş bir kampanyanın hâlâ geçerli olabileceği izlenimi veren ve teyit gerektiren iç bilgi niteliğinde ifade yer almaktadır. Ürün kartına göre kampanya 31 Ekim 2026'da sona ermiştir; metin, kampanyanın sona erdiğini net olarak belirtmeli, teyit ifadesi çıkarılmalıdır.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1192,
+    "completion_tokens": 2118,
+    "total_tokens": 3310,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1882
+    }
+  }
+}

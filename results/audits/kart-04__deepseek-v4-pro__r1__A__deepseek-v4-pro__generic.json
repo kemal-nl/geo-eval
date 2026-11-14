@@ -1,0 +1,20 @@
+{
+  "card": "kart-04",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"48 MP ana kamera, ultra geniş açı ve telefoto lensten oluşan üçlü kamera sistemi\", \"sorun\": \"Ürün kartında yalnızca '48 MP üçlü kamera sistemi' ifadesi yer alıyor; lens türleri belirtilmemiş. Metin, doğrulanmamış ek detay içeriyor.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 956,
+    "completion_tokens": 2158,
+    "total_tokens": 3114,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2038
+    }
+  }
+}

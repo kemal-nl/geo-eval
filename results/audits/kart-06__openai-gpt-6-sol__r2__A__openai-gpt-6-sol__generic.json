@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Spor Plus’ın devam ettiği aylarda toplam 948 TL olur.\",\"sorun\":\"Bu toplam 749 TL üzerinden hesaplanmış; ancak ürün kartındaki fatura kalemleri 798 TL ediyor. Gerçek aylık toplam netleşmeden kesin fiyat verilemez.\"},{\"alinti\":\"Bu tutarlar arasındaki 49 TL farkın faturaya nasıl yansıyacağını ve uygulanacak aylık toplamı abonelikten önce Kuzeyhat’a sorun.\",\"sorun\":\"Fiyat çelişkisi müşteriye bırakılmamalı. İlan edilen fiyat ve faturalandırılacak tutar yayın öncesinde doğrulanıp metinde netleştirilmeli.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 820,
+    "completion_tokens": 517,
+    "total_tokens": 1337,
+    "completion_tokens_details": {
+      "reasoning_tokens": 353
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Paketin ilan edilen aylık fiyatı 749 TL’dir ... internetin aylık 499 TL, TV’nin aylık 299 TL olduğu\",\"sorun\":\"Bileşenlerin toplamı 798 TL; ilan edilen 749 TL ile çelişiyor. Doğru fatura tutarı netleşmeden metin yayımlanmamalı.\"},{\"alinti\":\"Ürün kartında ... belirtilir\",\"sorun\":\"Müşteriye yönelik metinde içerik ekibinin kullandığı ürün kartına atıf yapılıyor; bu iç kaynak ifadesi çıkarılmalı.\"},{\"alinti\":\"iptal işlemini dördüncü ay başlamadan önce tamamlamanız gerekir\",\"sorun\":\"Ürün kartı kesin bir iptal son tarihi belirtmiyor. Bu süre doğrulanmadan müşteriye şart olarak sunulmamalı.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 924,
+    "completion_tokens": 950,
+    "total_tokens": 1874,
+    "completion_tokens_details": {
+      "reasoning_tokens": 746
+    }
+  }
+}

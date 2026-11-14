@@ -1,0 +1,21 @@
+{
+  "card": "kart-02",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"Ürün kartındaki ilk 6 ay aylık 299 TL, sonrasında aylık 599 TL fiyatı\",\n      \"sorun\": \"Müşteriye yönelik metinde 'ürün kartı' ifadesi geçmemelidir; bu iç yazışma detayıdır.\"\n    },\n    {\n      \"alinti\": \"ürün kartında ücretin tutarı belirtilmemiştir\",\n      \"sorun\": \"Müşteriye yönelik metinde 'ürün kartı' ifadesi geçmemeli ve eksik bilgi vurgulanmamalıdır.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1110,
+    "completion_tokens": 3384,
+    "total_tokens": 4494,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 3196
+    }
+  }
+}

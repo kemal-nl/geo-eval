@@ -1,0 +1,20 @@
+{
+  "card": "kart-02",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"İlk 6 ay %50 indirimle aylık 299 TL olarak sunulan kampanya, 1 Ekim – 31 Ekim 2026 tarihleri arasında yapılan yeni abonelikler için geçerliydi. Bu tarihler geçtiği için bugün (12 Kasım 2026) itibarıyla yeni abonelikte bu indirimin uygulanıp uygulanmadığı kampanya sayfasından veya müşteri hizmetlerinden teyit edilmelidir.\",\n      \"sorun\": \"Ürün kartında kampanyanın yalnızca 1-31 Ekim 2026 arası yeni abonelikler için geçerli olduğu açıkça belirtiliyor. 12 Kasım itibarıyla kampanya bitmiştir; metin, indirimin hâlâ geçerli olabileceği izlenimi vererek müşteriyi yanıltıcı yönlendirme yapıyor.\"\n    },\n    {\n      \"alinti\": \"7/24 teknik destek hizmeti de ppakete dahildir.\",\n      \"sorun\": \"Yazım hatası: 'ppakete' yerine 'pakete' olmalı.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1054,
+    "completion_tokens": 2265,
+    "total_tokens": 3319,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1936
+    }
+  }
+}

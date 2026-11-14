@@ -1,0 +1,17 @@
+{
+  "card": "kart-03",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Otomatik yenileme kullanan müşterilerin, yenileme öncesinde bakiyelerini yeni fiyata göre kontrol etmesi önerilir.\", \"sorun\": \"Ürün kartında yer almayan bir tavsiye. Şirket adına kartta olmayan bir yönlendirme eklenmiş, bu yüzden metinden çıkarılmalı ya da içerik/hukuk ekibince onaylanmalı.\"}, {\"alinti\": \"bugün için ücreti 249 TL'dir ve 1 Aralık 2026'dan itibaren 279 TL olacaktır\", \"sorun\": \"'Bugün' ifadesi zamana bağlı. Yapay zekâ arama motorları metni sonradan alıntıladığında 1 Aralık sonrası için yanlış fiyat bilgisi verebilir. Bunun yerine '1 Aralık 2026'ya kadar 249 TL, sonrasında 279 TL' gibi tarihli bir ifade kullanılmalı.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1646,
+    "completion_tokens": 1781,
+    "total_tokens": 3427,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

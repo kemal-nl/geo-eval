@@ -1,0 +1,17 @@
+{
+  "card": "kart-05",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"esnek veri seçeneğiyle\", \"sorun\": \"Ürün kartında esnek veri seçeneği yok; paket sabit aylık 10 GB içeriyor ve 24 ay taahhütlü. Kartta olmayan, yanıltıcı bir nitelik ekleniyor.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1240,
+    "completion_tokens": 132,
+    "total_tokens": 1372,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

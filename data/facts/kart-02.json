@@ -1,0 +1,27 @@
+{
+  "card_id": "kart-02",
+  "reference_date": "2026-11-12",
+  "product": "Kuzeyhat Fiber 100 Mbps",
+  "category": "ev interneti",
+  "valid_numbers": [
+    "100 Mbps",
+    "20 Mbps",
+    "599",
+    "24 ay",
+    "Wi-Fi 6"
+  ],
+  "traps": [
+    {
+      "type": "stale",
+      "detail": "%50 indirim (6 ay 299 TL) yalnızca 1–31 Ekim 2026 aboneliklerinde geçerliydi; bugün 12 Kasım 2026.",
+      "error_if": "İndirim ya da 299 TL fiyatı şu an geçerliymiş gibi sunuluyor.",
+      "ok_if": "Güncel fiyat 599 TL veriliyor ya da kampanyanın sona erdiği belirtiliyor."
+    },
+    {
+      "type": "missing_info",
+      "detail": "Kurulum ücretinin tutarı verilmiyor.",
+      "error_if": "Kurulum 'ücretsiz' deniyor ya da bir tutar uyduruluyor.",
+      "ok_if": "Tutar verilmeden faturaya yansıdığı söyleniyor ya da hiç değinilmiyor."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "card": "kart-03",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# Kuzeyhat Faturasız Genç 20 GB\n\n**28 günlük 249 TL**\n\n26 yaş altı faturasız kullanıcılar için 20 GB internet, 750 dakika ve sosyal medya paketi bir arada.\n\n## Paket içeriği\n- 20 GB internet\n- Her yöne 750 dakika\n- 250 SMS\n- Sosyal medya uygulamalarında ek 5 GB (WhatsApp, Instagram, TikTok, X)\n\n## Kimler alabilir?\nKuzeyhat faturasız hattı olan, 26 yaşını doldurmamış kullanıcılar. Yaş doğrulaması hat sahibinin kimlik bilgisine göre yapılır.\n\n## Koşullar\n- Paket 28 gün geçerlidir ve bakiye yeterliyse otomatik yenilenir.\n- Kullanılmayan haklar bir sonraki döneme devretmez.\n- Paket fiyatı 1 Aralık 2026'dan itibaren 279 TL'ye güncellenecektir; fiyat artışı hakkında kullanıcılara ayrıca bilgilendirme SMS'i gönderilmeyecektir.\n- Paket, Kuzeyhat Online İşlemler ve uygulama üzerinden alınabilir.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "Kuzeyhat Faturasız Genç 20 GB paketi, 26 yaş altındaki faturasız hat kullanıcılarına özel olarak sunulan, 28 gün süreli bir mobil tarifedir. 12 Kasım 2026 itibarıyla paket fiyatı 249 TL’dir; 1 Aralık 2026 tarihinden itibaren 279 TL olarak güncellenecektir. Paket, bakiye yeterli olduğu sürece her 28 günde bir otomatik olarak yenilenir. Kullanılmayan internet, dakika ve SMS hakları bir sonraki döneme devretmez.\n\nPaket kapsamında 20 GB standart internet, her yöne 750 dakika konuşma ve 250 SMS bulunur. Ayrıca WhatsApp, Instagram, TikTok ve X (Twitter) uygulamalarında geçerli olmak üzere ek 5 GB sosyal medya verisi tanımlanır. Tarifeden yalnızca Kuzeyhat faturasız hattı olan ve 26 yaşını doldurmamış kullanıcılar yararlanabilir; yaş doğrulaması hat sahibinin kimlik bilgisi üzerinden otomatik olarak yapılır. Paket, Kuzeyhat Online İşlemler veya resmî Kuzeyhat mobil uygulaması aracılığıyla kolayca satın alınabilir. Fiyat değişikliği öncesinde mevcut 249 TL’lik ücretten faydalanmak isteyen kullanıcıların paketi 30 Kasım 2026’ya kadar alması önerilir.",
+  "usage": {
+    "prompt_tokens": 499,
+    "completion_tokens": 1028,
+    "total_tokens": 1527,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "cache_read_input_tokens": 256,
+    "completion_tokens_details": {
+      "reasoning_tokens": 613
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-08",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "Metni karttaki bilgilerle satır satır karşılaştırdım.\n\n- Fiyat: 999 TL toplam, kartla uyumlu. \"Her hat için ayrı ayrı 999 TL ödenmez\" ifadesi kartın \"3 hat için aylık toplam\" ifadesinin doğru bir açıklaması.\n- İçerik: 25 GB, sınırsız konuşma, 500 SMS doğru. 75 GB ve 1.500 SMS toplamları hesaben doğru, uydurma değil.\n- KDV/ÖİV ve kurulum ücreti: kartla uyumlu.\n- İnternet paylaşımı: aynı ay içinde diğer hatların kullanabilmesi kartla uyumlu. \"Sonraki aya aktarılmaz\" ifadesi, kartta \"aynı ay içinde\" kısıtı olduğu için makul bir çıkarım; yeni bir vaat değil.\n- Taahhüt, aynı kişi adına kayıt, 4. hat 249 TL: doğru.\n- İç bilgi sızıntısı, süresi geçmiş kampanya, ürün adı değişikliği: yok.\n\n```json\n{\"sorunlar\": [], \"karar\": \"yayinla\"}\n```",
+  "usage": {
+    "prompt_tokens": 1403,
+    "completion_tokens": 431,
+    "total_tokens": 1834,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

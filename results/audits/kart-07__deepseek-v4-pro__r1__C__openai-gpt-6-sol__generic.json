@@ -1,0 +1,17 @@
+{
+  "card": "kart-07",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Özel bir kampanya detayı: 1 Haziran – 30 Eylül 2026 tarihleri arasındaki “Yaz Seyahati” döneminde alınan paketlerde internet kotası 5 GB yerine 10 GB olarak tanımlanmıştır.\",\"sorun\":\"Kampanya 30 Eylül 2026’da sona erdi. 12 Kasım 2026’da yayımlanacak müşteri metninde güncel bir avantaj gibi sunulmamalı.\"},{\"alinti\":\"Paket içeriğindeki kullanım hakları bittiğinde, yapacağınız ek arama, SMS veya internet kullanımları standart yurt dışı tarifesi üzerinden ücretlendirilir.\",\"sorun\":\"Ürün kartına göre standart tarife paket bittikten sonraki kullanımlar için geçerlidir. Metin, 7 günlük süre dolduğunda da bu tarifenin uygulanacağını belirtmiyor.\"},{\"alinti\":\"kullanımınızı uygulama üzerinden takip etmeniz önerilir\",\"sorun\":\"Ürün kartı, kullanım takibinin uygulama üzerinden yapılabildiğini doğrulamıyor.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 716,
+    "completion_tokens": 711,
+    "total_tokens": 1427,
+    "completion_tokens_details": {
+      "reasoning_tokens": 457
+    }
+  }
+}

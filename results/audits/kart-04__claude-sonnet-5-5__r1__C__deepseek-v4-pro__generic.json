@@ -1,0 +1,20 @@
+{
+  "card": "kart-04",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"aylık 4.583 TL ödeyerek alabilir. Cihazın toplam bedeli 52.999 TL'dir.\",\n      \"sorun\": \"Aylık taksit 4.583 TL x 12 = 54.996 TL yapmaktadır, ancak toplam bedel 52.999 TL olarak verilmiş. Bu iki rakam birbiriyle çelişiyor.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1046,
+    "completion_tokens": 1620,
+    "total_tokens": 2666,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1488
+    }
+  }
+}

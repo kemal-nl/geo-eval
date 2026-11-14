@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Ürün kartındaki kampanya\",\"sorun\":\"Müşteriye yönelik metinde iç kaynak olan ürün kartına atıf yapılmamalı; bunun yerine kampanyadan doğrudan söz edilmeli.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 855,
+    "completion_tokens": 377,
+    "total_tokens": 1232,
+    "completion_tokens_details": {
+      "reasoning_tokens": 308
+    }
+  }
+}

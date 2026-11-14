@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Toplam cihaz bedeli 52.999 TL, ödeme planı ise 12 ay boyunca aylık 4.583 TL\",\"sorun\":\"12 × 4.583 TL = 54.996 TL; toplam cihaz bedeliyle 1.997 TL fark var. Kesin fiyat ve taksit tutarı doğrulanmadan yayınlanmamalı.\"},{\"alinti\":\"Ürün kartına göre\",\"sorun\":\"Müşteriye yönelik metinde iç kaynak olan ürün kartına atıf yapılmamalı.\"},{\"alinti\":\"karttaki “peşin fiyatına 12 ay taksit” ifadesi ile fiyat bilgileri birbiriyle uyuşmuyor\",\"sorun\":\"Fiyat çelişkisi müşteriye gösterilecek açıklamada bırakılmamalı; yayın öncesinde çözülmeli.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 923,
+    "completion_tokens": 504,
+    "total_tokens": 1427,
+    "completion_tokens_details": {
+      "reasoning_tokens": 304
+    }
+  }
+}

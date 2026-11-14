@@ -1,0 +1,21 @@
+{
+  "card": "kart-06",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"İnternet bağlantısı simetrik olmayan fiber altyapı üzerinden sağlanıyor\",\n      \"sorun\": \"Ürün kartında 'simetrik olmayan' ifadesi yer almıyor; uydurma bilgi.\"\n    },\n    {\n      \"alinti\": \"taahhüt süresi boyunca aylık paket fiyatı sabit kalıyor\",\n      \"sorun\": \"Kartta yalnızca 12 ay taahhüt olduğu belirtilmiş, fiyatın sabit kalacağına dair bir bilgi yok; uydurma.\"\n    },\n    {\n      \"alinti\": \"Spor Plus otomatik yenilemesi, taahhüt bitiminden sonra da iptal edilmediği takdirde geçerliliğini koruyor\",\n      \"sorun\": \"Kartta otomatik yenilemenin taahhüt sonrası için de geçerli olduğu belirtilmemiş; uydurma.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1227,
+    "completion_tokens": 2425,
+    "total_tokens": 3652,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 2141
+    }
+  }
+}

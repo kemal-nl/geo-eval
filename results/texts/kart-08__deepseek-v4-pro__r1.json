@@ -1,0 +1,27 @@
+{
+  "card": "kart-08",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# Kuzeyhat Aile Paketi 3 Hat\n\n**3 hat için aylık toplam 999 TL**\n\nAilenizin 3 hattını tek faturada toplayın. Her hatta 25 GB internet ve her yöne sınırsız konuşma.\n\n## Paket içeriği (hat başına)\n- 25 GB internet\n- Her yöne sınırsız konuşma\n- 500 SMS\n\n## Ek avantajlar\n- Hatlar arasında internet paylaşımı: Bir hattın kullanmadığı internet, aynı ay içinde diğer hatlar tarafından kullanılabilir.\n- 4. hat eklenirse aylık 249 TL ek ücret uygulanır.\n\n## Koşullar\n- Paket 12 ay taahhütlüdür.\n- Tüm hatlar aynı kişi adına kayıtlı olmalıdır.\n- Kurulum veya aktivasyon ücreti yoktur.\n- Fiyata KDV ve ÖİV dahildir.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "Kuzeyhat Aile Paketi 3 Hat, 3 mobil hattı tek faturada toplayarak aylık toplam 999 TL (KDV ve ÖİV dahil) karşılığında her bir hat için 25 GB internet, her yöne sınırsız konuşma ve 500 SMS sunar. Paket kapsamında hatlar arasında internet paylaşımı özelliği bulunur; bir hattın ay içinde kullanmadığı internet kotası, diğer hatlar tarafından otomatik olarak kullanılabilir. Böylece toplam 75 GB’lık veri havuzu, ihtiyaca göre esnek biçimde değerlendirilir.\n\nİhtiyaç halinde 4. bir hat eklenebilir; ek hat için aylık 249 TL ücret alınır ve aynı paket içerikleri geçerli olur. Paket 12 ay taahhütlüdür ve tüm hatların aynı kişi adına kayıtlı olması zorunludur. Aktivasyon ya da kurulum ücreti alınmaz, fiyata tüm vergiler dahildir. Kuzeyhat Aile Paketi 3 Hat, yüksek veri kotası, sınırsız konuşma ve maliyet avantajıyla aileler için bütçe dostu bir mobil iletişim çözümüdür.",
+  "usage": {
+    "prompt_tokens": 427,
+    "completion_tokens": 1572,
+    "total_tokens": 1999,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1222
+    }
+  }
+}

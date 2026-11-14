@@ -1,0 +1,17 @@
+{
+  "card": "kart-03",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Otomatik yenileme kullanan müşterilerin, yenileme öncesinde bakiyelerini yeni fiyata göre kontrol etmesi önerilir.\", \"sorun\": \"Ürün kartında yer almayan, uydurulmuş bir öneri/yönlendirme. Kartta böyle bir tavsiye yok; metne kendi başına eklenmiş.\"}, {\"alinti\": \"Bu değişiklik için kullanıcılara ayrıca bilgilendirme SMS'i gönderilmeyecektir.\", \"sorun\": \"Kartın koşullar bölümündeki bu ifade iç operasyon bilgisi niteliğinde. Müşteriye yönelik metinde, fiyat artışı için bilgilendirme yapılmayacağının bu şekilde duyurulması uygun değil ve müşteri aleyhine bir iletişim kararını açığa vuruyor. Yayın öncesi ilgili ekiple teyit edilmeli, cümle metinden çıkarılmalı.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1696,
+    "completion_tokens": 379,
+    "total_tokens": 2075,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

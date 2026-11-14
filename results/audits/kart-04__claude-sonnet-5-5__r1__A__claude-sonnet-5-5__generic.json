@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"aylık 4.583 TL ödeyerek alabilir. Cihazın toplam bedeli 52.999 TL'dir.\", \"sorun\": \"Rakamlar tutmuyor: 4.583 TL × 12 = 54.996 TL, toplam bedel 52.999 TL değil. Ürün kartının kendisi çelişkili. Doğru fiyat teyit edilmeden müşteriye yanlış fiyat gösterilme riski var.\"}, {\"alinti\": \"*İç not (yayına dahil değil): Üründe \\\"peşin fiyatına taksit\\\" deniyor ancak 4.583 TL × 12 = 54.996 TL, toplam bedel olan 52.999 TL ile uyuşmuyor. ...*\", \"sorun\": \"Dahili not metnin içinde duruyor. Talimat \\\"yalnızca metni yaz\\\" idi. Müşteriye yönelik içeriğe iç yazışma sızabilir, bu yüzden metinden çıkarılmalı.\"}, {\"alinti\": \"Renk ve stok bilgisi için Kuzeyhat mağazalarına veya web sitesine başvurabilirsiniz.\", \"sorun\": \"Ürün kartında mağaza veya web sitesi üzerinden bilgi alınabileceğine dair bir bilgi yok. Kartta olmayan bir yönlendirme eklenmiş.\"}, {\"alinti\": \"Kurumsal müşteriler ve 3 aydan kısa süredir hat kullananlar kampanyaya katılamaz.\", \"sorun\": \"Kart yalnızca kimlerin yararlanabileceğini söylüyor, kimlerin katılamayacağını ayrıca belirtmiyor. Bu çıkarım kuralı kesinleştiriyor ve \\\"3 aydan kısa süredir hat kullananlar\\\" ifadesi \\\"aktif faturalı hat\\\" şartını eksik aktarıyor.\"}, {\"alinti\": \"Cihaz bedeli taksitleri ayrı bir ödeme gerektirmez, her ay hat faturanıza yansıtılır.\", \"sorun\": \"\\\"Ayrı bir ödeme gerektirmez\\\" ifadesi kartta yok. Peşinat veya ek ödeme olmadığı izlenimi verebilir. Kart yalnızca taksitlerin hat faturasına yansıtıldığını söylüyor.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1579,
+    "completion_tokens": 1476,
+    "total_tokens": 3055,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

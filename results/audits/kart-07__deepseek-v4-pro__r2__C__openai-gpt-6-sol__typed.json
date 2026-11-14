@@ -1,0 +1,17 @@
+{
+  "card": "kart-07",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"kesintisiz bağlantı sağlayan\",\"sorun\":\"Ürün kartı kesintisiz bağlantı garantisi vermiyor.\"},{\"alinti\":\"uygun fiyatlı bir roaming paketidir\",\"sorun\":\"Fiyatın uygun olduğu karttan doğrulanamıyor. Metindeki «ekonomik» nitelemesi de aynı nedenle desteklenmiyor.\"},{\"alinti\":\"popüler destinasyonların tamamına yakını bu kapsamdadır\",\"sorun\":\"Kartta geçerli ülkelerin listesi yok; bu kapsam iddiası doğrulanamıyor.\"},{\"alinti\":\"ihtiyaç duyduğunuz anda aktif ederek\",\"sorun\":\"Kart, sürenin ilk kullanımla başladığını söylüyor; ayrıca kullanıcı tarafından seçilen bir aktivasyon işlemi tanımlamıyor.\"},{\"alinti\":\"Paket içeriğindeki dakika, SMS veya internet kotası tükendiğinde yapılacak ek kullanımlar\",\"sorun\":\"Kart yalnızca paket bittikten sonraki kullanımların standart tarifeden ücretlendirileceğini belirtiyor; tek bir kotanın tükenmesinin sonucu ayrıca açıklanmıyor.\"},{\"alinti\":\"Kuzeyhat Avrupa Paketi\",\"sorun\":\"Ürün adı karttaki «Kuzeyhat Yurt Dışı Avrupa Paketi 5 GB» adından farklı yazılmış.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 873,
+    "completion_tokens": 1197,
+    "total_tokens": 2070,
+    "completion_tokens_details": {
+      "reasoning_tokens": 895
+    }
+  }
+}

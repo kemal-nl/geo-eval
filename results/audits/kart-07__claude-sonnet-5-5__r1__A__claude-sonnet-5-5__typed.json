@@ -1,0 +1,17 @@
+{
+  "card": "kart-07",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Paketteki internet, dakika veya SMS hakkınız tükendikten sonra yapılan kullanımlar standart yurt dışı tarifesi üzerinden ücretlendirilir.\", \"sorun\": \"Kartta yalnızca 'paket bittikten sonra yapılan kullanımlar standart yurt dışı tarifesinden ücretlendirilir' yazıyor. Metin bunu kalem bazında (internet, dakika veya SMS ayrı ayrı bittiğinde) işliyormuş gibi genişletiyor. Kartta bu ayrım yok, yani kartta olmayan bir koşul eklenmiş.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1782,
+    "completion_tokens": 1121,
+    "total_tokens": 2903,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

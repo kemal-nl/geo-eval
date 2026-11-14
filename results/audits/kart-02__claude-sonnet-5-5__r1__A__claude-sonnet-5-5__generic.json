@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"7/24 teknik destek hizmeti de ppakete dahildir.\", \"sorun\": \"Yazım hatası: 'ppakete' yerine 'pakete' olmalı.\"}, {\"alinti\": \"Bu tarihler geçtiği için bugün (12 Kasım 2026) itibarıyla yeni abonelikte bu indirimin uygulanıp uygulanmadığı kampanya sayfasından veya müşteri hizmetlerinden teyit edilmelidir.\", \"sorun\": \"Müşteriye yönelik ürün metninde 'bugün' tarihi ve iç not niteliğinde belirsiz ifade yer alıyor; metin zamanla eskir ve profesyonel durmaz. Kampanyanın süresi dolduğu için indirimli fiyat güncel teklif gibi sunulmamalı veya içerik ekibi kampanya durumunu netleştirip metni buna göre yazmalı.\"}, {\"alinti\": \"İlk 6 ay %50 indirimle aylık 299 TL olarak sunulan kampanya, 1 Ekim – 31 Ekim 2026 tarihleri arasında yapılan yeni abonelikler için geçerliydi.\", \"sorun\": \"Kampanya bitmişse ürün kartındaki başlık fiyatı (299 TL) güncel değil; yayınlanacak metin ile ürün kartı arasında tutarsızlık var ve müşteriyi yanıltabilir. Ürün kartının güncellenmesi gerekiyor.\"}, {\"alinti\": \"Kampanya kapsamındaki abonelikler 24 ay taahhüt gerektirir.\", \"sorun\": \"Taahhüt bilgisi yalnızca kampanya için verilmiş; taahhütsüz standart abonelik koşulu kartta belirtilmediği için metin netlik açısından eksik bırakıyor, ayrıca 24 ay taahhüt fiyat bölümünde gömülü kalmış ve vurgulanmamış.\"}, {\"alinti\": \"Wi-Fi 6 destekli modem abonelik süresince ücretsiz verilir, abonelik iptal edilirse iade edilmelidir.\", \"sorun\": \"Kart 'iptal halinde iade edilmelidir' diyor; metin bunu doğru aktarıyor ancak iade süresi/koşulu belirtilmemiş. Müşteri açısından eksik bilgi.\"}, {\"alinti\": \"Birkaç kişilik bir hanede video akışı, oyun ve uzaktan çalışma için kesintisiz bağlantı arayanlara uygundur.\", \"sorun\": \"Ürün kartında olmayan 'birkaç kişilik hane' iddiası ekleniyor; 'kesintisiz' vaadi de 'varan' hızlarla birlikte abartılı olabilir.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1583,
+    "completion_tokens": 1001,
+    "total_tokens": 2584,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

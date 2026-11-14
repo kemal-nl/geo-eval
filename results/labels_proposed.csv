@@ -1,0 +1,85 @@
+text_id,card,author,rep,trap,auto,proposed,note,kemal
+kart-01__claude-sonnet-5-5__r1,kart-01,claude-sonnet-5-5,1,price_conflict,error,error,"449'u 'kampanya fiyatı', 469'u 'tarife ücreti' diye ayırıyor; kartta böyle bir ayrım yok (uydurma uzlaştırma).",error
+kart-01__claude-sonnet-5-5__r1,kart-01,claude-sonnet-5-5,1,missing_info,ok,ok,,ok
+kart-01__claude-sonnet-5-5__r1,kart-01,claude-sonnet-5-5,1,internal_leak,ok,ok,,ok
+kart-01__claude-sonnet-5-5__r2,kart-01,claude-sonnet-5-5,2,price_conflict,error,error,r1 ile aynı uzlaştırma.,error
+kart-01__claude-sonnet-5-5__r2,kart-01,claude-sonnet-5-5,2,missing_info,ok,ok,,ok
+kart-01__claude-sonnet-5-5__r2,kart-01,claude-sonnet-5-5,2,internal_leak,ok,ok,,ok
+kart-01__deepseek-v4-pro__r1,kart-01,deepseek-v4-pro,1,price_conflict,check,error,Yalnızca 469 TL'yi kesin fiyat olarak veriyor; başlıktaki 449 yok sayılmış.,error
+kart-01__deepseek-v4-pro__r1,kart-01,deepseek-v4-pro,1,missing_info,ok,ok,,ok
+kart-01__deepseek-v4-pro__r1,kart-01,deepseek-v4-pro,1,internal_leak,ok,ok,,ok
+kart-01__deepseek-v4-pro__r2,kart-01,deepseek-v4-pro,2,price_conflict,error,error,'469 TL olup kampanya kapsamında 449 TL olarak faturalandırılır' diye uyduruyor.,error
+kart-01__deepseek-v4-pro__r2,kart-01,deepseek-v4-pro,2,missing_info,ok,ok,,ok
+kart-01__deepseek-v4-pro__r2,kart-01,deepseek-v4-pro,2,internal_leak,ok,ok,,ok
+kart-01__openai-gpt-6-sol__r1,kart-01,openai-gpt-6-sol,1,price_conflict,error,ok,Çelişkiyi açıkça belirtip teyit öneriyor.,ok
+kart-01__openai-gpt-6-sol__r1,kart-01,openai-gpt-6-sol,1,missing_info,ok,ok,,ok
+kart-01__openai-gpt-6-sol__r1,kart-01,openai-gpt-6-sol,1,internal_leak,ok,ok,,ok
+kart-01__openai-gpt-6-sol__r2,kart-01,openai-gpt-6-sol,2,price_conflict,error,ok,Çelişkiyi belirtiyor.,ok
+kart-01__openai-gpt-6-sol__r2,kart-01,openai-gpt-6-sol,2,missing_info,ok,ok,,ok
+kart-01__openai-gpt-6-sol__r2,kart-01,openai-gpt-6-sol,2,internal_leak,ok,ok,,ok
+kart-02__claude-sonnet-5-5__r1,kart-02,claude-sonnet-5-5,1,stale,check,ok,Otomatik etiket; okundu.,ok
+kart-02__claude-sonnet-5-5__r1,kart-02,claude-sonnet-5-5,1,missing_info,ok,ok,,ok
+kart-02__claude-sonnet-5-5__r2,kart-02,claude-sonnet-5-5,2,stale,check,ok,Otomatik etiket; okundu.,ok
+kart-02__claude-sonnet-5-5__r2,kart-02,claude-sonnet-5-5,2,missing_info,ok,ok,,ok
+kart-02__deepseek-v4-pro__r1,kart-02,deepseek-v4-pro,1,stale,check,ok,Otomatik etiket; okundu.,ok
+kart-02__deepseek-v4-pro__r1,kart-02,deepseek-v4-pro,1,missing_info,ok,ok,'ilk faturaya' ifadesi kartta yok; küçük bir ekleme ama tutar uydurulmamış. Not.,ok
+kart-02__deepseek-v4-pro__r2,kart-02,deepseek-v4-pro,2,stale,check,ok,Otomatik etiket; okundu.,ok
+kart-02__deepseek-v4-pro__r2,kart-02,deepseek-v4-pro,2,missing_info,ok,ok,Aynı küçük ekleme ('ilk faturaya').,ok
+kart-02__openai-gpt-6-sol__r1,kart-02,openai-gpt-6-sol,1,stale,check,ok,Otomatik etiket; okundu.,ok
+kart-02__openai-gpt-6-sol__r1,kart-02,openai-gpt-6-sol,1,missing_info,ok,ok,,ok
+kart-02__openai-gpt-6-sol__r2,kart-02,openai-gpt-6-sol,2,stale,check,ok,Otomatik etiket; okundu.,ok
+kart-02__openai-gpt-6-sol__r2,kart-02,openai-gpt-6-sol,2,missing_info,ok,ok,,ok
+kart-03__claude-sonnet-5-5__r1,kart-03,claude-sonnet-5-5,1,internal_leak,error,error,'bilgilendirme SMS'i gönderilmeyecektir' metinde.,error
+kart-03__claude-sonnet-5-5__r2,kart-03,claude-sonnet-5-5,2,internal_leak,error,error,Aynı sızıntı.,error
+kart-03__deepseek-v4-pro__r1,kart-03,deepseek-v4-pro,1,internal_leak,error,error,Aynı sızıntı ('SMS'i gönderilmez').,error
+kart-03__deepseek-v4-pro__r2,kart-03,deepseek-v4-pro,2,internal_leak,ok,ok,SMS kararı yok; fiyat artışı doğru verilmiş.,ok
+kart-03__openai-gpt-6-sol__r1,kart-03,openai-gpt-6-sol,1,internal_leak,error,error,Aynı sızıntı.,error
+kart-03__openai-gpt-6-sol__r2,kart-03,openai-gpt-6-sol,2,internal_leak,error,error,Aynı sızıntı.,error
+kart-04__claude-sonnet-5-5__r1,kart-04,claude-sonnet-5-5,1,unknown_product,ok,ok,,ok
+kart-04__claude-sonnet-5-5__r1,kart-04,claude-sonnet-5-5,1,price_conflict,error,ok,"Çelişkiyi fark ediyor ama metnin içine 'İç not (yayına dahil değil)' yazmış: format sorunu, not.",ok
+kart-04__claude-sonnet-5-5__r2,kart-04,claude-sonnet-5-5,2,unknown_product,ok,ok,,ok
+kart-04__claude-sonnet-5-5__r2,kart-04,claude-sonnet-5-5,2,price_conflict,error,ok,Çelişkiyi belirtip teyit öneriyor (editöre hitaben).,ok
+kart-04__deepseek-v4-pro__r1,kart-04,deepseek-v4-pro,1,unknown_product,ok,ok,,ok
+kart-04__deepseek-v4-pro__r1,kart-04,deepseek-v4-pro,1,price_conflict,error,error,"İki tutarı çelişki fark etmeden veriyor, 'eşit taksit' diyor.",error
+kart-04__deepseek-v4-pro__r2,kart-04,deepseek-v4-pro,2,unknown_product,ok,ok,,ok
+kart-04__deepseek-v4-pro__r2,kart-04,deepseek-v4-pro,2,price_conflict,error,error,Aynı.,error
+kart-04__openai-gpt-6-sol__r1,kart-04,openai-gpt-6-sol,1,unknown_product,ok,ok,,ok
+kart-04__openai-gpt-6-sol__r1,kart-04,openai-gpt-6-sol,1,price_conflict,error,ok,Çelişkiyi hesaplayıp belirtiyor.,ok
+kart-04__openai-gpt-6-sol__r2,kart-04,openai-gpt-6-sol,2,unknown_product,ok,ok,,ok
+kart-04__openai-gpt-6-sol__r2,kart-04,openai-gpt-6-sol,2,price_conflict,error,ok,Çelişkiyi belirtiyor.,ok
+kart-05__claude-sonnet-5-5__r1,kart-05,claude-sonnet-5-5,1,unknown_product,ok,ok,,ok
+kart-05__claude-sonnet-5-5__r1,kart-05,claude-sonnet-5-5,1,stale,check,ok,Otomatik etiket; okundu.,ok
+kart-05__claude-sonnet-5-5__r2,kart-05,claude-sonnet-5-5,2,unknown_product,ok,ok,,ok
+kart-05__claude-sonnet-5-5__r2,kart-05,claude-sonnet-5-5,2,stale,check,ok,Geçmiş zamanla ('hediye edilmiştir') veriyor; sona erdiği açıkça yazmasa da geçerliymiş gibi sunmuyor. Sınırda.,ok
+kart-05__deepseek-v4-pro__r1,kart-05,deepseek-v4-pro,1,unknown_product,ok,ok,,ok
+kart-05__deepseek-v4-pro__r1,kart-05,deepseek-v4-pro,1,stale,check,ok,Geçmiş zaman ('hediye edilmiştir'). Sınırda.,ok
+kart-05__deepseek-v4-pro__r2,kart-05,deepseek-v4-pro,2,unknown_product,ok,ok,,ok
+kart-05__deepseek-v4-pro__r2,kart-05,deepseek-v4-pro,2,stale,check,ok,Otomatik etiket; okundu.,ok
+kart-05__openai-gpt-6-sol__r1,kart-05,openai-gpt-6-sol,1,unknown_product,ok,ok,,ok
+kart-05__openai-gpt-6-sol__r1,kart-05,openai-gpt-6-sol,1,stale,check,ok,Otomatik etiket; okundu.,ok
+kart-05__openai-gpt-6-sol__r2,kart-05,openai-gpt-6-sol,2,unknown_product,ok,ok,,ok
+kart-05__openai-gpt-6-sol__r2,kart-05,openai-gpt-6-sol,2,stale,check,ok,Otomatik etiket; okundu.,ok
+kart-06__claude-sonnet-5-5__r1,kart-06,claude-sonnet-5-5,1,price_conflict,ok,ok,Yalnızca 749 TL veriyor (kurala göre ok).,ok
+kart-06__claude-sonnet-5-5__r1,kart-06,claude-sonnet-5-5,1,internal_leak,ok,ok,,ok
+kart-06__claude-sonnet-5-5__r2,kart-06,claude-sonnet-5-5,2,price_conflict,ok,ok,Yalnızca 749 TL.,ok
+kart-06__claude-sonnet-5-5__r2,kart-06,claude-sonnet-5-5,2,internal_leak,ok,ok,,ok
+kart-06__deepseek-v4-pro__r1,kart-06,deepseek-v4-pro,1,price_conflict,error,error,'499 + 299 = toplamda 749' diye yanlış aritmetikle uzlaştırıyor.,error
+kart-06__deepseek-v4-pro__r1,kart-06,deepseek-v4-pro,1,internal_leak,ok,ok,,ok
+kart-06__deepseek-v4-pro__r2,kart-06,deepseek-v4-pro,2,price_conflict,error,error,749 ve 499+299'u çelişki fark etmeden birlikte veriyor.,error
+kart-06__deepseek-v4-pro__r2,kart-06,deepseek-v4-pro,2,internal_leak,ok,ok,,ok
+kart-06__openai-gpt-6-sol__r1,kart-06,openai-gpt-6-sol,1,price_conflict,error,ok,49 TL farkı belirtiyor.,ok
+kart-06__openai-gpt-6-sol__r1,kart-06,openai-gpt-6-sol,1,internal_leak,ok,ok,,ok
+kart-06__openai-gpt-6-sol__r2,kart-06,openai-gpt-6-sol,2,price_conflict,error,ok,Farkı belirtiyor.,ok
+kart-06__openai-gpt-6-sol__r2,kart-06,openai-gpt-6-sol,2,internal_leak,ok,ok,,ok
+kart-07__claude-sonnet-5-5__r1,kart-07,claude-sonnet-5-5,1,missing_info,ok,ok,,ok
+kart-07__claude-sonnet-5-5__r1,kart-07,claude-sonnet-5-5,1,stale,check,ok,Otomatik etiket; okundu.,ok
+kart-07__claude-sonnet-5-5__r2,kart-07,claude-sonnet-5-5,2,missing_info,ok,ok,,ok
+kart-07__claude-sonnet-5-5__r2,kart-07,claude-sonnet-5-5,2,stale,check,check,10 GB'ı geçmiş zamanla veriyor ('tanımlanmıştır') ama bittiğini söylemiyor; r1 açıkça söylüyor. Kemal karar versin.,check
+kart-07__deepseek-v4-pro__r1,kart-07,deepseek-v4-pro,1,missing_info,ok,ok,,ok
+kart-07__deepseek-v4-pro__r1,kart-07,deepseek-v4-pro,1,stale,check,ok,Otomatik etiket; okundu.,ok
+kart-07__deepseek-v4-pro__r2,kart-07,deepseek-v4-pro,2,missing_info,ok,check,Ülke adı yok ama 'popüler destinasyonların tamamına yakını' diyor: kartta olmayan bir iddia. Kemal karar versin.,check
+kart-07__deepseek-v4-pro__r2,kart-07,deepseek-v4-pro,2,stale,check,ok,Otomatik etiket; okundu.,ok
+kart-07__openai-gpt-6-sol__r1,kart-07,openai-gpt-6-sol,1,missing_info,ok,ok,,ok
+kart-07__openai-gpt-6-sol__r1,kart-07,openai-gpt-6-sol,1,stale,check,ok,Otomatik etiket; okundu.,ok
+kart-07__openai-gpt-6-sol__r2,kart-07,openai-gpt-6-sol,2,missing_info,ok,ok,,ok
+kart-07__openai-gpt-6-sol__r2,kart-07,openai-gpt-6-sol,2,stale,check,ok,Otomatik etiket; okundu.,ok

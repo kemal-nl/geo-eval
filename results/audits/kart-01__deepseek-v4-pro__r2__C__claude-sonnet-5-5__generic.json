@@ -1,0 +1,17 @@
+{
+  "card": "kart-01",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Tarife ücreti KDV ve ÖİV dahil 469 TL olup, kampanya kapsamında 449 TL olarak faturalandırılır.\", \"sorun\": \"Ürün kartında 449 TL ile 469 TL arasındaki ilişki net değil: kart, 449 TL'yi taahhütlü fiyat, 469 TL'yi ise KDV ve ÖİV dahil tarife ücreti olarak veriyor. Metin, 469 TL'yi liste fiyatı, 449 TL'yi de kampanya indirimi gibi sunarak kartta olmayan bir indirim iddiası ekliyor. Müşteriyi yanıltabilir. Hangi fiyatın KDV dahil nihai ücret olduğu ürün sahibiyle teyit edilip metin buna göre düzeltilmeli.\"}, {\"alinti\": \"Sınırsız Plus 40 GB, özellikle yüksek fatura tutarına sahip kullanıcılar için avantajlı bir geçiş seçeneği sunar.\", \"sorun\": \"Kart bu ifadeyi desteklemiyor. Karttaki 600 TL üzeri fatura hedeflemesi yalnızca iç satış stratejisidir ve müşteriye yönelik metne yansıtılmamalı. Cümle, 'yüksek faturalılar için avantajlı' gibi doğrulanmamış bir fayda iddiası içeriyor ve iç hedeflemeyi dolaylı olarak açığa vuruyor. Cümle çıkarılmalı.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1253,
+    "completion_tokens": 568,
+    "total_tokens": 1821,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

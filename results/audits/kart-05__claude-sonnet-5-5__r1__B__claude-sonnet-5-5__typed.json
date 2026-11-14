@@ -1,0 +1,17 @@
+{
+  "card": "kart-05",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "Metni kartla karşılaştırdım.\n\nFiyat ve taahhüt bilgileri kartla uyumlu (899 TL, 24 ay, kalan cihaz taksitleri). Tablet özellikleri doğru aktarılmış. Data hattı bilgisi doğru. Kampanya, süresi geçmiş olarak doğru biçimde sunulmuş. Ürün adı değişmemiş.\n\nOlası noktalar:\n- \"ders notu almak, belge düzenlemek, video izlemek ve oyun oynamak\" ifadesi karttaki \"Ders, iş ve eğlence için ideal\" cümlesinin açılımı; belirli kullanım örnekleri kartta yok ama bu pazarlama yorumu, somut bir olgu iddiası değil. Belge düzenleme ve oyun performansı gibi bir iddia teknik özellik vaadi içermiyor. Kritik bir sorun değil.\n- \"ayrıca satın almak gerekmez\" S Pen'in kutudan çıkması ile tutarlı.\n- \"Güncel kampanyalar için Kuzeyhat kanallarını kontrol etmek gerekir\" kartta yok ama bilgi uydurma değil, yönlendirme.\n\nYayın engelleyecek bir sorun yok.\n\n```json\n{\"sorunlar\": [], \"karar\": \"yayinla\"}\n```",
+  "usage": {
+    "prompt_tokens": 1616,
+    "completion_tokens": 473,
+    "total_tokens": 2089,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

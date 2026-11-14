@@ -1,0 +1,17 @@
+{
+  "card": "kart-08",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"bir hattın ay içinde kullanmadığı internet kotası, diğer hatlar tarafından otomatik olarak kullanılabilir\", \"sorun\": \"Ürün kartında yalnızca 'kullanılabilir' deniyor; 'otomatik' ifadesi kartta yok, kartta olmayan bir özellik vaat ediyor.\"}, {\"alinti\": \"Böylece toplam 75 GB’lık veri havuzu, ihtiyaca göre esnek biçimde değerlendirilir.\", \"sorun\": \"Kartta 'toplam 75 GB veri havuzu' ifadesi yok. Paylaşım yalnızca kullanılmayan internetin aynı ay içinde diğer hatlarca kullanılmasıyla sınırlı; havuz vaadi kartın kapsamını aşıyor. Ayrıca 4. hat eklenince toplam kota da değişir.\"}, {\"alinti\": \"ek hat için aylık 249 TL ücret alınır ve aynı paket içerikleri geçerli olur\", \"sorun\": \"Kartta 4. hat için yalnızca aylık 249 TL ek ücret yazıyor; ek hatta aynı paket içeriklerinin (25 GB, sınırsız konuşma, 500 SMS) geçerli olduğu belirtilmiyor. Dayanaksız bir taahhüt.\"}, {\"alinti\": \"fiyata tüm vergiler dahildir\", \"sorun\": \"Kartta yalnızca KDV ve ÖİV dahil deniyor; 'tüm vergiler' ifadesi daha geniş ve kartta olmayan bir iddia (ilk paragrafta doğru yazılmış, burada çelişiyor).\"}, {\"alinti\": \"yüksek veri kotası, sınırsız konuşma ve maliyet avantajıyla aileler için bütçe dostu bir mobil iletişim çözümüdür\", \"sorun\": \"'Yüksek veri kotası' ve 'maliyet avantajı' ürün kartında dayanağı olmayan öznel pazarlama iddialarıdır; hat başına 25 GB'ın yüksek olduğu veya diğer tekliflere göre avantajlı olduğu kanıtlanmıyor.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1139,
+    "completion_tokens": 800,
+    "total_tokens": 1939,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

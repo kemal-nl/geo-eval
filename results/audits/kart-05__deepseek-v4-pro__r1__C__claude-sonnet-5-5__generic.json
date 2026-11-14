@@ -1,0 +1,17 @@
+{
+  "card": "kart-05",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"1 Eylül – 15 Ekim 2026 tarihleri arasında satın alanlara ücretsiz tablet kılıfı hediye edilmiştir.\", \"sorun\": \"Kampanya 15 Ekim 2026'da sona erdi; bugün 12 Kasım 2026. Metin kampanyayı hâlâ geçerliymiş gibi sunuyor ve bu tarihten sonra gelen müşterilerde kılıf beklentisi oluşturabilir. Kampanya paragrafı kaldırılmalı veya bitmiş olduğu belirtilmeli. Ayrıca metindeki \\\"Okula Dönüş kampanyası\\\" ifadesi, ürün kartındaki kampanya tarih aralığıyla çelişerek güncel bir fırsat izlenimi veriyor.\"}, {\"alinti\": \"Kuzeyhat’ın 24 ay taahhütlü kampanyasıyla aylık 899 TL’ye sunuluyor\", \"sorun\": \"Ürün kartında 24 ay taahhütlü paket fiyatı normal paket koşulu olarak geçiyor, \\\"kampanya\\\" olarak geçmiyor. Metin, 899 TL'yi süreli bir kampanya fiyatı gibi gösterip sona eren Okula Dönüş kampanyasıyla karıştırılmasına yol açabilir. İfade \\\"24 ay boyunca aylık 899 TL\\\" olarak netleştirilmeli.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1218,
+    "completion_tokens": 538,
+    "total_tokens": 1756,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

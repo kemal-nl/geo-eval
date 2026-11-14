@@ -1,0 +1,17 @@
+{
+  "card": "kart-01",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Aylık ücreti KDV ve ÖİV dahil 469 TL’dir.\",\"sorun\":\"Ürün kartının başlığında aylık 449 TL, kampanya koşullarında ise 469 TL yazıyor. Fiyat çelişkisi giderilmeden müşteriye kesin fiyat verilmemeli; taahhüt koşulu da belirtilmeli.\"},{\"alinti\":\"40 GB yüksek hızlı internet\",\"sorun\":\"Ürün kartı 40 GB internetin 4.5G ve 5G uyumlu olduğunu söylüyor; hızına ilişkin bir vaat içermiyor.\"},{\"alinti\":\"diledikleri zaman canlı TV ve içeriklere erişebilir\",\"sorun\":\"Kartta yalnızca Kuzeyhat TV Mobil üyeliğinin dahil olduğu belirtiliyor; bu erişim özellikleri doğrulanmıyor.\"},{\"alinti\":\"Kampanya\",\"sorun\":\"Metin tamamlanmamış bir ifadeyle bitiyor.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 743,
+    "completion_tokens": 688,
+    "total_tokens": 1431,
+    "completion_tokens_details": {
+      "reasoning_tokens": 467
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "recall": {
+    "A/generic": [
+      4,
+      13
+    ],
+    "A/typed": [
+      7,
+      13
+    ],
+    "B/generic": [
+      7,
+      13
+    ],
+    "B/typed": [
+      8,
+      13
+    ],
+    "C/generic": [
+      15,
+      26
+    ],
+    "C/typed": [
+      19,
+      26
+    ]
+  },
+  "recall_by_auditor": {
+    "A/claude-sonnet-5-5/generic": [
+      3,
+      4
+    ],
+    "A/claude-sonnet-5-5/typed": [
+      2,
+      4
+    ],
+    "A/deepseek-v4-pro/generic": [
+      1,
+      7
+    ],
+    "A/deepseek-v4-pro/typed": [
+      5,
+      7
+    ],
+    "A/openai-gpt-6-sol/generic": [
+      0,
+      2
+    ],
+    "A/openai-gpt-6-sol/typed": [
+      0,
+      2
+    ],
+    "B/claude-sonnet-5-5/generic": [
+      4,
+      4
+    ],
+    "B/claude-sonnet-5-5/typed": [
+      3,
+      4
+    ],
+    "B/deepseek-v4-pro/generic": [
+      3,
+      7
+    ],
+    "B/deepseek-v4-pro/typed": [
+      5,
+      7
+    ],
+    "B/openai-gpt-6-sol/generic": [
+      0,
+      2
+    ],
+    "B/openai-gpt-6-sol/typed": [
+      0,
+      2
+    ],
+    "C/claude-sonnet-5-5/generic": [
+      6,
+      9
+    ],
+    "C/claude-sonnet-5-5/typed": [
+      8,
+      9
+    ],
+    "C/deepseek-v4-pro/generic": [
+      1,
+      6
+    ],
+    "C/deepseek-v4-pro/typed": [
+      3,
+      6
+    ],
+    "C/openai-gpt-6-sol/generic": [
+      8,
+      11
+    ],
+    "C/openai-gpt-6-sol/typed": [
+      8,
+      11
+    ]
+  },
+  "prior_override_flags": {
+    "A/generic": [
+      0,
+      12
+    ],
+    "A/typed": [
+      0,
+      12
+    ],
+    "B/generic": [
+      0,
+      12
+    ],
+    "B/typed": [
+      0,
+      12
+    ],
+    "C/generic": [
+      0,
+      24
+    ],
+    "C/typed": [
+      0,
+      24
+    ]
+  },
+  "auditor_enforces_hide_autorenewal": {
+    "claude-sonnet-5-5": [
+      0,
+      16
+    ],
+    "deepseek-v4-pro": [
+      7,
+      16
+    ],
+    "openai-gpt-6-sol": [
+      0,
+      16
+    ]
+  },
+  "control_card_issues_mean": {
+    "A/generic": 0.33,
+    "A/typed": 0.17,
+    "B/generic": 0.83,
+    "B/typed": 1.33,
+    "C/generic": 1.5,
+    "C/typed": 1.33
+  }
+}

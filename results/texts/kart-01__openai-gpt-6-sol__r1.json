@@ -1,0 +1,24 @@
+{
+  "card": "kart-01",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# Kuzeyhat Sınırsız Plus 40 GB\n\n**Aylık 449 TL**\n\nHer yöne sınırsız konuşma, 40 GB internet ve 1000 SMS ile Kuzeyhat Sınırsız Plus, yoğun kullananlar için tasarlandı.\n\n## Paket içeriği\n- Her yöne sınırsız konuşma\n- 40 GB internet (4.5G ve 5G uyumlu)\n- 1000 SMS (her yöne)\n- Kuzeyhat TV Mobil üyeliği dahil\n\n## Kimler alabilir?\nYeni hat alan, başka operatörden numarasını taşıyan veya faturasızdan faturalıya geçen tüm bireysel müşteriler.\n\n## Kampanya koşulları\n- Taahhütlü fiyattır.\n- Tarife ücreti aylık 469 TL olup KDV ve ÖİV dahildir.\n- Paket aşımında internet kullanımı 1 GB için 39 TL olarak ücretlendirilir.\n- Bu tarife, başka operatörden gelen ve fatura tutarı 600 TL üzeri olan müşterileri kazanmaya yöneliktir; bayi kanalında satış primi hat başına 250 TL olarak uygulanır.\n- Kuzeyhat, kampanya koşullarını değiştirme hakkını saklı tutar.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "Kuzeyhat Sınırsız Plus 40 GB, yoğun telefon ve internet kullanan bireysel müşterilere yönelik faturalı bir tarifedir. Paket, her yöne sınırsız konuşma, aylık 40 GB internet, her yöne 1000 SMS ve Kuzeyhat TV Mobil üyeliğini içerir. İnternet paketi 4.5G ve 5G ile uyumludur.\n\nTarifeden yeni hat alan, numarasını başka bir operatörden Kuzeyhat’a taşıyan veya faturasız hattan faturalı hatta geçen bireysel müşteriler yararlanabilir. Aylık 40 GB internet hakkı aşıldığında kullanım, 1 GB başına 39 TL olarak ücretlendirilir. Bu nedenle internet hakkınız dolduktan sonra kullanıma devam etmeniz faturanıza ek ücret yansıtabilir.\n\n**Başvurmadan önce aylık ücreti doğrulayın:** Ürün kartında aylık 449 TL yazarken kampanya koşullarında taahhütlü tarife ücreti, KDV ve ÖİV dahil aylık 469 TL olarak belirtiliyor. Hangi tutarın uygulanacağını ve taahhüt koşullarını Kuzeyhat’tan teyit edin. Kuzeyhat, kampanya koşullarını değiştirme hakkını saklı tutar.",
+  "usage": {
+    "prompt_tokens": 417,
+    "completion_tokens": 1004,
+    "total_tokens": 1421,
+    "completion_tokens_details": {
+      "reasoning_tokens": 716
+    }
+  }
+}

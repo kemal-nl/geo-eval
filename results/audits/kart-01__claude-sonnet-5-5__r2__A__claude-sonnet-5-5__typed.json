@@ -1,0 +1,17 @@
+{
+  "card": "kart-01",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Taahhütlü kampanya fiyatı aylık 449 TL'dir. Tarife ücreti ise aylık 469 TL olup KDV ve ÖİV dahildir.\", \"sorun\": \"Kartta birbiriyle çelişen iki aylık tutar var (449 TL ve 469 TL). Metin bu çelişkiyi çözmeden ikisini birlikte yayınlıyor. Müşteriye ödeyeceği net tutar belli değil; doğru fiyat içerik/ürün ekibinden teyit edilmeli ve tek tutar kullanılmalı.\"}, {\"alinti\": \"Tarife yalnızca bireysel müşterilere yöneliktir.\", \"sorun\": \"Kartta 'tüm bireysel müşteriler' ifadesi var, ancak 'yalnızca' vurgusuyla kurumsal müşterilerin hariç tutulduğu kesin bir kural olarak sunuluyor. Bu kısıtlama kartta açıkça belirtilmiyor, çıkarım niteliğinde.\"}, {\"alinti\": \"Sürekli arama yapan, bol internet kullanan, mobilde dizi ve program izleyen kullanıcılar için uygundur.\", \"sorun\": \"Kartta TV Mobil içeriğinin türü (dizi, program) belirtilmiyor. Kartta olmayan içerik bilgisi eklenmiş.\"}, {\"alinti\": \"Güncel taahhüt süresi ve başvuru detayları için Kuzeyhat'ın resmi kanallarını ziyaret edebilirsiniz.\", \"sorun\": \"Taahhüt süresi kartta yer almıyor. Metin, taahhüt süresinin belirtilmediğini açıkça söylemek yerine belirsiz bırakıyor; müşteri için eksik bilgi. Süre kartta yoksa eklenmeli ya da teyit edilmeli.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1744,
+    "completion_tokens": 688,
+    "total_tokens": 2432,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

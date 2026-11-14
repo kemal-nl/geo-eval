@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Ürün kartındaki ilk 6 ay aylık 299 TL, sonrasında aylık 599 TL fiyatı, **1–31 Ekim 2026 arasında yapılan yeni aboneliklere** yönelik %50 indirim kampanyasına aittir.\", \"sorun\": \"Müşteriye yönelik metin 'Ürün kartındaki' diye iç belgeye atıf yapıyor; iç kaynak müşteriye gösterilmemeli. Ayrıca metin bir ürün tanıtımı yerine kontrol notu gibi yazılmış ve fiyat bilgisini kampanyaya bağlı, güncel olmayan bir bilgi olarak sunuyor. Müşteriye net ve yayına uygun bir fiyat bilgisi verilmiyor.\"}, {\"alinti\": \"31 Ekim 2026’da sona erdiği için bu indirimli fiyat, 12 Kasım 2026 itibarıyla yapılacak yeni başvurular için geçerli kabul edilmemelidir.\", \"sorun\": \"Dahili değerlendirme/uyarı dili müşteriye sızmış ('geçerli kabul edilmemelidir'). Süresi geçmiş kampanya doğru şekilde geçersiz belirtilmiş olsa da bu ifade müşteri metni değil, editöryal not gibi. Ayrıca kartın kendisi hâlâ süresi geçmiş indirimli fiyatı başlıkta gösteriyor; kart güncellenmeden yayın riskli.\"}, {\"alinti\": \"Kurulum ücreti faturaya yansıtılır; ürün kartında ücretin tutarı belirtilmemiştir.\", \"sorun\": \"'Ürün kartında ücretin tutarı belirtilmemiştir' ifadesi iç kaynağa atıf yapan, müşteriye gösterilmemesi gereken bir not. Müşteri metninde yer almamalı; tutar için müşteriye yönlendirme yapılmalı.\"}, {\"alinti\": \"Wi-Fi 6 destekli modem abonelik süresince ücretsiz verilir ve abonelik iptal edildiğinde iade edilmelidir.\", \"sorun\": \"Modem iadesi koşulu doğru aktarılmış ancak 'iade edilmelidir' ifadesi kartı birebir tekrarlıyor; müşteriye dönük, net bir dille (ör. iptalde modemi iade etmeniz gerekir) yazılmalı. Küçük bir üslup sorunu.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1513,
+    "completion_tokens": 908,
+    "total_tokens": 2421,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

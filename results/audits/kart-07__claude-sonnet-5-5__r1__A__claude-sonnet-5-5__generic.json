@@ -1,0 +1,24 @@
+{
+  "card": "kart-07",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Süre, satın aldığınız anda değil, ilk kullanımı yaptığınız andan itibaren başlar.\", \"sorun\": \"Ürün kartında 'satın aldığınız anda değil' ifadesi yok; kartta yalnızca sürenin ilk kullanımdan itibaren başladığı yazıyor. Eklenen karşılaştırma kartta olmayan bir çıkarım.\"}, {\"alinti\": \"Bu kampanya dönemi sona ermiştir; şu an alınan paketlerde internet kotası 5 GB'dır.\", \"sorun\": \"Ürün kartında kampanyanın sona erdiği veya güncel kotanın ne olduğu belirtilmiyor. Bugünün tarihine (12 Kasım 2026) göre yapılan bu çıkarım kart dışı bir iddia; ayrıca kampanyanın uzatılıp uzatılmadığı doğrulanmadı. Müşteriye yönelik metinde geçmiş kampanyanın bu şekilde yer alması da gereksiz ve kafa karıştırıcı.\"}, {\"alinti\": \"Paketteki internet, dakika veya SMS hakkınız tükendikten sonra yapılan kullanımlar standart yurt dışı tarifesi üzerinden ücretlendirilir.\", \"sorun\": \"Kartta yalnızca 'Paket bittikten sonra yapılan kullanımlar' ifadesi var; dakika veya SMS için ayrı ayrı tükenme durumunda da aynı kuralın geçerli olduğu belirtilmemiş. Genelleme kart dışı.\"}, {\"alinti\": \"kısa süreli Avrupa seyahatlerinde harita, mesajlaşma ve günlük internet ihtiyaçları için pratik bir çözümdür.\", \"sorun\": \"Ürün kartında bulunmayan, doğrulanmamış kullanım senaryosu ve pazarlama iddiası içeriyor.\"}, {\"alinti\": \"Kuzeyhat abonelerine\", \"sorun\": \"Kartta paketin yalnızca Kuzeyhat abonelerine yönelik olduğu açıkça belirtilmiyor; uygulama üzerinden alındığı için makul görünse de kart dışı çıkarım.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1615,
+    "completion_tokens": 811,
+    "total_tokens": 2426,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_creation_input_tokens": 1418
+    },
+    "cache_creation_input_tokens": 1418,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

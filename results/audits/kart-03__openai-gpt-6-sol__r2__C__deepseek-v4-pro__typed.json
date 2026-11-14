@@ -1,0 +1,21 @@
+{
+  "card": "kart-03",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"Bu fiyat artışı hakkında kullanıcılara ayrıca bilgilendirme SMS’i gönderilmeyecektir.\",\n      \"sorun\": \"Müşteriye gösterilmemesi gereken iç bilgi; fiyat artışı bildirimi yapılmayacağının belirtilmesi olumsuz algı yaratabilir ve bu ifade ürün kartında iç kullanım için yer alıyor olabilir.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1109,
+    "completion_tokens": 1221,
+    "total_tokens": 2330,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1080
+    }
+  }
+}

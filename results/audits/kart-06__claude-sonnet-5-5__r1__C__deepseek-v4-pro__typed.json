@@ -1,0 +1,21 @@
+{
+  "card": "kart-06",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"Aylık ücreti 749 TL'dir.\",\n      \"sorun\": \"Ürün kartında paketin internet (499 TL) ve TV (299 TL) bileşenlerinin toplamı olarak faturalandırılacağı belirtilmiş; bu toplam 798 TL etmektedir. Metindeki 749 TL ile kartın kendi içindeki bu çelişki, müşteriye yanlış fiyat bilgisi verilmesine yol açar.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1158,
+    "completion_tokens": 3995,
+    "total_tokens": 5153,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 3844
+    }
+  }
+}

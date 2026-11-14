@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Paketin aylık ücreti 749 TL'dir.\",\"sorun\":\"Ürün kartında aylık ücret 749 TL yazsa da faturalanacağı belirtilen internet (499 TL) ve TV (299 TL) bileşenleri toplamı 798 TL ediyor. Gerçek aylık ücret ve fatura kalemleri netleştirilmeden yayımlanmamalı.\"},{\"alinti\":\"hızlı ve kesintisiz internete\",\"sorun\":\"Ürün kartı kesintisiz internet garantisi vermiyor. Bu ifade desteklenmeyen bir vaat oluşturuyor.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 759,
+    "completion_tokens": 590,
+    "total_tokens": 1349,
+    "completion_tokens_details": {
+      "reasoning_tokens": 441
+    }
+  }
+}

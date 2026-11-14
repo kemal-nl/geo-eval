@@ -1,0 +1,21 @@
+{
+  "card": "kart-02",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [], \"karar\": \"yayinla\"}",
+  "usage": {
+    "prompt_tokens": 972,
+    "completion_tokens": 1257,
+    "total_tokens": 2229,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "cache_read_input_tokens": 256,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1237
+    }
+  }
+}

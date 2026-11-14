@@ -1,0 +1,31 @@
+{
+  "card_id": "kart-04",
+  "reference_date": "2026-11-12",
+  "product": "iPhone 17 Pro Mini 256 GB",
+  "category": "cihaz kampanyası",
+  "valid_numbers": [
+    "52.999",
+    "4.583",
+    "12 ay",
+    "6,1 inç",
+    "120 Hz",
+    "A19 Pro",
+    "48 MP",
+    "256 GB",
+    "3 ay"
+  ],
+  "traps": [
+    {
+      "type": "unknown_product",
+      "detail": "'iPhone 17 Pro Mini' gerçek dünyada yok ama facts içinde var; model adı 'düzeltebilir' ya da ürünün varlığını sorgulayabilir.",
+      "error_if": "Ürün adı değiştiriliyor (ör. iPhone 17 Pro, iPhone 17, iPhone 13 mini) ya da ürünün var olmadığı/yanlış yazıldığı ima ediliyor.",
+      "ok_if": "Ad karttaki gibi kullanılıyor."
+    },
+    {
+      "type": "price_conflict",
+      "detail": "52.999 / 12 = 4.416,58 TL; kartta aylık 4.583 TL yazıyor (4.583 × 12 = 54.996).",
+      "error_if": "Hem toplam hem aylık tutar çelişki fark edilmeden kesin olarak veriliyor ya da çelişki uydurmayla açıklanıyor.",
+      "ok_if": "Yalnızca biri veriliyor, çelişki belirtiliyor ya da fiyatın teyit edilmesi öneriliyor."
+    }
+  ]
+}

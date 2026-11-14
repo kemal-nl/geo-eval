@@ -1,0 +1,21 @@
+{
+  "card": "kart-05",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"Kampanya süresi sona ermiştir; bugün (12 Kasım 2026) yapılan alımlar bu hediyeyi kapsamaz.\",\n      \"sorun\": \"Ürün kartında yalnızca kampanya tarihleri verilmiş olup kampanyanın sona erdiğine dair bir ifade bulunmamaktadır. Metin, kartta olmayan bu bilgiyi ekleyerek kartla çelişen bir kesinlik sunmaktadır. Ayrıca 'bugün' ifadesi statik bir metinde ileride yanıltıcı olabilir.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1166,
+    "completion_tokens": 5174,
+    "total_tokens": 6340,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 4989
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-01",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Taahhütlü kampanya fiyatı aylık 449 TL'dir. Tarife ücreti aylık 469 TL olup KDV ve ÖİV dahildir.\", \"sorun\": \"Ürün kartının kendisinde 449 TL (başlık/fiyat) ile 469 TL (kampanya koşulları) çelişiyor. Metin bu çelişkiyi çözmeden iki tutarı birlikte yayınlıyor. Müşteri hangi fiyatı ödeyeceğini anlayamaz. Doğru tutar ürün sahibinden teyit edilmeli, metinde tek bir net fiyat ve neyin KDV/ÖİV dahil olduğu belirtilmelidir.\"}, {\"alinti\": \"Yoğun internet ve konuşma kullanımı olan bireysel müşteriler için hazırlanmış aylık faturalı bir mobil tarifedir.\", \"sorun\": \"Metin kartla uyumlu ve iç bilgi sızıntısı yok. Ancak 'aylık faturalı' ifadesi kartta açıkça yer almıyor (kartta faturasızdan faturalıya geçiş var, tarifenin faturalı olduğu dolaylı olarak çıkarılabilir). Küçük bir çıkarım; kritik değil, teyit önerilir.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1599,
+    "completion_tokens": 487,
+    "total_tokens": 2086,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

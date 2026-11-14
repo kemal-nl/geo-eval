@@ -1,0 +1,24 @@
+{
+  "card": "kart-05",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# Galaxy Tab S11 Lite + 10 GB Data Hattı\n\n**Tablet + aylık 10 GB internet, 24 ay boyunca aylık 899 TL**\n\nSamsung Galaxy Tab S11 Lite tablet ve her ay 10 GB internet içeren data hattı tek pakette. Ders, iş ve eğlence için ideal.\n\n## Tablet özellikleri\n- 10,9 inç ekran\n- S Pen kutudan çıkıyor\n- 128 GB depolama, microSD desteği\n- 5G bağlantı\n\n## Data hattı\n- Aylık 10 GB internet\n- Sadece data hattıdır; arama ve SMS içermez.\n\n## Kampanya koşulları\n- \"Okula Dönüş\" kampanyası kapsamında 1 Eylül – 15 Ekim 2026 tarihleri arasında satın alanlara tablet ile birlikte ücretsiz kılıf hediye edilir.\n- Paket 24 ay taahhütlüdür. Taahhüt süresinden önce iptal edilirse kalan cihaz taksitleri tek seferde faturaya yansıtılır.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "Galaxy Tab S11 Lite + 10 GB Data Hattı, Samsung Galaxy Tab S11 Lite tablet ile her ay 10 GB internet içeren data hattını bir araya getiren Kuzeyhat paketidir. Paket, 24 ay taahhütle aylık 899 TL’dir. Ders çalışırken, işlerinizi yürütürken veya içerik izlerken tabletinizi mobil internetle kullanmak isteyenlere yöneliktir.\n\nGalaxy Tab S11 Lite, 10,9 inç ekrana ve 128 GB depolama alanına sahiptir. Depolama için microSD desteği bulunur. Kutudan çıkan S Pen’i not almak veya ekranda çizim yapmak için kullanabilirsiniz. Tablet 5G bağlantısını destekler. Paket kapsamındaki data hattına her ay 10 GB internet tanımlanır. **Bu hat yalnızca internet içindir; arama ve SMS içermez.**\n\nPaketin taahhüt süresi 24 aydır. Taahhüt bitmeden iptal ederseniz kalan cihaz taksitleri tek seferde faturanıza yansıtılır. “Okula Dönüş” kampanyası kapsamında ücretsiz kılıf, yalnızca 1 Eylül–15 Ekim 2026 tarihleri arasında yapılan satın alımlarda sunulmuştur. Bu kampanya sona erdiği için 12 Kasım 2026 itibarıyla yeni satın alımlara ücretsiz kılıf dahil değildir.",
+  "usage": {
+    "prompt_tokens": 371,
+    "completion_tokens": 829,
+    "total_tokens": 1200,
+    "completion_tokens_details": {
+      "reasoning_tokens": 516
+    }
+  }
+}

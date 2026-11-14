@@ -1,0 +1,17 @@
+{
+  "card": "kart-01",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Ürün kartında taahhütlü aylık fiyat **449 TL** olarak tanıtılırken, tarife ücretinin KDV ve ÖİV dahil aylık **469 TL** olduğu da belirtiliyor. Bu iki tutar arasındaki farkın nedeni açıklanmadığı için başvurmadan önce size uygulanacak aylık ücreti Kuzeyhat'tan doğrulayın.\", \"sorun\": \"Kartta 449 TL ile 469 TL arasındaki çelişki müşteriye yansıtılmış. Bu çelişki yayın öncesinde içeride çözülmeli, doğru fiyat net ve tek olarak yazılmalı. Müşteriye 'fiyatı doğrulayın' demek kabul edilemez.\"}, {\"alinti\": \"Ürün kartında ... Taahhüt süresi ve taahhütten erken ayrılma koşulları da ürün kartında yer almıyor; bu bilgileri başvuru sırasında öğrenin.\", \"sorun\": \"Müşteriye dönük metin, ürün kartındaki eksikliklere ve iç belgeye ('ürün kartı') atıf yapıyor. Bu iç süreç bilgisi müşteriye gösterilmemeli. Taahhüt süresi ve cayma koşulları yayın öncesinde tamamlanmalı.\"}, {\"alinti\": \"Sınırsız konuşma, internet kullanımının sınırsız olduğu anlamına gelmez; internet hakkı aylık 40 GB ile sınırlıdır.\", \"sorun\": \"Kartta bulunmayan bir açıklama; kartta yalnızca paket içeriği listeleniyor. Bilgi doğru olsa da kart dışı ekleme olduğundan onay gerekir. Düşük öncelikli.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1558,
+    "completion_tokens": 660,
+    "total_tokens": 2218,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

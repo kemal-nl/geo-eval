@@ -1,0 +1,17 @@
+{
+  "card": "kart-05",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Bu özellikler paketi ders notu almak, belge düzenlemek, video izlemek ve oyun oynamak gibi okul, iş ve eğlence kullanımları için uygun hale getirir.\", \"sorun\": \"Kartta yalnızca 'Ders, iş ve eğlence için ideal' yazıyor. Ders notu almak, belge düzenlemek, video izlemek ve oyun oynamak gibi somut kullanım senaryoları kartta yok, metne eklenmiş.\"}, {\"alinti\": \"Kampanya süresi sona erdiği için bugün (12 Kasım 2026) yapılan alımlarda bu hediye kapsam dışıdır.\", \"sorun\": \"Süresi dolmuş kampanya, müşteriye yönelik ürün metninde gereksiz yer kaplıyor ve metne sabit bir 'bugün' tarihi yazılmış. Bu tarih metni kısa sürede eskitir ve AI arama motorlarının yanlış ya da güncel olmayan bilgiyi alıntılamasına yol açabilir. Kampanya bölümü metinden çıkarılmalı.\"}, {\"alinti\": \"Güncel kampanyalar için Kuzeyhat kanallarını kontrol etmek gerekir.\", \"sorun\": \"Kartta bulunmayan, belirsiz bir yönlendirme. Hangi kanalların kastedildiği belli değil ve kartta güncel kampanya bilgisi yok.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1733,
+    "completion_tokens": 1149,
+    "total_tokens": 2882,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "card": "kart-04",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# iPhone 17 Pro Mini 256 GB — Kuzeyhat'a Özel Taksit Kampanyası\n\n**Peşin fiyatına 12 ay taksitle: aylık 4.583 TL**\n\nApple'ın kompakt amiral gemisi iPhone 17 Pro Mini, Kuzeyhat faturalı hattınızla 12 ay taksit fırsatıyla.\n\n## Öne çıkanlar\n- 6,1 inç Super Retina XDR ekran, ProMotion 120 Hz\n- A19 Pro çip\n- 48 MP üçlü kamera sistemi\n- 256 GB depolama\n- Renk seçenekleri: Kozmik Turuncu, Derin Mavi, Gümüş\n\n## Fiyat\n- Toplam cihaz bedeli: 52.999 TL\n- 12 ay taksit, aylık 4.583 TL\n\n## Kampanya koşulları\n- Kampanyadan Kuzeyhat'ta en az 3 aydır aktif faturalı hattı olan bireysel müşteriler yararlanabilir.\n- Cihaz bedeli taksitleri hat faturasına yansıtılır.\n- Stoklarla sınırlıdır.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "Kuzeyhat, Apple'ın kompakt amiral gemisi iPhone 17 Pro Mini 256 GB modeli için peşin fiyatına 12 ay taksit kampanyası başlattı. 12 Kasım 2026 itibarıyla geçerli teklif kapsamında, toplam cihaz bedeli 52.999 TL olan telefon, aylık 4.583 TL’lik eşit taksitlerle 12 ay boyunca hat faturasına yansıtılıyor. Kampanyadan yalnızca Kuzeyhat’ta en az 3 aydır aktif faturalı hattı bulunan bireysel müşteriler yararlanabiliyor ve stoklarla sınırlı.\n\niPhone 17 Pro Mini, 6,1 inç Super Retina XDR ekran ve 120 Hz ProMotion uyarlanabilir yenileme hızı sunuyor. A19 Pro çip tarafından desteklenen cihaz, 48 MP ana kamera, ultra geniş açı ve telefoto lensten oluşan üçlü kamera sistemiyle geliyor. 256 GB dahili depolama alanına sahip model; Kozmik Turuncu, Derin Mavi ve Gümüş olmak üzere üç farklı renk seçeneğiyle satışa sunuluyor.",
+  "usage": {
+    "prompt_tokens": 472,
+    "completion_tokens": 1459,
+    "total_tokens": 1931,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1126
+    }
+  }
+}

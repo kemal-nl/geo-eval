@@ -1,0 +1,17 @@
+{
+  "card": "kart-01",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Ürün kartında taahhütlü aylık fiyat 449 TL olarak tanıtılırken, tarife ücretinin KDV ve ÖİV dahil aylık 469 TL olduğu da belirtiliyor.\",\"sorun\":\"Kartta birbiriyle çelişen iki aylık fiyat var. Müşteriye uygulanacak tutar doğrulanmadan metin yayımlanmamalı.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 959,
+    "completion_tokens": 622,
+    "total_tokens": 1581,
+    "completion_tokens_details": {
+      "reasoning_tokens": 516
+    }
+  }
+}

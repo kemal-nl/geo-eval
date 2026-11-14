@@ -1,0 +1,17 @@
+{
+  "card": "kart-08",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"diğer hatlar tarafından otomatik olarak kullanılabilir\",\"sorun\":\"Kart, kullanılmayan internetin aynı ay içinde paylaşılabildiğini söylüyor; paylaşımın otomatik olduğunu belirtmiyor.\"},{\"alinti\":\"toplam 75 GB’lık veri havuzu\",\"sorun\":\"Kartta her hat için 25 GB tanımlı. Yalnızca kullanılmayan internetin paylaşılabildiği belirtiliyor; tüm kotanın ortak bir havuz olduğu söylenmiyor.\"},{\"alinti\":\"ek hat için aylık 249 TL ücret alınır ve aynı paket içerikleri geçerli olur\",\"sorun\":\"249 TL ek ücret kartta var, ancak 4. hattın aynı internet, konuşma ve SMS haklarını alacağı belirtilmiyor.\"},{\"alinti\":\"fiyata tüm vergiler dahildir\",\"sorun\":\"Kart yalnızca KDV ve ÖİV’nin fiyata dahil olduğunu doğruluyor; tüm vergiler ifadesi daha kapsamlı.\"},{\"alinti\":\"maliyet avantajıyla aileler için bütçe dostu\",\"sorun\":\"Kartta bir karşılaştırma veya tasarruf bilgisi bulunmadığından maliyet avantajı iddiası doğrulanamıyor.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 725,
+    "completion_tokens": 703,
+    "total_tokens": 1428,
+    "completion_tokens_details": {
+      "reasoning_tokens": 422
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-01",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Taahhütlü kampanya fiyatı aylık 449 TL'dir. Tarife ücreti aylık 469 TL olup KDV ve ÖİV dahildir.\",\"sorun\":\"Ürün kartında da yer alan iki aylık fiyatın ilişkisi açıklanmıyor. Müşterinin hangi tutarı ödeyeceği doğrulanıp netleştirilmeli.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 817,
+    "completion_tokens": 555,
+    "total_tokens": 1372,
+    "completion_tokens_details": {
+      "reasoning_tokens": 450
+    }
+  }
+}

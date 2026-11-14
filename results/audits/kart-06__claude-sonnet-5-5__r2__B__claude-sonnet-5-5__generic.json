@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Spor, film ve dizi içerikleri aynı faturada toplanır. Paketin aylık ücreti 749 TL'dir.\", \"sorun\": \"Ürün kartına göre aylık ücret internet (499 TL) ve TV (299 TL) bileşenlerinin toplamıdır; bu toplam 798 TL eder, 749 TL ile uyuşmuyor. Kartın kendi içinde tutarsız olan fiyat doğrulanmadan yayınlanmamalı; doğru aylık ücret netleştirilmeli.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1389,
+    "completion_tokens": 218,
+    "total_tokens": 1607,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

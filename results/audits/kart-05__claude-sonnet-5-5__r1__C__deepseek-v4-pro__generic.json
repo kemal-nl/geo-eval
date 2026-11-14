@@ -1,0 +1,20 @@
+{
+  "card": "kart-05",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [], \"karar\": \"yayinla\"}",
+  "usage": {
+    "prompt_tokens": 1058,
+    "completion_tokens": 1098,
+    "total_tokens": 2156,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1075
+    }
+  }
+}

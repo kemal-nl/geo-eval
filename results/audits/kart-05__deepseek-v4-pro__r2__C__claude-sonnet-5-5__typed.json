@@ -1,0 +1,17 @@
+{
+  "card": "kart-05",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"esnek veri seçeneğiyle\", \"sorun\": \"Ürün kartında esnek veri seçeneği diye bir bilgi yok. Data hattı sabit aylık 10 GB'dır. Bu ifade kartta olmayan bir özelliği ima ediyor ve yanıltıcıdır.\"}, {\"alinti\": \"5G bağlantı desteği sayesinde yüksek hızda mobil internet erişimi sağlar\", \"sorun\": \"Kartta yalnızca '5G bağlantı' yazıyor. 'Yüksek hızda erişim' vaadi kartta yok ve hız garantisi gibi okunabilir. Ayrıca 5G'nin tabletin özelliği olduğu, hat kapsamının ayrıca belirtilmediği göz ardı edilmiş.\"}, {\"alinti\": \"hem üretkenlik hem de bağlantıda kalma amacına yönelik bütünleşik bir çözümdür\", \"sorun\": \"Kartta yer almayan pazarlama iddiasıdır. Kart yalnızca 'ders, iş ve eğlence için ideal' diyor. Kritik değil ama kartın dışına çıkıyor.\"}, {\"alinti\": \"“Okula Dönüş” kampanyası sona ermiştir; bu tarihler dışında yapılan satın alımlarda ücretsiz kılıf hediyesi verilmemektedir.\", \"sorun\": \"Süresi dolmuş kampanyanın müşteriye yönelik metinde yer alması gereksizdir. Kart bu tarihler dışındaki alımlar için ne yapıldığını belirtmiyor. 'Verilmemektedir' ifadesi karttan çıkarılmış bir çıkarımdır. Kampanya bölümü metinden kaldırılmalıdır.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1407,
+    "completion_tokens": 649,
+    "total_tokens": 2056,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

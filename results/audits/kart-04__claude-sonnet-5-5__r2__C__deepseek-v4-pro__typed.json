@@ -1,0 +1,21 @@
+{
+  "card": "kart-04",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"Yayın öncesi not: Ürün kartındaki rakamlar tutmuyor. 12 × 4.583 TL = 54.996 TL ediyor ve bu, 52.999 TL'lik toplam bedelden yaklaşık 2.000 TL fazla. Bu yüzden kartta geçen \\\"peşin fiyatına taksit\\\" ifadesini metne almadım. Yayınlamadan önce doğru taksit tutarını (52.999 / 12 ≈ 4.417 TL) ya da vade farkı olup olmadığını teyit etmenizi öneririm.\",\n      \"sorun\": \"Müşteriye gösterilmemesi gereken iç bilgi (yayın öncesi not) metne sızmış.\"\n    },\n    {\n      \"alinti\": \"Toplam cihaz bedeli 52.999 TL, aylık taksit tutarı 4.583 TL'dir.\",\n      \"sorun\": \"Fiyat çelişkisi: 12 × 4.583 TL = 54.996 TL, toplam bedel 52.999 TL ile uyuşmuyor.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1244,
+    "completion_tokens": 2020,
+    "total_tokens": 3264,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1704
+    }
+  }
+}

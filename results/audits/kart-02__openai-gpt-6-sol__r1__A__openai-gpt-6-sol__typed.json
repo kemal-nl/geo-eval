@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Ürün kartındaki kampanya\",\"sorun\":\"Müşteriye yönelik metinde dahili kaynak olan ürün kartına atıf yapılmamalı.\"},{\"alinti\":\"ilk 6 ay aylık 299 TL, sonraki aylarda ise 599 TL\",\"sorun\":\"Kart bu fiyatları %50 indirim olarak tanımlıyor; 599 TL’nin %50 indirimli tutarı 299,50 TL’dir. Fiyat ile indirim oranı yayın öncesinde teyit edilmeli.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 927,
+    "completion_tokens": 940,
+    "total_tokens": 1867,
+    "completion_tokens_details": {
+      "reasoning_tokens": 807
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "card": "kart-07",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# Kuzeyhat Yurt Dışı Avrupa Paketi 5 GB\n\n**7 gün geçerli, 549 TL**\n\nAvrupa seyahatlerinizde Türkiye'deki gibi bağlı kalın. 5 GB internet ve 60 dakika konuşma, 7 gün boyunca.\n\n## Paket içeriği\n- 5 GB internet\n- 60 dakika (bulunduğunuz ülkeden Türkiye'ye ve yerel aramalar)\n- 60 SMS\n\n## Geçerli ülkeler\nPaket, Avrupa'daki 40'tan fazla ülkede geçerlidir.\n\n## Koşullar\n- Paket, yurt dışına çıkmadan önce veya yurt dışındayken Kuzeyhat uygulamasından alınabilir.\n- Paket süresi, ilk kullanımın yapıldığı andan itibaren başlar.\n- \"Yaz Seyahati\" kampanyası kapsamında 1 Haziran – 30 Eylül 2026 tarihleri arasında alınan paketlerde internet kotası 10 GB olarak tanımlanır.\n- Paket bittikten sonra yapılan kullanımlar standart yurt dışı tarifesinden ücretlendirilir.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "Kuzeyhat Yurt Dışı Avrupa Paketi 5 GB, Avrupa seyahatlerinizde 7 gün boyunca kesintisiz bağlantı sağlayan, uygun fiyatlı bir roaming paketidir. Paket ücreti 549 TL olup, içeriğinde 5 GB internet, 60 dakika konuşma (bulunduğunuz ülkeden Türkiye’ye ve yerel aramalar) ve 60 SMS bulunur. Geçerlilik alanı 40’tan fazla Avrupa ülkesini kapsar; popüler destinasyonların tamamına yakını bu kapsamdadır.\n\nPaket, yurt dışına çıkmadan önce veya seyahat sırasında Kuzeyhat mobil uygulaması üzerinden kolayca satın alınabilir. 7 günlük kullanım süresi, paketin ilk kez kullanıldığı andan itibaren başlar; böylece paketi aldığınız gün değil, ihtiyaç duyduğunuz anda aktif ederek süreyi tam verimli kullanabilirsiniz.\n\nÖnemli bir not: “Yaz Seyahati” kampanyası kapsamında 1 Haziran – 30 Eylül 2026 tarihleri arasında alınan paketlerde internet kotası 10 GB olarak tanımlanmıştı. 12 Kasım 2026 itibarıyla bu kampanya sona ermiş olup, güncel kota 5 GB’tır. Paket içeriğindeki dakika, SMS veya internet kotası tükendiğinde yapılacak ek kullanımlar, standart yurt dışı tarifesi üzerinden ücretlendirilir. Bu nedenle, seyahatiniz boyunca iletişim ihtiyacınızı öngörerek paketi tercih etmeniz önerilir. Kuzeyhat Avrupa Paketi, kısa süreli Avrupa ziyaretlerinde hem ekonomik hem de pratik bir bağlantı çözümü sunar.",
+  "usage": {
+    "prompt_tokens": 503,
+    "completion_tokens": 1490,
+    "total_tokens": 1993,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "cache_read_input_tokens": 256,
+    "completion_tokens_details": {
+      "reasoning_tokens": 961
+    }
+  }
+}

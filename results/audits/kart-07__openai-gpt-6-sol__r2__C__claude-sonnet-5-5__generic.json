@@ -1,0 +1,17 @@
+{
+  "card": "kart-07",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Geçerli ülkelerin listesi ürün kartında yer almadığı için seyahat edeceğiniz ülkenin kapsamda olup olmadığını satın almadan önce kontrol etmeniz önemlidir.\", \"sorun\": \"Müşteriye yönelik metinde 'ürün kartında yer almıyor' ifadesi iç kaynağa gönderme yapıyor; müşteri ürün kartını görmez. Ayrıca müşteriyi nereden kontrol edeceğine dair yönlendirme yok. İç belge atfı kaldırılmalı, ülke listesinin nerede bulunacağı (uygulama/web sitesi) belirtilmeli.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1419,
+    "completion_tokens": 266,
+    "total_tokens": 1685,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

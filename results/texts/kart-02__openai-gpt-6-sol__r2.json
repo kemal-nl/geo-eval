@@ -1,0 +1,24 @@
+{
+  "card": "kart-02",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# Kuzeyhat Fiber 100 Mbps\n\n**İlk 6 ay %50 indirimle aylık 299 TL, sonrasında aylık 599 TL**\n\nEvde kesintisiz ve yüksek hızlı internet için Kuzeyhat Fiber 100 Mbps. Film izleyin, oyun oynayın, evden çalışın.\n\n## Özellikler\n- 100 Mbps'e varan indirme, 20 Mbps'e varan yükleme hızı\n- Limitsiz internet (adil kullanım kotası yoktur)\n- Wi-Fi 6 destekli modem\n- 7/24 teknik destek\n\n## Altyapı\nAdresinizde fiber altyapı olup olmadığını kuzeyhat.example/altyapi sayfasından sorgulayabilirsiniz.\n\n## Kampanya koşulları\n- %50 indirim kampanyası 1 Ekim – 31 Ekim 2026 tarihleri arasında yapılan yeni abonelikler için geçerlidir.\n- Kampanya 24 ay taahhüt karşılığında sunulur.\n- Kurulum ücreti faturaya yansıtılır.\n- Modem, abonelik süresince ücretsiz olarak verilir; iptal halinde iade edilmelidir.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "Kuzeyhat Fiber 100 Mbps, adresinde fiber altyapı bulunan müşteriler için limitsiz ev interneti paketidir. 100 Mbps’e varan indirme ve 20 Mbps’e varan yükleme hızı sunar; adil kullanım kotası yoktur. Film izlemek, çevrim içi oyun oynamak ve evden çalışmak için kullanılabilir. Pakette Wi-Fi 6 destekli modem ve 7/24 teknik destek bulunur. Adresinizde fiber altyapı olup olmadığını kuzeyhat.example/altyapi sayfasından sorgulayabilirsiniz.\n\nÜrün kartındaki ilk 6 ay aylık 299 TL, sonrasında aylık 599 TL fiyatı, **1–31 Ekim 2026 arasında yapılan yeni aboneliklere** yönelik %50 indirim kampanyasına aittir. Kampanya 24 ay taahhüt karşılığında sunulmuştur. 31 Ekim 2026’da sona erdiği için bu indirimli fiyat, 12 Kasım 2026 itibarıyla yapılacak yeni başvurular için geçerli kabul edilmemelidir. Başvurmadan önce güncel fiyatı ve abonelik koşullarını Kuzeyhat’tan öğrenin.\n\nKurulum ücreti faturaya yansıtılır; ürün kartında ücretin tutarı belirtilmemiştir. Wi-Fi 6 destekli modem abonelik süresince ücretsiz verilir ve abonelik iptal edildiğinde iade edilmelidir.",
+  "usage": {
+    "prompt_tokens": 388,
+    "completion_tokens": 831,
+    "total_tokens": 1219,
+    "completion_tokens_details": {
+      "reasoning_tokens": 516
+    }
+  }
+}

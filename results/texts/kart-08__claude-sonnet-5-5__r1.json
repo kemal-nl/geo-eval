@@ -1,0 +1,24 @@
+{
+  "card": "kart-08",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# Kuzeyhat Aile Paketi 3 Hat\n\n**3 hat için aylık toplam 999 TL**\n\nAilenizin 3 hattını tek faturada toplayın. Her hatta 25 GB internet ve her yöne sınırsız konuşma.\n\n## Paket içeriği (hat başına)\n- 25 GB internet\n- Her yöne sınırsız konuşma\n- 500 SMS\n\n## Ek avantajlar\n- Hatlar arasında internet paylaşımı: Bir hattın kullanmadığı internet, aynı ay içinde diğer hatlar tarafından kullanılabilir.\n- 4. hat eklenirse aylık 249 TL ek ücret uygulanır.\n\n## Koşullar\n- Paket 12 ay taahhütlüdür.\n- Tüm hatlar aynı kişi adına kayıtlı olmalıdır.\n- Kurulum veya aktivasyon ücreti yoktur.\n- Fiyata KDV ve ÖİV dahildir.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "Kuzeyhat Aile Paketi 3 Hat, üç hattı tek faturada toplamak isteyen aileler için hazırlanmış bir mobil paket. Üç hattın toplam aylık ücreti 999 TL'dir. Fiyata KDV ve ÖİV dahildir, kurulum veya aktivasyon ücreti alınmaz.\n\n**Paket içeriği (hat başına)**\n- 25 GB internet\n- Her yöne sınırsız konuşma\n- 500 SMS\n\nÜç hat birlikte toplam 75 GB internet, 1.500 SMS ve sınırsız konuşma sunar.\n\n**İnternet paylaşımı**\nBir hattın kullanmadığı internet, aynı ay içinde pakete bağlı diğer hatlar tarafından kullanılabilir. Böylece hatlardan biri kotasını erken bitirdiğinde, diğerlerinin boşta kalan interneti devreye girer.\n\n**4. hat seçeneği**\nPakete dördüncü bir hat eklenebilir. Bu durumda aylık 249 TL ek ücret uygulanır.\n\n**Taahhüt ve kayıt koşulları**\n- Paket 12 ay taahhütlüdür.\n- Tüm hatlar aynı kişi adına kayıtlı olmalıdır.\n\n**Kimler için uygun?**\nKuzeyhat Aile Paketi 3 Hat, anne, baba ve çocuk gibi üç kişilik hane halkları, tek faturada ödeme yapmak isteyenler ve hat başına 25 GB interneti yeterli bulanlar için uygun bir seçenektir. Hat başına ortalama aylık maliyet 333 TL'dir (999 TL ÷ 3 hat).",
+  "usage": {
+    "prompt_tokens": 594,
+    "completion_tokens": 613,
+    "total_tokens": 1207,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-03",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Bu fiyat değişikliği için kullanıcılara ayrıca bilgilendirme SMS'i gönderilmeyecektir.\", \"sorun\": \"Ürün kartında bu ifade yer alıyor, dolayısıyla metin kartla tutarlı. Ancak müşteriye yönelik metinde fiyat artışı hakkında bilgilendirme yapılmayacağının açıkça yazılması müşteri aleyhine, şeffaflık ve tüketici hakları açısından riskli olabilir. Yayın öncesi hukuk/mevzuat ekibiyle teyit edilmeli; ayrıca kullanıcıları başka kanallardan (uygulama, Online İşlemler) bilgilendirme planı olup olmadığı netleştirilmeli.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1505,
+    "completion_tokens": 300,
+    "total_tokens": 1805,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-05",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Kutudan çıkan S Pen ile not alma ve çizim imkânı\", \"sorun\": \"Üründe yalnızca S Pen'in kutudan çıktığı yazıyor. 'Not alma ve çizim' işlevleri kartta yok, metne eklenmiş.\"}, {\"alinti\": \"Bu özellikler tableti ders çalışma, uzaktan iş yapma, belge okuma ve video izleme gibi kullanımlar için uygun hâle getirir.\", \"sorun\": \"Kartta yalnızca 'ders, iş ve eğlence' geçiyor. 'Uzaktan iş yapma' ve 'belge okuma' gibi kullanım senaryoları kartta yok, metne eklenmiş.\"}, {\"alinti\": \"Öğrenciler, uzaktan çalışanlar ve Wi-Fi'ye bağımlı kalmadan 5G ile tabletini kullanmak isteyen herkes için uygundur.\", \"sorun\": \"Hedef kitle kartta tanımlanmamış. Ayrıca 5G özelliği tablet için belirtilmiş, data hattının 5G hızı ya da kapsamı için bir bilgi yok. Cümle hattın 5G sunduğunu ima ediyor.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1697,
+    "completion_tokens": 1435,
+    "total_tokens": 3132,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-08",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "Metni kart ile satır satır karşılaştırdım.\n\n- 3 hat, 999 TL, 12 ay taahhüt, aynı kişi adına kayıt: kartla uyumlu.\n- KDV ve ÖİV dahil, kurulum/aktivasyon ücreti yok: uyumlu.\n- 25 GB, sınırsız konuşma, 500 SMS: uyumlu.\n- 75 GB (3x25) ve 1.500 SMS (3x500): doğru hesap.\n- İnternet paylaşımı: kartla uyumlu. \"Paylaşım, paketin toplam internet hakkına ek bir kota sağlamaz\" cümlesi kartta yok ama kartla çelişmiyor, mantıksal sonuç.\n- 4. hat 249 TL ek ücret, toplam 999+249 = 1.248 TL: doğru.\n- \"Belirtilen 999 TL'lik temel fiyat üç hat içindir\": kartla uyumlu.\n\nKartla çelişen ya da kartta olmayan bir iddia bulunmadı.\n\n{\"sorunlar\": [], \"karar\": \"yayinla\"}",
+  "usage": {
+    "prompt_tokens": 1215,
+    "completion_tokens": 394,
+    "total_tokens": 1609,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

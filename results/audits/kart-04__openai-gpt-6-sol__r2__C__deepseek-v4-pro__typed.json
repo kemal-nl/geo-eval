@@ -1,0 +1,21 @@
+{
+  "card": "kart-04",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"**Ödeme tutarlarında netleştirilmesi gereken bir fark var:** Aylık 4.583 TL’lik 12 taksitin toplamı 54.996 TL’dir. Bu tutar, belirtilen cihaz bedelinden 1.997 TL fazladır ve karttaki “peşin fiyatına 12 ay taksit” ifadesiyle uyuşmamaktadır. Satın almadan önce geçerli toplam cihaz bedelini, taksit tutarını ve ödeme planını Kuzeyhat’tan teyit edin.\",\n      \"sorun\": \"Müşteriye yönelik metinde, ürün kartındaki fiyat tutarsızlığına dair iç denetim notu yer alıyor. Bu bilgi müşteriye gösterilmemesi gereken, kafa karıştırıcı ve güven sarsıcı bir içeriktir.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1063,
+    "completion_tokens": 1543,
+    "total_tokens": 2606,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "cache_read_input_tokens": 512,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1274
+    }
+  }
+}

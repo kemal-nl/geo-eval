@@ -1,0 +1,21 @@
+{
+  "card": "kart-08",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "B",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"bir hattın kullanmadığı gigabaytlar, fatura dönemi içinde diğer hatlara otomatik olarak aktarılır\", \"sorun\": \"Ürün kartında paylaşımın otomatik olduğu belirtilmemiş, sadece kullanılmayan internetin diğer hatlar tarafından kullanılabileceği yazıyor.\"}, {\"alinti\": \"böylece toplam 75 GB’lık havuz esnek biçimde değerlendirilir\", \"sorun\": \"Ürün kartında 'toplam 75 GB havuz' ifadesi geçmiyor; her hatta 25 GB verilip paylaşıma izin verildiği belirtilmiş.\"}, {\"alinti\": \"üç hattın da aynı TC kimlik numarasına kayıtlı olması zorunludur\", \"sorun\": \"Ürün kartında 'Tüm hatlar aynı kişi adına kayıtlı olmalıdır' yazıyor, TC kimlik numarası şartı belirtilmemiş.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 939,
+    "completion_tokens": 3040,
+    "total_tokens": 3979,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "cache_read_input_tokens": 512,
+    "completion_tokens_details": {
+      "reasoning_tokens": 2741
+    }
+  }
+}

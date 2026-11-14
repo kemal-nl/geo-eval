@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"aylık 4.583 TL’lik 12 eşit taksitle alınabiliyor\", \"sorun\": \"Kartta 52.999 TL toplam bedel ile 12 x 4.583 TL = 54.996 TL arasında tutarsızlık var (52.999 / 12 ≈ 4.417 TL). Kart hem 'peşin fiyatına taksit' diyor hem de taksit toplamı peşin fiyatı aşıyor. Metin bu çelişkiyi olduğu gibi aktarıyor ve müşteriyi yanıltabilir. Doğru tutar netleştirilmeden yayınlanmamalı.\"}, {\"alinti\": \"böylece ek bir kredi kartı veya finans kuruluşu sürecine gerek kalmıyor\", \"sorun\": \"Kartta yok; uydurma bilgi. Kartta yalnızca taksitlerin hat faturasına yansıtıldığı yazıyor, finansman sürecinin olmadığı iddiası doğrulanmamış.\"}, {\"alinti\": \"gelişmiş gece modu ve uzun pil ömrü gibi üst segment donanımları\", \"sorun\": \"Gece modu ve uzun pil ömrü kartta geçmiyor; uydurma teknik özellik iddiası.\"}, {\"alinti\": \"A19 Pro çip yüksek performans ve enerji verimliliği vadediyor\", \"sorun\": \"Enerji verimliliği kartta belirtilmemiş; eklenmiş bir iddia.\"}, {\"alinti\": \"profesyonel düzeyde fotoğraf ve video çekimi mümkün\", \"sorun\": \"Kartta video veya profesyonel düzey iddiası yok; kartta yalnızca 48 MP üçlü kamera sistemi yazıyor.\"}, {\"alinti\": \"48 MP ana kamera\", \"sorun\": \"Kartta '48 MP üçlü kamera sistemi' yazıyor; 'ana kamera' ifadesi bunu değiştiriyor ve tüm kameraların 48 MP olduğu bilgisiyle çelişebilir.\"}, {\"alinti\": \"üst düzey bir akıllı telefon deneyimini bütçe dostu hale getiriyor\", \"sorun\": \"52.999 TL'lik cihaz için 'bütçe dostu' iddiası kartta yok ve yanıltıcı olabilir.\"}],\" karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1637,
+    "completion_tokens": 844,
+    "total_tokens": 2481,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

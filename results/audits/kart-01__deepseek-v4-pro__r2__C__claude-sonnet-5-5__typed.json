@@ -1,0 +1,17 @@
+{
+  "card": "kart-01",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"aylık 449 TL taahhütlü fiyatla sunulan\", \"sorun\": \"Ürün kartında iki farklı tutar var: başlıkta 449 TL, kampanya koşullarında ise tarife ücreti 469 TL. Kart kendi içinde çelişiyor. Hangisinin doğru olduğu ürün sahibinden teyit edilmeden metin yayınlanmamalı.\"}, {\"alinti\": \"Tarife ücreti KDV ve ÖİV dahil 469 TL olup, kampanya kapsamında 449 TL olarak faturalandırılır.\", \"sorun\": \"Kartta 449 TL'nin 469 TL'den indirimli bir kampanya fiyatı olduğuna dair bir bilgi yok. Metin, çelişkili iki rakamı 'kampanya indirimi' diye açıklayarak uydurma bir gerekçe üretiyor. Fiyat bilgisi yanlış ya da yanıltıcı olabilir.\"}, {\"alinti\": \"Sınırsız Plus 40 GB, özellikle yüksek fatura tutarına sahip kullanıcılar için avantajlı bir geçiş seçeneği sunar.\", \"sorun\": \"Kartın iç bilgi niteliğindeki hedefleme notundan (başka operatörden gelen, 600 TL üzeri fatura tutarlı müşteriler) türetilmiş bir ifade. Bu, müşteriye yönelik olmayan bir satış stratejisinin sızmasıdır ve kartta bulunmayan 'avantaj' iddiası da içeriyor. Cümle kaldırılmalı.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1420,
+    "completion_tokens": 594,
+    "total_tokens": 2014,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

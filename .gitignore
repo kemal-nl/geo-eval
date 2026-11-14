@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.DS_Store
+# private working notes (not for publication)
+plan.md
+pilot-summary.md
+results/ilk-sonuclar.md
+report/yorum-kemal.md

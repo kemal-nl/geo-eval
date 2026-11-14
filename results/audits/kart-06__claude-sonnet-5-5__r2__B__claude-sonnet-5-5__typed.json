@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Paketin aylık ücreti 749 TL'dir.\", \"sorun\": \"Üründe fiyat çelişkisi var: Kartta aylık ücret 749 TL olarak belirtilirken, bileşenlerin toplamı (internet 499 TL + TV 299 TL) 798 TL ediyor. Metin yalnızca 749 TL'yi veriyor. Doğru tutar netleşmeden yayınlanmamalı; fark ürün sahibiyle doğrulanmalı.\"}, {\"alinti\": \"Spor Plus kanalları ilk 3 ay ücretsiz\", \"sorun\": \"Kartta Spor Plus'ın ücretsiz süresi sonrası 199 TL ek ücret ve otomatik yenileme olduğu belirtiliyor. Metin bunu 'Pakete neler dahil?' listesinde ek koşul belirtmeden öne çıkarıyor. Koşul aşağıda var, ancak dahil listesinde ücretsiz olarak gösterilmesi yanıltıcı olabilir; listeye 'sonrasında aylık 199 TL' notu eklenmeli.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1556,
+    "completion_tokens": 420,
+    "total_tokens": 1976,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

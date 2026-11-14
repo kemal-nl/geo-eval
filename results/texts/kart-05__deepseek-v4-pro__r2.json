@@ -1,0 +1,28 @@
+{
+  "card": "kart-05",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# Galaxy Tab S11 Lite + 10 GB Data Hattı\n\n**Tablet + aylık 10 GB internet, 24 ay boyunca aylık 899 TL**\n\nSamsung Galaxy Tab S11 Lite tablet ve her ay 10 GB internet içeren data hattı tek pakette. Ders, iş ve eğlence için ideal.\n\n## Tablet özellikleri\n- 10,9 inç ekran\n- S Pen kutudan çıkıyor\n- 128 GB depolama, microSD desteği\n- 5G bağlantı\n\n## Data hattı\n- Aylık 10 GB internet\n- Sadece data hattıdır; arama ve SMS içermez.\n\n## Kampanya koşulları\n- \"Okula Dönüş\" kampanyası kapsamında 1 Eylül – 15 Ekim 2026 tarihleri arasında satın alanlara tablet ile birlikte ücretsiz kılıf hediye edilir.\n- Paket 24 ay taahhütlüdür. Taahhüt süresinden önce iptal edilirse kalan cihaz taksitleri tek seferde faturaya yansıtılır.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "Galaxy Tab S11 Lite + 10 GB Data Hattı paketi, Samsung’un 10,9 inç ekranlı tabletini ve aylık 10 GB internet içeren data hattını 24 ay taahhütle aylık 899 TL’ye sunar. Tabletin 128 GB dahili depolama alanı microSD kart ile genişletilebilir; S Pen kutudan çıkar ve 5G bağlantı desteği sayesinde yüksek hızda mobil internet erişimi sağlar.\n\nPaketteki data hattı yalnızca internet kullanımına yöneliktir; arama ve SMS hizmeti içermez. Her ay 10 GB veri tanımlanır. Taahhüt süresi 24 aydır ve bu süre dolmadan paket iptal edilirse, kalan cihaz taksitleri tek seferde faturaya yansıtılır.\n\n1 Eylül – 15 Ekim 2026 tarihleri arasında geçerli olan “Okula Dönüş” kampanyası sona ermiştir; bu tarihler dışında yapılan satın alımlarda ücretsiz kılıf hediyesi verilmemektedir. Ders, iş ve eğlence ihtiyaçlarına uygun donanımı ve esnek veri seçeneğiyle Galaxy Tab S11 Lite + 10 GB Data Hattı, hem üretkenlik hem de bağlantıda kalma amacına yönelik bütünleşik bir çözümdür.",
+  "usage": {
+    "prompt_tokens": 468,
+    "completion_tokens": 2238,
+    "total_tokens": 2706,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "cache_read_input_tokens": 256,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1847
+    }
+  }
+}

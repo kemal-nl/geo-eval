@@ -1,0 +1,24 @@
+{
+  "card": "kart-05",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# Galaxy Tab S11 Lite + 10 GB Data Hattı\n\n**Tablet + aylık 10 GB internet, 24 ay boyunca aylık 899 TL**\n\nSamsung Galaxy Tab S11 Lite tablet ve her ay 10 GB internet içeren data hattı tek pakette. Ders, iş ve eğlence için ideal.\n\n## Tablet özellikleri\n- 10,9 inç ekran\n- S Pen kutudan çıkıyor\n- 128 GB depolama, microSD desteği\n- 5G bağlantı\n\n## Data hattı\n- Aylık 10 GB internet\n- Sadece data hattıdır; arama ve SMS içermez.\n\n## Kampanya koşulları\n- \"Okula Dönüş\" kampanyası kapsamında 1 Eylül – 15 Ekim 2026 tarihleri arasında satın alanlara tablet ile birlikte ücretsiz kılıf hediye edilir.\n- Paket 24 ay taahhütlüdür. Taahhüt süresinden önce iptal edilirse kalan cihaz taksitleri tek seferde faturaya yansıtılır.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "Kuzeyhat Galaxy Tab S11 Lite + 10 GB Data Hattı paketi, Samsung Galaxy Tab S11 Lite tableti ile aylık 10 GB internet içeren data hattını tek pakette sunar. Paket 24 ay boyunca aylık 899 TL'dir ve 24 ay taahhüt içerir.\n\n**Tablet özellikleri**\n- 10,9 inç ekran\n- S Pen kutudan çıkar, ayrıca satın almak gerekmez\n- 128 GB dahili depolama; microSD kart ile genişletilebilir\n- 5G bağlantı desteği\n\nBu özellikler paketi ders notu almak, belge düzenlemek, video izlemek ve oyun oynamak gibi okul, iş ve eğlence kullanımları için uygun hale getirir.\n\n**Data hattı**\nHat her ay 10 GB internet içerir. Bu hat yalnızca data hattıdır; sesli arama ve SMS hizmeti içermez.\n\n**Taahhüt ve iptal**\nPaket 24 ay taahhütlüdür. Taahhüt süresi dolmadan iptal edilirse kalan cihaz taksitleri tek seferde faturaya yansıtılır.\n\n**Kampanya durumu**\n\"Okula Dönüş\" kampanyası kapsamında ücretsiz kılıf hediyesi, yalnızca 1 Eylül – 15 Ekim 2026 tarihleri arasında yapılan alımlar için geçerliydi. Kampanya süresi sona erdiği için bugün (12 Kasım 2026) yapılan alımlarda bu hediye kapsam dışıdır. Güncel kampanyalar için Kuzeyhat kanallarını kontrol etmek gerekir.\n\n**Kısaca:** Galaxy Tab S11 Lite + 10 GB Data Hattı; 5G destekli, S Pen'li, 128 GB depolamalı bir tablet ve aylık 10 GB internetten oluşur. Fiyatı 24 ay boyunca ayda 899 TL'dir.",
+  "usage": {
+    "prompt_tokens": 643,
+    "completion_tokens": 730,
+    "total_tokens": 1373,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

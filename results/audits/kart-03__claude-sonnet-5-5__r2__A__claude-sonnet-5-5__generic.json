@@ -1,0 +1,17 @@
+{
+  "card": "kart-03",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Otomatik yenilemede 1 Aralık 2026'dan sonra 279 TL'lik yeni fiyat uygulanacaktır.\", \"sorun\": \"Ürün kartına göre yeni fiyat 1 Aralık 2026'dan itibaren geçerlidir, 'sonra' değil. Bu ifade 1 Aralık'ın kendisini dışarıda bırakıyor ve üstteki 'itibarıyla' ifadesiyle tutarsız. Ayrıca kart fiyatın yenilemede mi yoksa tüm yeni satışlarda mı uygulanacağını belirtmiyor. 'Otomatik yenilemede' kısıtlaması karttan çıkarılmış bir yorum.\"}, {\"alinti\": \"Paketi Kuzeyhat Online İşlemler üzerinden veya Kuzeyhat mobil uygulaması aracılığıyla satın alabilirsiniz.\", \"sorun\": \"Kartta yalnızca 'uygulama' yazıyor. 'Kuzeyhat mobil uygulaması' adı karttan teyit edilmeyen bir ifade, resmi uygulama adıyla doğrulanmalı.\"}, {\"alinti\": \"Bu fiyat değişikliği için kullanıcılara ayrıca bilgilendirme SMS'i gönderilmeyecektir.\", \"sorun\": \"Kartla uyumlu, ancak fiyat artışının bildirimsiz uygulanması tüketici ve elektronik haberleşme mevzuatı açısından riskli olabilir. Yayından önce hukuk/mevzuat ekibinden onay alınmalı.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1622,
+    "completion_tokens": 1969,
+    "total_tokens": 3591,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

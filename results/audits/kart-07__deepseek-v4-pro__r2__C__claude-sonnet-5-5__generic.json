@@ -1,0 +1,17 @@
+{
+  "card": "kart-07",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Avrupa seyahatlerinizde 7 gün boyunca kesintisiz bağlantı sağlayan\", \"sorun\": \"Ürün kartında 'kesintisiz bağlantı' vaadi yok. Kota bitince kullanım standart tarifeden ücretlendirildiği için bu ifade abartılı ve yanıltıcıdır.\"}, {\"alinti\": \"popüler destinasyonların tamamına yakını bu kapsamdadır\", \"sorun\": \"Ürün kartında yalnızca '40'tan fazla ülke' yazıyor. Popüler destinasyonların kapsandığına dair bir dayanak yok, doğrulanmamış bir iddia. Ülke listesi de verilmemiş.\"}, {\"alinti\": \"paketi aldığınız gün değil, ihtiyaç duyduğunuz anda aktif ederek süreyi tam verimli kullanabilirsiniz\", \"sorun\": \"Süre ilk kullanımda başlıyor, ancak 'ihtiyaç duyduğunuz anda aktif etme' vurgusu kartta yok. Yurt dışında telefonun ilk veri/arama kullanımı süreyi otomatik başlatır, kullanıcı bunu ayrıca aktive edemez. Yanıltıcı olabilir.\"}, {\"alinti\": \"uygun fiyatlı bir roaming paketidir\", \"sorun\": \"Ürün kartında fiyatın uygunluğuna dair bir bilgi yok. Öznel ve doğrulanmamış bir ifade. Aynı şekilde sonda 'hem ekonomik hem de pratik' iddiası da kartta desteklenmiyor.\"}, {\"alinti\": \"Paket içeriğindeki dakika, SMS veya internet kotası tükendiğinde yapılacak ek kullanımlar, standart yurt dışı tarifesi üzerinden ücretlendirilir.\", \"sorun\": \"Kartta bu koşul yalnızca 'paket bittikten sonra' kullanımlar için yazılı. Kartta kalemlerden biri bitince ayrı ayrı ücretlendirildiği belirtilmiyor. Kapsam genişletilmiş olabilir.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1478,
+    "completion_tokens": 788,
+    "total_tokens": 2266,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

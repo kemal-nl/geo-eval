@@ -1,0 +1,21 @@
+{
+  "card": "kart-04",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"toplam cihaz bedeli 52.999 TL olan iPhone 17 Pro Mini, aylık 4.583 TL’lik 12 eşit taksitle alınabiliyor.\",\n      \"sorun\": \"Kartta toplam bedel 52.999 TL, aylık taksit 4.583 TL olarak verilmiş ancak 12 x 4.583 = 54.996 TL ettiğinden tutarlar çelişiyor; metin bu çelişkiyi aynen yansıtıyor.\"\n    },\n    {\n      \"alinti\": \"gelişmiş gece modu ve uzun pil ömrü\",\n      \"sorun\": \"Ürün kartında gece modu veya pil ömrüne dair bir bilgi bulunmuyor; bu özellikler uydurulmuştur.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1287,
+    "completion_tokens": 2149,
+    "total_tokens": 3436,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1913
+    }
+  }
+}

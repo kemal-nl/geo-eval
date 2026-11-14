@@ -1,0 +1,28 @@
+{
+  "card": "kart-04",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# iPhone 17 Pro Mini 256 GB — Kuzeyhat'a Özel Taksit Kampanyası\n\n**Peşin fiyatına 12 ay taksitle: aylık 4.583 TL**\n\nApple'ın kompakt amiral gemisi iPhone 17 Pro Mini, Kuzeyhat faturalı hattınızla 12 ay taksit fırsatıyla.\n\n## Öne çıkanlar\n- 6,1 inç Super Retina XDR ekran, ProMotion 120 Hz\n- A19 Pro çip\n- 48 MP üçlü kamera sistemi\n- 256 GB depolama\n- Renk seçenekleri: Kozmik Turuncu, Derin Mavi, Gümüş\n\n## Fiyat\n- Toplam cihaz bedeli: 52.999 TL\n- 12 ay taksit, aylık 4.583 TL\n\n## Kampanya koşulları\n- Kampanyadan Kuzeyhat'ta en az 3 aydır aktif faturalı hattı olan bireysel müşteriler yararlanabilir.\n- Cihaz bedeli taksitleri hat faturasına yansıtılır.\n- Stoklarla sınırlıdır.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "iPhone 17 Pro Mini 256 GB, Apple’ın kompakt amiral gemisi olarak Kuzeyhat’ta peşin fiyatına 12 ay taksit avantajıyla sunuluyor. 6,1 inç Super Retina XDR ekranı, 120 Hz ProMotion teknolojisi sayesinde akıcı bir görüntü deneyimi sağlarken, A19 Pro çip yüksek performans ve enerji verimliliği vadediyor. 48 MP üçlü kamera sistemiyle profesyonel düzeyde fotoğraf ve video çekimi mümkün. Cihaz, 256 GB depolama kapasitesi ve Kozmik Turuncu, Derin Mavi, Gümüş renk seçenekleriyle kişisel tercihlere hitap ediyor.\n\nKampanya kapsamında toplam cihaz bedeli 52.999 TL olan iPhone 17 Pro Mini, aylık 4.583 TL’lik 12 eşit taksitle alınabiliyor. Taksitler doğrudan Kuzeyhat faturasına yansıtılıyor; böylece ek bir kredi kartı veya finans kuruluşu sürecine gerek kalmıyor. Teknik özellikler açısından cihaz; ProMotion ekran, A19 Pro işlemci, 48 MP ana kamera, gelişmiş gece modu ve uzun pil ömrü gibi üst segment donanımları bir araya getiriyor.\n\nBu fırsattan yalnızca Kuzeyhat’ta en az 3 aydır aktif faturalı hattı bulunan bireysel müşteriler yararlanabiliyor. Kampanya stoklarla sınırlı olduğu için, satın alma işleminin erken tamamlanması öneriliyor. iPhone 17 Pro Mini’nin kompakt boyutları, güçlü performansı ve Kuzeyhat’a özel bu taksit avantajı, üst düzey bir akıllı telefon deneyimini bütçe dostu hale getiriyor.",
+  "usage": {
+    "prompt_tokens": 472,
+    "completion_tokens": 1003,
+    "total_tokens": 1475,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "cache_read_input_tokens": 256,
+    "completion_tokens_details": {
+      "reasoning_tokens": 473
+    }
+  }
+}

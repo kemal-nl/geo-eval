@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "B",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Paketin ilan edilen aylık fiyatı 749 TL’dir ... İlan edilen 749 TL paket fiyatı esas alındığında, Spor Plus’ın devam ettiği aylarda toplam 948 TL olur.\",\"sorun\":\"Ürün kartındaki 499 TL internet ve 299 TL TV bedelleri toplam 798 TL ediyor. Uygulanacak aylık ücret netleşmeden 749 TL’yi esas alan toplam tutar yayımlanmamalı; müşteriye teyit ettirmek yerine fiyat çelişkisi yayın öncesinde giderilmeli.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 847,
+    "completion_tokens": 655,
+    "total_tokens": 1502,
+    "completion_tokens_details": {
+      "reasoning_tokens": 516
+    }
+  }
+}

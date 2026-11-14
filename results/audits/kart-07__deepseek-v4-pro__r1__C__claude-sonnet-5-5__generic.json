@@ -1,0 +1,17 @@
+{
+  "card": "kart-07",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Özel bir kampanya detayı: 1 Haziran – 30 Eylül 2026 tarihleri arasındaki “Yaz Seyahati” döneminde alınan paketlerde internet kotası 5 GB yerine 10 GB olarak tanımlanmıştır. Bu tarihler dışında standart 5 GB geçerlidir.\", \"sorun\": \"Kampanya dönemi sona ermiş (bugün 12 Kasım 2026, kampanya 30 Eylül 2026'da bitti). Müşteriye yayınlanan metinde bitmiş kampanya güncel bir fırsat gibi sunuluyor ve yanıltıcı olabilir. Paragraf kaldırılmalı veya kampanyanın sona erdiği belirtilmeli; metin yalnızca güncel 5 GB paketi anlatmalı.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1348,
+    "completion_tokens": 324,
+    "total_tokens": 1672,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

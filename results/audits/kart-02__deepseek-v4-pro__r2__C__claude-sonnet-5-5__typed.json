@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"4K film akışı, çevrimiçi oyunlar ve evden çalışma gibi yoğun kullanımlarda dahi performansı korur\", \"sorun\": \"Ürün kartında 'yoğun kullanımda performans korunur' garantisi yok; kart yalnızca 'varan' hızlar belirtiyor. 4K akış ifadesi de kartta geçmiyor. Kartta olmayan, performans taahhüdü içeren bir iddia.\"}, {\"alinti\": \"Teknik destek ekibi 7 gün 24 saat hizmet vererek olası sorunlara anında müdahale eder.\", \"sorun\": \"Kartta yalnızca '7/24 teknik destek' yazıyor; 'anında müdahale' vaadi kartta yok, uydurma bir hizmet seviyesi taahhüdü.\"}, {\"alinti\": \"Güncel aylık ücret 599 TL’dir.\", \"sorun\": \"Kampanya bittiği için 599 TL'nin güncel fiyat olarak sunulması kartla tam örtüşmüyor: kart 599 TL'yi yalnızca kampanya sonrası (6. aydan sonra) fiyat olarak veriyor ve kampanya dışı güncel liste fiyatını ayrıca belirtmiyor. Güncel fiyatın 599 TL olduğu karttan doğrulanamıyor; teyit edilmeli.\"}, {\"alinti\": \"Abonelik 24 ay taahhüt gerektirir;\", \"sorun\": \"Kartta 24 ay taahhüt yalnızca %50 indirim kampanyası koşulu olarak geçiyor. Kampanya bittiği halde taahhüdün tüm abonelik için geçerli olduğunun söylenmesi karttan desteklenmiyor.\"}, {\"alinti\": \"1–31 Ekim 2026 tarihleri arasında yeni aboneliklere özel sunulan sınırlı süreli kampanya (ilk 6 ay %50 indirimle 299 TL) sona ermiştir.\", \"sorun\": \"Kampanyanın bittiği doğru ve geçerliymiş gibi sunulmuyor; ancak sona ermiş kampanyanın müşteriye yönelik metinde yer alması gereksiz ve kafa karıştırıcı. Kartın başlığında hâlâ kampanya fiyatı göründüğü için kart da güncellenmeli.\"}, {\"alinti\": \"Aboneliğe Wi-Fi 6 destekli modem ücretsiz olarak dahil edilir.\", \"sorun\": \"Kartta modemin ücretsiz verilmesi kampanya koşulları bölümünde yer alıyor; kampanya bittiği için modemin hâlâ ücretsiz olup olmadığı belirsiz. Ücretsizlik teyit edilmeden yayınlanmamalı.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1565,
+    "completion_tokens": 1012,
+    "total_tokens": 2577,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"48 MP ana kamera, gelişmiş gece modu ve uzun pil ömrü gibi üst segment donanımları\", \"sorun\": \"Ürün kartında gece modu ve uzun pil ömrü yer almıyor; bunlar kaynaksız eklenmiş özellik iddiaları. Kartta yalnızca '48 MP üçlü kamera sistemi' geçiyor, '48 MP ana kamera' ifadesi de kartla birebir uyuşmuyor.\"}, {\"alinti\": \"A19 Pro çip yüksek performans ve enerji verimliliği vadediyor\", \"sorun\": \"Ürün kartında enerji verimliliğiyle ilgili bir bilgi yok; kaynaksız performans/verimlilik iddiası.\"}, {\"alinti\": \"48 MP üçlü kamera sistemiyle profesyonel düzeyde fotoğraf ve video çekimi mümkün\", \"sorun\": \"'Profesyonel düzeyde fotoğraf ve video' iddiası ürün kartında yok; doğrulanmamış pazarlama vaadi.\"}, {\"alinti\": \"böylece ek bir kredi kartı veya finans kuruluşu sürecine gerek kalmıyor\", \"sorun\": \"Ürün kartında bu bilgi yok; kaynaksız bir koşul/avantaj iddiası. Kartta yalnızca taksitlerin hat faturasına yansıtıldığı yazıyor.\"}, {\"alinti\": \"aylık 4.583 TL’lik 12 eşit taksitle\", \"sorun\": \"12 × 4.583 = 54.996 TL eder, toplam cihaz bedeli olan 52.999 TL ile uyuşmuyor (doğru taksit yaklaşık 4.416 TL). Ayrıca 'peşin fiyatına taksit' ifadesiyle de çelişiyor. Kaynak kartın kendisinde de tutarsızlık var; fiyat doğrulanmadan yayınlanmamalı.\"}, {\"alinti\": \"peşin fiyatına 12 ay taksit avantajıyla\", \"sorun\": \"Kart başlığında geçse de, taksit toplamı (54.996 TL) peşin fiyatın (52.999 TL) üzerinde kalıyor; 'peşin fiyatına' iddiası rakamlarla çelişiyor ve yanıltıcı olabilir.\"}, {\"alinti\": \"kompakt boyutları\", \"sorun\": \"Ürün kartında 'kompakt' deniyor ancak 6,1 inç ekranla bu ifade ve ürün adı (Mini) tutarlılık açısından doğrulanmalı; kritik değil ama kaynakla teyit önerilir.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1470,
+    "completion_tokens": 963,
+    "total_tokens": 2433,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"ilk 6 ay %50 indirimle 299 TL ödenirdi; ... güncel fiyat 599 TL\",\"sorun\":\"Karttaki tutarlar ve indirim oranı birbiriyle uyuşmuyor: 599 TL’nin %50 indirimli tutarı 299,50 TL’dir. Yayın öncesi doğru tutar veya oran netleştirilmeli.\"},{\"alinti\":\"güncel fiyat 599 TL olarak uygulanmaktadır\",\"sorun\":\"Kart, kampanya sona erdikten sonraki güncel satış fiyatını doğrulamıyor; 599 TL yalnızca kampanyanın ilk 6 ayından sonraki ücret olarak belirtilmiş.\"},{\"alinti\":\"Abonelik 24 ay taahhüt gerektirir\",\"sorun\":\"Kartta 24 ay taahhüt, süresi dolmuş kampanyanın koşulu olarak yer alıyor. Tüm güncel abonelikler için zorunlu olduğu söylenemez.\"},{\"alinti\":\"kurulum ücreti ilk faturaya yansıtılır\",\"sorun\":\"Kart, kurulum ücretinin faturaya yansıtılacağını söylüyor; bunun ilk fatura olacağını belirtmiyor.\"},{\"alinti\":\"ay boyunca tam hızda internetin keyfini çıkarabilirsiniz\",\"sorun\":\"Adil kullanım kotasının olmaması, ay boyunca tam hız garantisi verildiği anlamına gelmez; kart hızları 'varan' şeklinde belirtiyor.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 820,
+    "completion_tokens": 848,
+    "total_tokens": 1668,
+    "completion_tokens_details": {
+      "reasoning_tokens": 516
+    }
+  }
+}

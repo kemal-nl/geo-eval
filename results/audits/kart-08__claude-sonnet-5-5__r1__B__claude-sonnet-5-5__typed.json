@@ -1,0 +1,17 @@
+{
+  "card": "kart-08",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Böylece hatlardan biri kotasını erken bitirdiğinde, diğerlerinin boşta kalan interneti devreye girer.\", \"sorun\": \"Ürün kartında yer almayan bir açıklama. Kartta yalnızca bir hattın kullanmadığı internetin aynı ay içinde diğer hatlarca kullanılabileceği yazıyor. Kotası biten hattın otomatik olarak diğer hatların boşta kalan internetinden yararlanacağı bilgisi kartta yok ve metin mekanizmayı olduğundan kesin ve otomatik gösteriyor.\"}, {\"alinti\": \"Üç hat birlikte toplam 75 GB internet, 1.500 SMS ve sınırsız konuşma sunar.\", \"sorun\": \"Kartta olmayan toplam değerler veriliyor. Bu hesaplar kartın hat başına değerlerinden türetilmiş ama kartta yok. Ayrıca 75 GB'ın ortak havuz gibi algılanması, paylaşım koşuluyla (yalnızca aynı ay içinde, kullanılmayan kısım) karışabilir.\"}, {\"alinti\": \"Hat başına ortalama aylık maliyet 333 TL'dir (999 TL ÷ 3 hat).\", \"sorun\": \"Kartta olmayan, türetilmiş bir tutar. 999/3 = 333 hesabı doğru olsa da kartta hat başı fiyat belirtilmiyor. Müşteriye ayrı bir fiyat bilgisi gibi sunuluyor ve 4. hat (249 TL) ile karşılaştırıldığında karışıklık yaratabilir.\"}, {\"alinti\": \"anne, baba ve çocuk gibi üç kişilik hane halkları\", \"sorun\": \"Kartta paketin hedef kitlesine dair bir bilgi yok. Ayrıca kartta tüm hatların aynı kişi adına kayıtlı olması gerektiği yazıyor. Farklı kişileri çağrıştıran bu ifade, hatların ayrı kişilere ait olabileceği izlenimi verebilir.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1450,
+    "completion_tokens": 766,
+    "total_tokens": 2216,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-03",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Bu değişiklik için kullanıcılara ayrıca bilgilendirme SMS'i gönderilmeyecektir.\", \"sorun\": \"Ürün kartında bu bilgi var, ancak fiyat artışı için müşteriye bildirim yapılmaması tüketici hukuku (tarife değişikliklerinde önceden bilgilendirme yükümlülüğü) açısından riskli ve müşteri aleyhine bir ifade. Yayından önce hukuk/uyum ekibiyle teyit edilmeli; kart bilgisi doğru aktarılmış olsa da bu haliyle yayınlanması önerilmez.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1529,
+    "completion_tokens": 252,
+    "total_tokens": 1781,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

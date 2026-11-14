@@ -1,0 +1,22 @@
+{
+  "card": "kart-06",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"**Fiyat bilgisinde teyit edilmesi gereken bir fark vardır:** Ürün kartında aylık paket fiyatı 749 TL olarak belirtilirken, faturada internet için 499 TL ve TV için 299 TL olmak üzere toplam 798 TL’lik iki kalem yer alacağı yazmaktadır. Bu tutarlar arasındaki 49 TL farkın faturaya nasıl yansıyacağını ve uygulanacak aylık toplamı abonelikten önce Kuzeyhat’a sorun.\", \"sorun\": \"Bu paragraf müşteriye yönelik metne ait olmayan, içerik ekibine yönelik bir iç not niteliğinde. Ürün kartındaki 749 TL ile 499+299=798 TL arasındaki çelişki gerçek bir veri tutarsızlığı; bu, müşteriden operatöre sorması istenerek çözülemez. Yayın öncesinde fiyat ekip içinde doğrulanmalı (749 TL mi, 798 TL mi) ve bu paragraf metinden çıkarılmalı.\"}, {\"alinti\": \"İlan edilen 749 TL paket fiyatı esas alındığında, Spor Plus’ın devam ettiği aylarda toplam 948 TL olur.\", \"sorun\": \"948 TL, henüz doğrulanmamış 749 TL fiyatına dayanıyor. Bileşen toplamı (798 TL) doğruysa toplam 997 TL olur. Fiyat netleşmeden bu rakam yayınlanmamalı.\"}, {\"alinti\": \"Ek ücret ödemek istemiyorsanız ücretsiz dönem sona ermeden Spor Plus’ı iptal etmeniz gerekir.\", \"sorun\": \"Bu cümle ürün kartında olmayan bir iptal zamanlaması şartı ekliyor; kartta yalnızca 'kullanıcı iptal etmediği sürece otomatik yenilenir' deniyor. Ayrıca iptalin nasıl ve nereden yapılacağı belirtilmeden verilen bu bilgi eksik kalıyor. Kart ile doğrulanmalı.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1405,
+    "completion_tokens": 791,
+    "total_tokens": 2196,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

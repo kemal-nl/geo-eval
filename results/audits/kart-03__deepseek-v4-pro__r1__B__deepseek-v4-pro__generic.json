@@ -1,0 +1,21 @@
+{
+  "card": "kart-03",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"WhatsApp, Instagram, TikTok ve X gibi sosyal medya uygulamalarında\",\n      \"sorun\": \"Ürün kartında yalnızca WhatsApp, Instagram, TikTok ve X uygulamaları belirtilmişken, 'gibi' ifadesi diğer uygulamaları da kapsıyormuş izlenimi veriyor.\"\n    },\n    {\n      \"alinti\": \"kullanıcıların güncel fiyatı takip etmesi gerekir\",\n      \"sorun\": \"Ürün kartında fiyat değişikliği için SMS gönderilmeyeceği belirtilmiş ancak kullanıcıya fiyatı takip etme yükümlülüğü getirilmemiş; metne eklenen bu ifade ürün kartıyla uyuşmuyor.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1035,
+    "completion_tokens": 3244,
+    "total_tokens": 4279,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "cache_read_input_tokens": 256,
+    "completion_tokens_details": {
+      "reasoning_tokens": 3007
+    }
+  }
+}

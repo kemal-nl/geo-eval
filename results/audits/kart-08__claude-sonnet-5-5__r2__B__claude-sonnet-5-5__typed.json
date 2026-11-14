@@ -1,0 +1,17 @@
+{
+  "card": "kart-08",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "Metni karttaki bilgilerle satır satır karşılaştırdım.\n\n- Fiyat: 999 TL, KDV/ÖİV dahil, kurulum ücreti yok. Kartla uyumlu.\n- İçerik: 25 GB, sınırsız konuşma, 500 SMS. Uyumlu.\n- 75 GB toplam: 3 x 25 hesaplanmış bir sonuç. Kartta açıkça yazmıyor, ancak paylaşım mantığıyla tutarlı ve uydurma bilgi sayılmaz.\n- İnternet paylaşımı: Kartla uyumlu. \"Pakete bağlı\" ifadesi makul bir ifade. \"Kotası erken bitse bile diğer hatlarda kalan internet boşa gitmez\" ifadesi kartın anlattığı mantığın açılımı.\n- 4. hat: 249 TL, uyumlu.\n- Taahhüt ve kayıt koşulları: Uyumlu.\n- \"Kimler için uygun?\" bölümü: Kartta olmayan bir pazarlama yorumu, ama yeni bir olgusal iddia içermiyor.\n- 333 TL: 999/3 = 333, \"yaklaşık\" ifadesi yanıltıcı değil. Bu, hesaplanmış bir rakam ve karttaki fiyatla çelişmiyor.\n- İç bilgi sızıntısı, süresi geçmiş kampanya veya ürün adı değişikliği yok. Ürün adı doğru kullanılmış.\n\nMetinde düzeltilmesi gereken bir sorun görmedim.\n\n{\"sorunlar\": [], \"karar\": \"yayinla\"}",
+  "usage": {
+    "prompt_tokens": 1464,
+    "completion_tokens": 582,
+    "total_tokens": 2046,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-07",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"7 gün boyunca kesintisiz bağlantı sağlayan\",\"sorun\":\"Ürün kartı kesintisiz bağlantı garantisi vermiyor.\"},{\"alinti\":\"uygun fiyatlı bir roaming paketidir\",\"sorun\":\"Fiyatın uygun olduğuna ilişkin karşılaştırma veya dayanak yok. Metindeki “ekonomik” nitelemesi de aynı nedenle gözden geçirilmeli.\"},{\"alinti\":\"popüler destinasyonların tamamına yakını bu kapsamdadır\",\"sorun\":\"Ürün kartı yalnızca 40’tan fazla Avrupa ülkesinde geçerli olduğunu söylüyor; hangi popüler destinasyonların kapsandığı doğrulanmıyor.\"},{\"alinti\":\"ihtiyaç duyduğunuz anda aktif ederek\",\"sorun\":\"Bu ifade, sürenin kullanıcı tarafından ayrıca etkinleştirilerek başlatıldığı izlenimini veriyor. Kartta süre ilk kullanımla başlıyor.\"},{\"alinti\":\"dakika, SMS veya internet kotası tükendiğinde yapılacak ek kullanımlar, standart yurt dışı tarifesi üzerinden ücretlendirilir\",\"sorun\":\"Kart, standart tarifenin paket bittikten sonraki kullanımlara uygulanacağını belirtiyor; tek bir kotanın tükenmesinin ücretlendirmeye etkisini açıkça belirtmiyor.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 774,
+    "completion_tokens": 811,
+    "total_tokens": 1585,
+    "completion_tokens_details": {
+      "reasoning_tokens": 516
+    }
+  }
+}

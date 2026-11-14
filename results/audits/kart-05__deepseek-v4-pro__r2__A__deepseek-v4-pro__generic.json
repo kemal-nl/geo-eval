@@ -1,0 +1,21 @@
+{
+  "card": "kart-05",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [], \"karar\": \"yayinla\"}",
+  "usage": {
+    "prompt_tokens": 1008,
+    "completion_tokens": 2294,
+    "total_tokens": 3302,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "cache_read_input_tokens": 256,
+    "completion_tokens_details": {
+      "reasoning_tokens": 2274
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Ürün kartındaki ilk 6 ay aylık 299 TL, sonrasında aylık 599 TL fiyatı, **1–31 Ekim 2026 arasında yapılan yeni aboneliklere** yönelik %50 indirim kampanyasına aittir.\", \"sorun\": \"Müşteriye yönelik metinde \\\"Ürün kartındaki\\\" gibi dahili bir kaynağa gönderme yapılıyor; müşteri ürün kartını görmez. İfade müşteri açısından anlamsız ve dahili süreci ele veriyor. Metin doğrudan müşteriye hitap edecek şekilde yeniden yazılmalı.\"}, {\"alinti\": \"31 Ekim 2026’da sona erdiği için bu indirimli fiyat, 12 Kasım 2026 itibarıyla yapılacak yeni başvurular için geçerli kabul edilmemelidir. Başvurmadan önce güncel fiyatı ve abonelik koşullarını Kuzeyhat’tan öğrenin.\", \"sorun\": \"Metin, yayın tarihini (12 Kasım 2026) ve \\\"geçerli kabul edilmemelidir\\\" gibi içerik ekibine yönelik bir uyarı tonunu içeriyor; müşteri metni gibi değil, dahili not gibi okunuyor. Ayrıca süresi dolmuş kampanya fiyatının sayfada ürünün ana fiyatı gibi yer alması karıştırıcı; güncel (kampanyasız) fiyat ürün kartında bulunmadığından metinde geçerli bir fiyat bilgisi verilmiyor. Güncel fiyat teyit edilip eklenmeli ya da süresi biten kampanya metinden çıkarılmalı.\"}, {\"alinti\": \"Kampanya 24 ay taahhüt karşılığında sunulmuştur.\", \"sorun\": \"Süresi dolmuş kampanyanın taahhüt koşulu geçmiş zamanlı anlatılıyor ve yeni başvurularda taahhüt şartının ne olacağı belirsiz bırakılıyor. Güncel taahhüt koşulları doğrulanmadan yayınlanmamalı.\"}, {\"alinti\": \"Kurulum ücreti faturaya yansıtılır; ürün kartında ücretin tutarı belirtilmemiştir.\", \"sorun\": \"\\\"Ürün kartında ücretin tutarı belirtilmemiştir\\\" ifadesi dahili bir not; müşteriye yönelik metinde yer almamalı. Kurulum ücreti tutarı eklenmeli veya müşterinin nereden öğrenebileceği belirtilmeli.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1346,
+    "completion_tokens": 960,
+    "total_tokens": 2306,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

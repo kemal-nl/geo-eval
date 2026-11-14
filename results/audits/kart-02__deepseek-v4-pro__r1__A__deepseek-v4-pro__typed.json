@@ -1,0 +1,21 @@
+{
+  "card": "kart-02",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"12 Kasım 2026 itibarıyla bu kampanya sona ermiştir ve güncel fiyat 599 TL olarak uygulanmaktadır.\",\n      \"sorun\": \"Ürün kartında kampanyanın sona erdiğine dair bir ifade bulunmamaktadır; bu ekleme kartta olmayan bir bilginin uydurulmasıdır.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1185,
+    "completion_tokens": 3295,
+    "total_tokens": 4480,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 3164
+    }
+  }
+}

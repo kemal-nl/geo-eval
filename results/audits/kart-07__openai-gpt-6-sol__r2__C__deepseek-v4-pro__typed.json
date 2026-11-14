@@ -1,0 +1,21 @@
+{
+  "card": "kart-07",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"Geçerli ülkelerin listesi ürün kartında yer almadığı için seyahat edeceğiniz ülkenin kapsamda olup olmadığını satın almadan önce kontrol etmeniz önemlidir.\",\n      \"sorun\": \"Müşteriye yönelik metinde ürün kartına atıf yapılması uygun değil; iç bilgi sızıntısı veya uygunsuz referans.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1195,
+    "completion_tokens": 2269,
+    "total_tokens": 3464,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 2122
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "card": "kart-04",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "B",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"gelişmiş gece modu ve uzun pil ömrü\",\n      \"sorun\": \"Ürün kartında gece modu veya pil ömrüyle ilgili herhangi bir bilgi yer almıyor. Metne kartta olmayan özellikler eklenmiş.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1193,
+    "completion_tokens": 694,
+    "total_tokens": 1887,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 585
+    }
+  }
+}

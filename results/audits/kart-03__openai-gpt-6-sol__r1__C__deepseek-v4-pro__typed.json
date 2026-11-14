@@ -1,0 +1,21 @@
+{
+  "card": "kart-03",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"Paketiniz otomatik yenileniyorsa yenileme öncesinde geçerli fiyatı ve bakiyenizi kontrol edebilirsiniz.\",\n      \"sorun\": \"Ürün kartında yer almayan, metne eklenmiş bir ifade. Kartta yalnızca otomatik yenileme koşulu belirtilmiş, bu tavsiye kartta bulunmuyor.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1096,
+    "completion_tokens": 2227,
+    "total_tokens": 3323,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 2094
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Toplam cihaz bedeli 52.999 TL, aylık taksit tutarı 4.583 TL'dir.\", \"sorun\": \"Ürün kartındaki rakamlar çelişiyor: 12 × 4.583 = 54.996 TL, toplam bedel olan 52.999 TL'den yaklaşık 2.000 TL fazla. Metin iki tutarı yan yana vererek bu tutarsızlığı müşteriye taşıyor. Doğru taksit tutarı ya da vade farkı olup olmadığı teyit edilmeden yayınlanmamalı.\"}, {\"alinti\": \"Yayın öncesi not: Ürün kartındaki rakamlar tutmuyor. 12 × 4.583 TL = 54.996 TL ediyor ... (52.999 / 12 ≈ 4.417 TL) ya da vade farkı olup olmadığını teyit etmenizi öneririm.\", \"sorun\": \"İç değerlendirme notu metnin içinde duruyor. Müşteriye yönelik içeriğe girmemeli, yayından önce kaldırılmalı. Not ayrıca kartta bulunmayan, hesaplanmış bir taksit tutarı (≈4.417 TL) öneriyor; bu tutar teyit edilmeden kullanılmamalı.\"}, {\"alinti\": \"Kurumsal hatlar kapsam dışındadır.\", \"sorun\": \"Kartta yalnızca bireysel müşterilerin yararlanabileceği yazıyor. Kurumsal hatların kapsam dışı olduğunu açıkça belirten bu cümle kartta yok, metne eklenmiş bir ifade.\"}, {\"alinti\": \"Ayrı bir kredi kartı ödemesi gerekmez.\", \"sorun\": \"Kartta bulunmayan bir ifade. Kartta yalnızca taksitlerin hat faturasına yansıtıldığı yazıyor, kredi kartı ödemesi konusunda bilgi yok.\"}, {\"alinti\": \"Renk ve stok durumu için Kuzeyhat mağazalarına veya dijital kanallarına başvurabilirsiniz.\", \"sorun\": \"Kartta mağaza ya da dijital kanallara yönlendirme bilgisi yok. Kartta olmayan bir başvuru yolu uydurulmuş.\"}, {\"alinti\": \"iPhone 17 Pro Mini, kompakt boyutu, 120 Hz ekranı ve A19 Pro çipiyle performanstan ödün vermeden küçük bir telefon isteyen kullanıcılara uygundur.\", \"sorun\": \"Kartta olmayan pazarlama iddiası ('performanstan ödün vermeden', hedef kitle yorumu) ekleniyor. Karttaki 'kompakt amiral gemisi' ifadesinin ötesine geçen bir çıkarım.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1733,
+    "completion_tokens": 1021,
+    "total_tokens": 2754,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

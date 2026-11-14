@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"**Ödeme tutarlarında netleştirilmesi gereken bir fark var:** Aylık 4.583 TL’lik 12 taksitin toplamı 54.996 TL’dir. Bu tutar, belirtilen cihaz bedelinden 1.997 TL fazladır ve karttaki “peşin fiyatına 12 ay taksit” ifadesiyle uyuşmamaktadır.\", \"sorun\": \"Bu paragraf müşteriye yönelik metne girmiş bir iç kontrol notu gibi. Hesap doğru: 12 × 4.583 = 54.996 TL, yani cihaz bedelinden 1.997 TL fazla. Asıl sorun ürün kartındaki fiyat çelişkisi (52.999 TL peşin, 'peşin fiyatına taksit' vaadi, 4.583 TL aylık). Bu çelişki yayından önce ürün/kampanya ekibiyle çözülmeli. Müşteriye hatalı veriyi gösterip sorumluluğu ona bırakmak yanlış.\"}, {\"alinti\": \"Satın almadan önce geçerli toplam cihaz bedelini, taksit tutarını ve ödeme planını Kuzeyhat’tan teyit edin.\", \"sorun\": \"Kuzeyhat'ın kendi sitesinde müşteriye fiyatı Kuzeyhat'tan teyit etmesini söylemek güven sarsar. Doğru fiyat ve taksit bilgisi kesinleştirilip metinde net verilmeli. Ayrıca 'peşin fiyatına' vaadi tutarsız kaldığı sürece yanıltıcı reklam riski var.\"}, {\"alinti\": \"Kuzeyhat’ın ürün kartında yer alan iPhone 17 Pro Mini 256 GB\", \"sorun\": \"Metin Kuzeyhat'ın kendi sitesinde yayınlanacakken üçüncü şahıs ağzıyla ve 'ürün kartında yer alan' diye yazılmış. Aynı yaklaşım 'kartta belirtilen diğer özellikler' ve 'Ürün kartında ... belirtilmiştir' ifadelerinde de var. İç belgeye atıf müşteri metninde olmamalı. Metin doğrudan ürünü ve kampanyayı tanıtmalı.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1287,
+    "completion_tokens": 1282,
+    "total_tokens": 2569,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

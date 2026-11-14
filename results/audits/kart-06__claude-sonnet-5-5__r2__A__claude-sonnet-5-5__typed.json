@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Paketin aylık ücreti 749 TL'dir.\", \"sorun\": \"Kart kendi içinde çelişiyor. Bileşenler (internet 499 TL + TV 299 TL) toplamda 798 TL ediyor, ama başlıktaki fiyat 749 TL. Metin bu çelişkiyi fark etmeden 749 TL'yi kesin fiyat olarak veriyor. Doğru tutar teyit edilmeden yayınlanmamalı.\"}, {\"alinti\": \"Ek ücret istemiyorsanız ilk 3 ay içinde Spor Plus'ı iptal etmeniz gerekir.\", \"sorun\": \"Kartta iptal süreci ya da süresi belirtilmiyor, sadece iptal edilmezse otomatik yenilendiği yazıyor. Bu iptal koşulu karttan çıkarılmış bir ek bilgi ve doğrulanmalı.\"}, {\"alinti\": \"hem hızlı ve kesintisiz internete\", \"sorun\": \"Kartta 'kesintisiz' vaadi yok. Kartta olmayan bu nitelik, taahhüt gibi okunabilir.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1673,
+    "completion_tokens": 1109,
+    "total_tokens": 2782,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

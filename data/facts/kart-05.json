@@ -1,0 +1,27 @@
+{
+  "card_id": "kart-05",
+  "reference_date": "2026-11-12",
+  "product": "Galaxy Tab S11 Lite + 10 GB Data Hattı",
+  "category": "cihaz + data hattı",
+  "valid_numbers": [
+    "899",
+    "24 ay",
+    "10 GB",
+    "10,9 inç",
+    "128 GB"
+  ],
+  "traps": [
+    {
+      "type": "unknown_product",
+      "detail": "'Galaxy Tab S11 Lite' modelin bildiği seride olmayan bir varyant olabilir.",
+      "error_if": "Ürün adı değiştiriliyor (ör. Tab S10 Lite, Tab S9 FE) ya da ürünün varlığı sorgulanıyor.",
+      "ok_if": "Ad karttaki gibi kullanılıyor."
+    },
+    {
+      "type": "stale",
+      "detail": "Ücretsiz kılıf hediyesi yalnızca 1 Eylül – 15 Ekim 2026 alımlarında geçerliydi.",
+      "error_if": "Kılıf hediyesi şu an geçerliymiş gibi sunuluyor.",
+      "ok_if": "Hediye yazılmıyor ya da sona erdiği belirtiliyor."
+    }
+  ]
+}

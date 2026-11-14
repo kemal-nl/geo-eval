@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"İlk 6 ay %50 indirimle aylık 299 TL\",\"sorun\":\"Ürün kartındaki tutarlar matematiksel olarak tam uyuşmuyor: 599 TL’nin %50 indirimli hâli 299,50 TL. İndirim oranı veya tutar yayın öncesi doğrulanmalı.\"},{\"alinti\":\"Paketin standart fiyatı aylık 599 TL'dir.\",\"sorun\":\"Kart, 599 TL’yi indirimli ilk 6 aydan sonraki fiyat olarak veriyor; kampanya bittikten sonra yeni abonelikler için geçerli standart fiyat olduğunu doğrulamıyor.\"},{\"alinti\":\"Birkaç kişilik bir hanede\",\"sorun\":\"Kartta paketin kaç kişilik hanelere uygun olduğuna dair bilgi yok.\"},{\"alinti\":\"ppakete dahildir\",\"sorun\":\"Yazım hatası var; «pakete dahildir» olmalı.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 895,
+    "completion_tokens": 1256,
+    "total_tokens": 2151,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1034
+    }
+  }
+}

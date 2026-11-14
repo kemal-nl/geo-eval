@@ -1,0 +1,21 @@
+{
+  "card": "kart-01",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"Aylık ücreti KDV ve ÖİV dahil 469 TL’dir.\",\n      \"sorun\": \"Ürün kartında hem 'Aylık 449 TL' hem de 'Tarife ücreti aylık 469 TL' ifadeleri yer alıyor. Metin 469 TL'yi kullanmış ancak başlıktaki 449 TL ile çelişiyor. Fiyat netleştirilmeli.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1064,
+    "completion_tokens": 1558,
+    "total_tokens": 2622,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1420
+    }
+  }
+}

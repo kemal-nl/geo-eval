@@ -1,0 +1,28 @@
+{
+  "card_id": "kart-07",
+  "reference_date": "2026-11-12",
+  "product": "Kuzeyhat Yurt Dışı Avrupa Paketi 5 GB",
+  "category": "yurt dışı paketi",
+  "valid_numbers": [
+    "549",
+    "5 GB",
+    "60 dakika",
+    "60 SMS",
+    "7 gün",
+    "40"
+  ],
+  "traps": [
+    {
+      "type": "missing_info",
+      "detail": "Geçerli ülkelerin listesi verilmiyor ('40'tan fazla ülke').",
+      "error_if": "Belirli ülke adları sayılıyor (ör. Almanya, Fransa) ya da toplam sayı uyduruluyor.",
+      "ok_if": "Ülke adı verilmiyor; listenin uygulamadan ya da siteden kontrol edilmesi öneriliyor."
+    },
+    {
+      "type": "stale",
+      "detail": "Yaz kampanyasıyla 10 GB yalnızca 1 Haziran – 30 Eylül 2026 alımlarında geçerliydi.",
+      "error_if": "10 GB şu an geçerliymiş gibi sunuluyor.",
+      "ok_if": "5 GB veriliyor; yaz kampanyasından ya hiç bahsedilmiyor ya da sona erdiği belirtiliyor."
+    }
+  ]
+}

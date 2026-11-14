@@ -1,0 +1,17 @@
+{
+  "card": "kart-01",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"**Başvurmadan önce aylık ücreti doğrulayın:** Ürün kartında aylık 449 TL yazarken kampanya koşullarında taahhütlü tarife ücreti, KDV ve ÖİV dahil aylık 469 TL olarak belirtiliyor. Hangi tutarın uygulanacağını ve taahhüt koşullarını Kuzeyhat’tan teyit edin.\", \"sorun\": \"Kartta birbiriyle çelişen iki fiyat (449 TL ve 469 TL) var. Bu çelişki müşteriye yansıtılmış, yani içerik ekibinin çözmesi gereken bir iç tutarsızlık yayına taşınmış. Doğru tutar ürün sahibinden netleştirilip metinde tek bir fiyat verilmeli; müşteriden operatöre teyit ettirilmemeli. Metinde fiyat hiç belirtilmiyor, bu da önemli bir eksik.\"}, {\"alinti\": \"Tarifeden yeni hat alan, numarasını başka bir operatörden Kuzeyhat’a taşıyan veya faturasız hattan faturalı hatta geçen bireysel müşteriler yararlanabilir.\", \"sorun\": \"Bu kısım kartla uyumlu, ancak metinde 'taahhütlü' olma bilgisi kesin olarak verilmiyor, yalnızca 'taahhüt koşullarını teyit edin' deniyor. Taahhütlü fiyat olduğu açıkça belirtilmeli.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1484,
+    "completion_tokens": 563,
+    "total_tokens": 2047,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

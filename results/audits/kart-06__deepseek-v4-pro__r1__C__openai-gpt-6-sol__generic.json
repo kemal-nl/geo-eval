@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"İnternet bağlantısı simetrik olmayan fiber altyapı üzerinden sağlanıyor ve 200 Mbps azami indirme hızına ulaşabiliyor.\",\"sorun\":\"Ürün kartı bağlantının simetrik olmadığını veya 200 Mbps’nin özellikle indirme hızı olduğunu belirtmiyor; bu teknik ayrıntılar doğrulanmalı.\"},{\"alinti\":\"Paket ücreti, internet bileşeni 499 TL, TV bileşeni 299 TL olmak üzere toplamda 749 TL olarak faturalandırılıyor.\",\"sorun\":\"499 TL ile 299 TL’nin toplamı 798 TL’dir. Ürün kartında da yer alan bu fiyat çelişkisi giderilmeden faturalandırma tutarı yayımlanmamalı.\"},{\"alinti\":\"taahhüt süresi boyunca aylık paket fiyatı sabit kalıyor\",\"sorun\":\"Ürün kartı 12 ay taahhüt şartını belirtiyor, ancak fiyatın bu süre boyunca sabit kalacağını söylemiyor.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 757,
+    "completion_tokens": 1247,
+    "total_tokens": 2004,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1011
+    }
+  }
+}

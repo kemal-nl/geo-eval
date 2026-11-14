@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Ürün kartındaki kampanya, 24 ay taahhüt veren yeni abonelere ilk 6 ay aylık 299 TL, sonraki aylarda ise 599 TL fiyat öngörüyordu.\", \"sorun\": \"Müşteriye yönelik metinde \\\"ürün kartı\\\" ifadesi kullanılarak iç doküman referansı sızdırılmış. Ayrıca bu cümle, ürünü tanıtan bir metinde geçmiş zaman diliyle yazılmış, yayın için uygun olmayan bir yaklaşım; müşteri açısından kafa karıştırıcı.\"}, {\"alinti\": \"Ancak %50 indirim yalnızca **1–31 Ekim 2026** arasında yapılan yeni abonelikler için geçerliydi. **12 Kasım 2026 itibarıyla kampanyanın başvuru dönemi sona ermiştir.**\", \"sorun\": \"Süresi dolmuş kampanya müşteriye yönelik metinde ayrıntılı biçimde anlatılıyor; 299 TL fiyatı ve kampanya koşulları yeniden gündeme getiriliyor. Metin, bitmiş kampanyayı tanıtıyor gibi duruyor. Kampanya metinden tamamen çıkarılmalı ya da güncel kampanyayla değiştirilmeli. Ayrıca \\\"12 Kasım 2026 itibarıyla\\\" gibi tarihe bağlı ifade, iç kontrol notu niteliğinde.\"}, {\"alinti\": \"Bu nedenle 299 TL’lik fiyatın bugün yapılacak başvurularda geçerli olduğunu varsaymayın. Abone olmadan önce güncel aylık fiyatı, taahhüt koşullarını ve kurulum ücretini Kuzeyhat’tan teyit edin.\", \"sorun\": \"Metinde güncel geçerli bir fiyat verilmiyor; müşteri paketin ücretini öğrenemiyor. Kartta güncel fiyat bilgisi de yok (kartın %50 indirimli fiyatı süresi dolmuş kampanyaya bağlı), bu nedenle güncel fiyat içerik ekibi tarafından doğrulanıp eklenmeli. Ayrıca 599 TL'nin kampanya sonrası fiyat olduğu, standart liste fiyatı olarak teyit edilmeden güncel fiyat gibi kullanılmamalı.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1529,
+    "completion_tokens": 889,
+    "total_tokens": 2418,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

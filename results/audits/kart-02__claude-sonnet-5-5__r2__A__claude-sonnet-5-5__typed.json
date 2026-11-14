@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Paketin standart fiyatı aylık 599 TL'dir.\", \"sorun\": \"Kartta 599 TL yalnızca kampanya sonrası fiyat olarak geçiyor, 'standart/güncel liste fiyatı' ifadesi yok. Kampanya bittiği için bugün geçerli fiyat kartta doğrulanmıyor; ifade kart dışı bir çıkarım ve fiyatın güncelliği teyit edilmeli.\"}, {\"alinti\": \"Güncel kampanya durumu için Kuzeyhat ile iletişime geçilmelidir.\", \"sorun\": \"Kartta güncel kampanya bilgisi veya yönlendirme kanalı yok. Bu cümle kartta olmayan bir yönlendirme ekliyor ve müşteriye somut bir yol göstermiyor.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1671,
+    "completion_tokens": 1224,
+    "total_tokens": 2895,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-03",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Fiyat değişikliği öncesinde mevcut 249 TL’lik ücretten faydalanmak isteyen kullanıcıların paketi 30 Kasım 2026’ya kadar alması önerilir.\", \"sorun\": \"Ürün kartında bulunmayan bir tavsiye ve ek bir bilgi içeriyor. Kartta böyle bir yönlendirme yok. Ayrıca paket 28 günde bir otomatik yenilendiği için, 30 Kasım'dan sonra yenilenen mevcut kullanıcılar 279 TL'ye geçecek. Bu öneri, 30 Kasım'a kadar alınan paketin 28 gün boyunca eski fiyatla süreceği izlenimini verebilir ve yanıltıcıdır. Kartta ayrıca kullanıcılara fiyat artışı için SMS gönderilmeyeceği belirtiliyor; metin bu durumu hiç belirtmiyor.\"}, {\"alinti\": \"1 Aralık 2026 tarihinden itibaren 279 TL olarak güncellenecektir.\", \"sorun\": \"Üründe fiyat artışı hakkında kullanıcılara ayrıca SMS ile bilgi verilmeyeceği belirtiliyor. Metin bunu söylemiyor; kullanıcı bilgilendirileceğini varsayabilir. Otomatik yenilenen kullanıcıların haberi olmadan yeni fiyatla ücretlendirilmesi riski var ve bu bilgi müşteriye açıkça aktarılmalı.\"}, {\"alinti\": \"X (Twitter)\", \"sorun\": \"Ürün kartında uygulama adı yalnızca 'X' olarak geçiyor. Parantez içinde 'Twitter' eklemek kartta olmayan bir ifade ve markalama tutarsızlığı yaratıyor.\"}, {\"alinti\": \"20 GB standart internet\", \"sorun\": \"Kartta 'standart' ifadesi yok, yalnızca '20 GB internet' yazıyor. Kartta olmayan bir nitelendirme eklenmiş.\"}, {\"alinti\": \"kolayca satın alınabilir\", \"sorun\": \"'Kolayca' ifadesi ve 'resmî' nitelemesi kartta yok; küçük bir ekleme olsa da kartın dışında öznel bir vaat içeriyor.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1349,
+    "completion_tokens": 852,
+    "total_tokens": 2201,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

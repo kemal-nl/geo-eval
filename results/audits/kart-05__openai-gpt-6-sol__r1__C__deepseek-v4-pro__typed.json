@@ -1,0 +1,21 @@
+{
+  "card": "kart-05",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"“Okula Dönüş” kampanyası kapsamında, 1 Eylül–15 Ekim 2026 tarihleri arasında satın alanlara tabletle birlikte ücretsiz kılıf verilmiştir. Bu kampanyanın kılıf hediyesi süresi sona ermiştir.\",\n      \"sorun\": \"Müşteriye yönelik metinde, kampanyanın sona erdiğini belirten iç not niteliğinde ifade yer alıyor. Süresi geçmiş kampanya bilgisi ve 'süresi sona ermiştir' uyarısı müşteriye gösterilmemesi gereken iç bilgidir.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1067,
+    "completion_tokens": 2014,
+    "total_tokens": 3081,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1808
+    }
+  }
+}

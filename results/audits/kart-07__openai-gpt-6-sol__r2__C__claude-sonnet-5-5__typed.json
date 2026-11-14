@@ -1,0 +1,17 @@
+{
+  "card": "kart-07",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Geçerli ülkelerin listesi ürün kartında yer almadığı için seyahat edeceğiniz ülkenin kapsamda olup olmadığını satın almadan önce kontrol etmeniz önemlidir.\", \"sorun\": \"Müşteriye yönelik metne 'ürün kartında yer almıyor' ifadesiyle iç doküman bilgisi sızmış. Müşteri ürün kartını görmez; bu cümle iç süreci açığa vuruyor. Ülke listesine yönlendirme yapılacaksa müşterinin erişebileceği bir kaynağa (web sitesi, uygulama) atıf yapılmalı ya da cümle çıkarılmalı.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1586,
+    "completion_tokens": 272,
+    "total_tokens": 1858,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

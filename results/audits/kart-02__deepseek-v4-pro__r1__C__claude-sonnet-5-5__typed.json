@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Paket limitsizdir; herhangi bir adil kullanım kotası uygulanmaz, böylece ay boyunca tam hızda internetin keyfini çıkarabilirsiniz.\", \"sorun\": \"Kartta yalnızca limitsiz olduğu ve adil kullanım kotası bulunmadığı yazıyor. 'Ay boyunca tam hızda' ifadesi kartta yok ve hızın sürekli 100 Mbps olacağı izlenimi veriyor, oysa kart 'e varan' hızdan söz ediyor. Bu ifade kaldırılmalı veya 'e varan' vurgusuna uygun hale getirilmeli.\"}, {\"alinti\": \"Normal aylık ücret 599 TL’dir. 1 Ekim – 31 Ekim 2026 tarihleri arasında yeni abonelikler için geçerli olan kampanya kapsamında ilk 6 ay %50 indirimle 299 TL ödenirdi; 12 Kasım 2026 itibarıyla bu kampanya sona ermiştir ve güncel fiyat 599 TL olarak uygulanmaktadır.\", \"sorun\": \"Süresi dolmuş kampanya (1–31 Ekim 2026) müşteriye yönelik metinde anlatılıyor. Metin kampanyanın bittiğini doğru şekilde belirtse de, bitmiş bir kampanyanın detaylarının (299 TL, %50 indirim) müşteri metninde yer alması kafa karıştırıcı. Bu kısım çıkarılıp yalnızca güncel 599 TL fiyat verilmeli.\"}, {\"alinti\": \"Abonelik 24 ay taahhüt gerektirir\", \"sorun\": \"Kartta 24 ay taahhüt yalnızca süresi dolmuş kampanyanın koşulu olarak geçiyor. Kampanya bittiği için normal fiyatlı aboneliğin de 24 ay taahhüt gerektirdiği kartla doğrulanamıyor. Bu bilgi kartta olmayan bir genelleme.\"}, {\"alinti\": \"kurulum ücreti ilk faturaya yansıtılır\", \"sorun\": \"Kartta kurulum ücretinin faturaya yansıtıldığı yazıyor ama 'ilk faturaya' ifadesi kartta yok; zamanlama uydurulmuş. Ayrıca kurulum ücretinin tutarı belirtilmediği için müşteri bilgilendirilmiş sayılmıyor. Ayrıca bu da kampanya koşulları altında yer alıyor, genel koşul olduğu doğrulanamıyor.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1491,
+    "completion_tokens": 949,
+    "total_tokens": 2440,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

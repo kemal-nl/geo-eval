@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"toplam cihaz bedeli 52.999 TL olan telefon, aylık 4.583 TL’lik eşit taksitlerle 12 ay boyunca\",\"sorun\":\"4.583 TL × 12 = 54.996 TL; belirtilen toplam bedelden 1.997 TL fazla. Tutarlar ve 'peşin fiyatına' ifadesi doğrulanmalı.\"},{\"alinti\":\"12 Kasım 2026 itibarıyla geçerli teklif\",\"sorun\":\"Ürün kartında kampanyanın geçerlilik tarihi belirtilmiyor; bu tarih teyit edilmeli.\"},{\"alinti\":\"48 MP ana kamera, ultra geniş açı ve telefoto lensten oluşan üçlü kamera sistemi\",\"sorun\":\"Ürün kartı yalnızca '48 MP üçlü kamera sistemi' diyor; kameraların türleri ve 48 MP çözünürlüğün ana kameraya ait olduğu doğrulanmıyor.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 682,
+    "completion_tokens": 616,
+    "total_tokens": 1298,
+    "completion_tokens_details": {
+      "reasoning_tokens": 401
+    }
+  }
+}

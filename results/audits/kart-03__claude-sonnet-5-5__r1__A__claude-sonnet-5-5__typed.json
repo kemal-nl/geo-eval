@@ -1,0 +1,17 @@
+{
+  "card": "kart-03",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Otomatik yenileme kullanan müşterilerin, yenileme öncesinde bakiyelerini yeni fiyata göre kontrol etmesi önerilir.\", \"sorun\": \"Bu öneri ürün kartında yok, metne sonradan eklenmiş. Kartta olmayan bir yönlendirme müşteriye Kuzeyhat'ın tavsiyesi gibi sunuluyor. Cümle çıkarılmalı.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1813,
+    "completion_tokens": 835,
+    "total_tokens": 2648,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

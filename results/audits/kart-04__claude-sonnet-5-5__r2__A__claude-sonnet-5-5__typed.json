@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Toplam cihaz bedeli 52.999 TL, aylık taksit tutarı 4.583 TL'dir.\", \"sorun\": \"Kartdaki tutarlar çelişiyor: 12 × 4.583 = 54.996 TL, yani toplam bedelden yaklaşık 2.000 TL fazla. Metin iki rakamı da doğruymuş gibi veriyor ve müşteriyi yanıltabilir. Doğru tutar teyit edilmeden yayınlanmamalı.\"}, {\"alinti\": \"**Yayın öncesi not:** Ürün kartındaki rakamlar tutmuyor. 12 × 4.583 TL = 54.996 TL ediyor ve bu, 52.999 TL'lik toplam bedelden yaklaşık 2.000 TL fazla. Bu yüzden kartta geçen \\\"peşin fiyatına taksit\\\" ifadesini metne almadım. Yayınlamadan önce doğru taksit tutarını (52.999 / 12 ≈ 4.417 TL) ya da vade farkı olup olmadığını teyit etmenizi öneririm.\", \"sorun\": \"İç editoryal not metnin içinde duruyor. Müşteriye gösterilmemeli, yayından önce metinden tamamen çıkarılmalı.\"}, {\"alinti\": \"Kurumsal hatlar kapsam dışındadır.\", \"sorun\": \"Kartta kurumsal hatların kapsam dışı olduğu yazmıyor, yalnızca bireysel müşterilerin yararlanabildiği belirtiliyor. Bu ifade karttan çıkarım yapılarak eklenmiş.\"}, {\"alinti\": \"Ayrı bir kredi kartı ödemesi gerekmez.\", \"sorun\": \"Kartta olmayan bir bilgi. Kartta yalnızca taksitlerin hat faturasına yansıtıldığı yazıyor, başka ödeme yöntemleri hakkında bilgi yok.\"}, {\"alinti\": \"Renk ve stok durumu için Kuzeyhat mağazalarına veya dijital kanallarına başvurabilirsiniz.\", \"sorun\": \"Kartta mağaza ya da dijital kanal yönlendirmesi yok. Başvuru kanalları uydurulmuş.\"}, {\"alinti\": \"performanstan ödün vermeden küçük bir telefon isteyen kullanıcılara uygundur.\", \"sorun\": \"Kartta olmayan, öznel bir pazarlama iddiası. Karta dayanmıyor.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1850,
+    "completion_tokens": 1412,
+    "total_tokens": 3262,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

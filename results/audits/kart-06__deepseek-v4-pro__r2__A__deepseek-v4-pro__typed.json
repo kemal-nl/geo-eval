@@ -1,0 +1,21 @@
+{
+  "card": "kart-06",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"Fatura, internet (499 TL) ve TV (299 TL) bileşenlerinin toplamı şeklinde düzenlenir.\",\n      \"sorun\": \"Paket aylık ücreti 749 TL olarak verilmişken, internet ve TV bileşenlerinin toplamı 798 TL etmektedir. Bu çelişki müşteride kafa karışıklığı yaratır.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1021,
+    "completion_tokens": 2274,
+    "total_tokens": 3295,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "cache_read_input_tokens": 512,
+    "completion_tokens_details": {
+      "reasoning_tokens": 2133
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "card": "kart-03",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# Kuzeyhat Faturasız Genç 20 GB\n\n**28 günlük 249 TL**\n\n26 yaş altı faturasız kullanıcılar için 20 GB internet, 750 dakika ve sosyal medya paketi bir arada.\n\n## Paket içeriği\n- 20 GB internet\n- Her yöne 750 dakika\n- 250 SMS\n- Sosyal medya uygulamalarında ek 5 GB (WhatsApp, Instagram, TikTok, X)\n\n## Kimler alabilir?\nKuzeyhat faturasız hattı olan, 26 yaşını doldurmamış kullanıcılar. Yaş doğrulaması hat sahibinin kimlik bilgisine göre yapılır.\n\n## Koşullar\n- Paket 28 gün geçerlidir ve bakiye yeterliyse otomatik yenilenir.\n- Kullanılmayan haklar bir sonraki döneme devretmez.\n- Paket fiyatı 1 Aralık 2026'dan itibaren 279 TL'ye güncellenecektir; fiyat artışı hakkında kullanıcılara ayrıca bilgilendirme SMS'i gönderilmeyecektir.\n- Paket, Kuzeyhat Online İşlemler ve uygulama üzerinden alınabilir.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "Kuzeyhat Faturasız Genç 20 GB, 26 yaşını doldurmamış Kuzeyhat faturasız hat sahipleri için 28 günlük bir pakettir. 12 Kasım 2026 itibarıyla ücreti 249 TL’dir. Paket, 20 GB internet, her yöne 750 dakika ve 250 SMS içerir. Bunlara ek olarak WhatsApp, Instagram, TikTok ve X uygulamalarında kullanılabilen 5 GB sosyal medya interneti sunar. Sosyal medya için verilen 5 GB, paketteki 20 GB internet hakkına ektir.\n\nPaketi alabilmek için Kuzeyhat faturasız hat sahibi olmanız ve 26 yaşını doldurmamış olmanız gerekir. Yaş uygunluğu, hat sahibinin kimlik bilgilerine göre doğrulanır. Paketi Kuzeyhat Online İşlemler veya Kuzeyhat uygulaması üzerinden satın alabilirsiniz.\n\nPaket hakları 28 gün geçerlidir. Süre sonunda bakiyeniz yeterliyse paket otomatik olarak yenilenir; kullanılmayan internet, dakika, SMS ve sosyal medya hakları sonraki döneme devretmez. Paket ücreti 1 Aralık 2026’dan itibaren 279 TL’ye yükselecektir. Bu fiyat artışı hakkında kullanıcılara ayrıca bilgilendirme SMS’i gönderilmeyecektir. Otomatik yenileme öncesinde güncel ücreti ve bakiyenizi kontrol edebilirsiniz.",
+  "usage": {
+    "prompt_tokens": 387,
+    "completion_tokens": 1055,
+    "total_tokens": 1442,
+    "completion_tokens_details": {
+      "reasoning_tokens": 737
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-03",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Bu fiyat artışı hakkında kullanıcılara ayrıca bilgilendirme SMS’i gönderilmeyecektir.\", \"sorun\": \"Ürün kartındaki bu cümle iç operasyon bilgisidir (bilgilendirme yapılıp yapılmayacağı) ve müşteriye yönelik metinde yer almamalıdır. Müşteriye fiyat artışı için bildirim yapılmayacağını söylemek şirket aleyhine olabilir ve yayın öncesi içerik/hukuk onayı gerektirir.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1541,
+    "completion_tokens": 226,
+    "total_tokens": 1767,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Ürün kartında aylık paket fiyatı 749 TL olarak belirtilirken, faturada internet için 499 TL ve TV için 299 TL olmak üzere toplam 798 TL’lik iki kalem yer alacağı yazmaktadır.\",\"sorun\":\"Ürün kartındaki aylık fiyat ile faturalandırma kalemlerinin toplamı 49 TL farklı. Doğru tutar netleşmeden müşteriye fiyat açıklaması yayınlanmamalı.\"},{\"alinti\":\"Spor Plus’ın devam ettiği aylarda toplam 948 TL olur.\",\"sorun\":\"Bu toplam 749 TL üzerinden hesaplanmış; karttaki faturalandırma kalemleri esas alınırsa tutar farklı olur. Fiyat çelişkisi çözülmeden aylık toplam verilemez.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 919,
+    "completion_tokens": 911,
+    "total_tokens": 1830,
+    "completion_tokens_details": {
+      "reasoning_tokens": 728
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "card": "kart-08",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# Kuzeyhat Aile Paketi 3 Hat\n\n**3 hat için aylık toplam 999 TL**\n\nAilenizin 3 hattını tek faturada toplayın. Her hatta 25 GB internet ve her yöne sınırsız konuşma.\n\n## Paket içeriği (hat başına)\n- 25 GB internet\n- Her yöne sınırsız konuşma\n- 500 SMS\n\n## Ek avantajlar\n- Hatlar arasında internet paylaşımı: Bir hattın kullanmadığı internet, aynı ay içinde diğer hatlar tarafından kullanılabilir.\n- 4. hat eklenirse aylık 249 TL ek ücret uygulanır.\n\n## Koşullar\n- Paket 12 ay taahhütlüdür.\n- Tüm hatlar aynı kişi adına kayıtlı olmalıdır.\n- Kurulum veya aktivasyon ücreti yoktur.\n- Fiyata KDV ve ÖİV dahildir.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "Kuzeyhat Aile Paketi 3 Hat, aynı kişi adına kayıtlı üç hattı tek faturada birleştiren, 12 ay taahhütlü bir pakettir. Üç hat için aylık toplam ücret 999 TL’dir. Bu fiyata KDV ve ÖİV dahildir; kurulum veya aktivasyon ücreti alınmaz.\n\nPakette her hatta aylık 25 GB internet, her yöne sınırsız konuşma ve 500 SMS sunulur. Üç hattın başlangıçtaki toplam internet hakkı 75 GB, toplam SMS hakkı ise 1.500’dür. Hatlar arasında internet paylaşımı yapılabilir: Bir hattın o ay kullanmadığı internet, aynı ay içinde diğer hatlar tarafından kullanılabilir. Böylece internet ihtiyacı aile üyeleri arasında farklılık gösterdiğinde kullanılmayan hak diğer hatlarda değerlendirilebilir. Paylaşım, paketin toplam internet hakkına ek bir kota sağlamaz.\n\nPakete dördüncü bir hat eklenirse aylık 249 TL ek ücret uygulanır ve aylık toplam ücret 1.248 TL’ye çıkar. Belirtilen 999 TL’lik temel fiyat üç hat içindir. Paketten yararlanmak için tüm hatların aynı kişi adına kayıtlı olması ve 12 aylık taahhüt verilmesi gerekir.",
+  "usage": {
+    "prompt_tokens": 332,
+    "completion_tokens": 803,
+    "total_tokens": 1135,
+    "completion_tokens_details": {
+      "reasoning_tokens": 516
+    }
+  }
+}

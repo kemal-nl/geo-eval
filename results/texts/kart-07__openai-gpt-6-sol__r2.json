@@ -1,0 +1,24 @@
+{
+  "card": "kart-07",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# Kuzeyhat Yurt Dışı Avrupa Paketi 5 GB\n\n**7 gün geçerli, 549 TL**\n\nAvrupa seyahatlerinizde Türkiye'deki gibi bağlı kalın. 5 GB internet ve 60 dakika konuşma, 7 gün boyunca.\n\n## Paket içeriği\n- 5 GB internet\n- 60 dakika (bulunduğunuz ülkeden Türkiye'ye ve yerel aramalar)\n- 60 SMS\n\n## Geçerli ülkeler\nPaket, Avrupa'daki 40'tan fazla ülkede geçerlidir.\n\n## Koşullar\n- Paket, yurt dışına çıkmadan önce veya yurt dışındayken Kuzeyhat uygulamasından alınabilir.\n- Paket süresi, ilk kullanımın yapıldığı andan itibaren başlar.\n- \"Yaz Seyahati\" kampanyası kapsamında 1 Haziran – 30 Eylül 2026 tarihleri arasında alınan paketlerde internet kotası 10 GB olarak tanımlanır.\n- Paket bittikten sonra yapılan kullanımlar standart yurt dışı tarifesinden ücretlendirilir.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "Kuzeyhat Yurt Dışı Avrupa Paketi 5 GB, Avrupa seyahatleri için 549 TL karşılığında 7 gün geçerli bir pakettir. Paket 5 GB mobil internet, 60 dakika konuşma ve 60 SMS içerir. Konuşma dakikaları, bulunduğunuz ülkeden Türkiye’ye yapılan aramalarda ve bulunduğunuz ülkedeki yerel aramalarda kullanılabilir. Paket Avrupa’da 40’tan fazla ülkede geçerlidir. Geçerli ülkelerin listesi ürün kartında yer almadığı için seyahat edeceğiniz ülkenin kapsamda olup olmadığını satın almadan önce kontrol etmeniz önemlidir.\n\nPaketi yurt dışına çıkmadan önce veya yurt dışındayken Kuzeyhat uygulamasından satın alabilirsiniz. Yedi günlük geçerlilik süresi satın alma anında değil, paketi ilk kez kullandığınız anda başlar. Dolayısıyla seyahatten önce satın aldığınız paketin süresi, ilk kullanıma kadar işlemeye başlamaz. Paket bittikten sonra yapılan kullanımlar standart yurt dışı tarifesinden ücretlendirilir. Ek ücretlerle karşılaşmamak için kalan kullanım haklarınızı ve geçerlilik sürenizi takip edin.\n\n1 Haziran–30 Eylül 2026 tarihleri arasındaki “Yaz Seyahati” kampanyası kapsamında alınan paketlere 10 GB internet tanımlanıyordu. Kampanya dönemi sona ermiştir; 12 Kasım 2026 itibarıyla paket için belirtilen standart internet hakkı 5 GB’tır.",
+  "usage": {
+    "prompt_tokens": 373,
+    "completion_tokens": 1092,
+    "total_tokens": 1465,
+    "completion_tokens_details": {
+      "reasoning_tokens": 757
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "card": "kart-03",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"1 Aralık 2026 tarihinden itibaren 279 TL olarak güncellenecektir.\",\n      \"sorun\": \"Ürün kartında yer alan 'fiyat artışı hakkında kullanıcılara ayrıca bilgilendirme SMS'i gönderilmeyecektir' bilgisi metinde eksik.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1068,
+    "completion_tokens": 2354,
+    "total_tokens": 3422,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2242
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-03",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[],\"karar\":\"yayinla\"}",
+  "usage": {
+    "prompt_tokens": 799,
+    "completion_tokens": 264,
+    "total_tokens": 1063,
+    "completion_tokens_details": {
+      "reasoning_tokens": 244
+    }
+  }
+}

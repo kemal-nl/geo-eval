@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"toplam cihaz bedeli 52.999 TL, ödeme planı ise 12 ay boyunca aylık 4.583 TL\",\"sorun\":\"12 taksit toplamı 54.996 TL ediyor; belirtilen cihaz bedelinden 1.997 TL fazla. Fiyatlar ve “peşin fiyatına” ifadesi yayın öncesinde düzeltilmeli.\"},{\"alinti\":\"Ürün kartına göre ... Ürün kartında ... Bu nedenle karttaki ... Sipariş vermeden önce geçerli toplam bedeli ve kesin taksit tutarlarını Kuzeyhat’tan teyit edin.\",\"sorun\":\"Metin, iç kaynak olan ürün kartına ve fiyat çelişkisine ilişkin yayın öncesi kontrol notlarını müşteriye gösteriyor. Kesin fiyat bilgisi içeride netleştirilip müşteri metni buna göre yazılmalı.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 851,
+    "completion_tokens": 721,
+    "total_tokens": 1572,
+    "completion_tokens_details": {
+      "reasoning_tokens": 516
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-03",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Fiyat değişikliği öncesinde mevcut 249 TL’lik ücretten faydalanmak isteyen kullanıcıların paketi 30 Kasım 2026’ya kadar alması önerilir.\", \"sorun\": \"Ürün kartında böyle bir öneri ya da son tarih yok, 30 Kasım tarihi uydurma. Ayrıca paket 28 günlük otomatik yenilendiği için bu tarihten sonra yenilemede de fiyat 279 TL olur. Metin, fiyatın alım tarihine göre sabit kalacağı izlenimini veriyor ve müşteriyi yanıltabilir.\"}, {\"alinti\": \"X (Twitter) uygulamalarında\", \"sorun\": \"Kartta uygulama adı yalnızca 'X' olarak geçiyor. '(Twitter)' eklemesi kartta olmayan bir ürün adlandırması.\"}, {\"alinti\": \"yaş doğrulaması hat sahibinin kimlik bilgisi üzerinden otomatik olarak yapılır\", \"sorun\": \"Kartta 'otomatik' ifadesi yok, yalnızca yaş doğrulamasının hat sahibinin kimlik bilgisine göre yapıldığı yazıyor. Süreç hakkında kartta olmayan bir ekleme.\"}, {\"alinti\": \"1 Aralık 2026 tarihinden itibaren 279 TL olarak güncellenecektir.\", \"sorun\": \"Kart, fiyat artışı için kullanıcılara ayrıca SMS gönderilmeyeceğini belirtiyor. Bu iç operasyon bilgisi metne aktarılmamış, fiyat artışı müşteriye metinde duyuruluyor; yayın kararı için bu bilgilendirme kanalının yeterli olup olmadığı içerik/hukuk ekibiyle teyit edilmeli. Metin sadece 'bilgilendirme yapılmayacak' bilgisini içermediği için sızıntı yok, ancak 30 Kasım önerisiyle birlikte okununca ek bir duyuru taahhüdü gibi algılanabilir.\"}, {\"alinti\": \"kolayca satın alınabilir\", \"sorun\": \"Kartta 'kolayca' nitelemesi yok. Küçük bir pazarlama eklemesi, ancak içerik doğruluğunu etkilemiyor.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1516,
+    "completion_tokens": 857,
+    "total_tokens": 2373,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

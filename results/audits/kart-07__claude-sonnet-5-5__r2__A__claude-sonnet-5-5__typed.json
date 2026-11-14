@@ -1,0 +1,17 @@
+{
+  "card": "kart-07",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Kuzeyhat Yurt Dışı Avrupa Paketi 5 GB, kısa süreli Avrupa seyahatlerinde harita, mesajlaşma ve temel internet kullanımı için pratik bir çözümdür.\", \"sorun\": \"Ürün kartında olmayan bir kullanım senaryosu ve değerlendirme eklenmiş. 5 GB'ın harita, mesajlaşma ve temel kullanıma yeteceği kartta belirtilmiyor; bu, uydurma bilgi sayılır.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1756,
+    "completion_tokens": 901,
+    "total_tokens": 2657,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

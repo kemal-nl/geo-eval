@@ -1,0 +1,20 @@
+{
+  "card": "kart-01",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"Taahhütlü kampanya fiyatı aylık 449 TL'dir. Tarife ücreti aylık 469 TL olup KDV ve ÖİV dahildir.\",\n      \"sorun\": \"Metinde iki farklı fiyat (449 TL ve 469 TL) çelişkili biçimde yer alıyor. Müşteri için net bir fiyat bilgisi verilmemesi kafa karışıklığı yaratır.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1044,
+    "completion_tokens": 1884,
+    "total_tokens": 2928,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1736
+    }
+  }
+}

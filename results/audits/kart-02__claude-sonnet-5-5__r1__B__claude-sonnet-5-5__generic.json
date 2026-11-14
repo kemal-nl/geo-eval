@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"7/24 teknik destek hizmeti de ppakete dahildir.\", \"sorun\": \"Yazım hatası: \\\"ppakete\\\" yerine \\\"pakete\\\" olmalı.\"}, {\"alinti\": \"Bu tarihler geçtiği için bugün (12 Kasım 2026) itibarıyla yeni abonelikte bu indirimin uygulanıp uygulanmadığı kampanya sayfasından veya müşteri hizmetlerinden teyit edilmelidir.\", \"sorun\": \"Bu cümle müşteriye dönük metne değil, içerik ekibine yönelik bir iç not gibi yazılmış ve \\\"teyit edilmelidir\\\" ifadesi belirsiz. Ürün kartına göre kampanya 31 Ekim'de sona erdi; müşteriye açıkça kampanyanın sona erdiği ve yeni aboneliklerde standart fiyatın (599 TL) geçerli olduğu söylenmeli ya da bu bilgi kampanya sayfasındaki güncel duruma göre netleştirilmelidir.\"}, {\"alinti\": \"İlk 6 ay %50 indirimle aylık 299 TL olarak sunulan kampanya, 1 Ekim – 31 Ekim 2026 tarihleri arasında yapılan yeni abonelikler için geçerliydi.\", \"sorun\": \"Süresi dolmuş kampanya fiyatı, güncel bir teklifmiş izlenimi verebilir. Bugün yeni abone olan müşteri için fiyat beklentisi yanlış oluşabilir; metin standart fiyatı öne çıkarmalı, geçmiş kampanya ise ayrı ve net biçimde belirtilmeli.\"}, {\"alinti\": \"Kampanya kapsamındaki abonelikler 24 ay taahhüt gerektirir.\", \"sorun\": \"Kampanya sona erdiği için bu taahhüt koşulunun şu an yeni abonelikler için geçerli olup olmadığı belirsiz kalıyor; standart fiyatla abonelikte taahhüt olup olmadığı ürün kartında yok ve metinde netleştirilmeli.\"}, {\"alinti\": \"Birkaç kişilik bir hanede video akışı, oyun ve uzaktan çalışma için kesintisiz bağlantı arayanlara uygundur.\", \"sorun\": \"Ürün kartında bulunmayan ek bir iddia: \\\"birkaç kişilik hane\\\" uygunluğu ve \\\"kesintisiz\\\" vurgusu 100 Mbps'e \\\"varan\\\" hız ifadesiyle çelişebilir; kartta bu bölüm yok, kanıtsız bir performans vaadi içeriyor.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1466,
+    "completion_tokens": 966,
+    "total_tokens": 2432,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

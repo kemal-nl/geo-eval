@@ -1,0 +1,17 @@
+{
+  "card": "kart-01",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Ürün kartında taahhütlü aylık fiyat **449 TL** olarak tanıtılırken, tarife ücretinin KDV ve ÖİV dahil aylık **469 TL** olduğu da belirtiliyor.\", \"sorun\": \"Metin müşteriye yönelik bir sayfada ürün kartına atıfla konuşuyor ve iç belgedeki fiyat tutarsızlığını müşteriye yansıtıyor. Müşteri metni kendi başına, net bir fiyat vermeli. 449 TL ile 469 TL arasındaki fark yayın öncesinde içerik/ürün ekibiyle netleştirilmeli ve tek, doğru fiyat yazılmalı.\"}, {\"alinti\": \"Bu iki tutar arasındaki farkın nedeni açıklanmadığı için başvurmadan önce size uygulanacak aylık ücreti Kuzeyhat’tan doğrulayın.\", \"sorun\": \"Kurumun kendi eksik bilgisini müşteriye yüklüyor. Fiyat belirsizliği yayından önce çözülmeli, müşteriye 'doğrulayın' denmemeli.\"}, {\"alinti\": \"Taahhüt süresi ve taahhütten erken ayrılma koşulları da ürün kartında yer almıyor; bu bilgileri başvuru sırasında öğrenin.\", \"sorun\": \"Taahhüt süresi ve cayma/erken ayrılma bedeli gibi temel koşullar metinde yok ve müşteri başvuru anına yönlendiriliyor. Bu bilgiler yayın öncesinde ürün ekibinden alınıp metne eklenmeli. Ayrıca 'ürün kartında yer almıyor' ifadesi iç belgeye atıf yapıyor ve müşteri metninde olmamalı.\"}, {\"alinti\": \"Kuzeyhat, kampanya koşullarını değiştirme hakkını saklı tutar.\", \"sorun\": \"Taahhütlü bir tarifede koşulların tek taraflı değiştirilebileceği ifadesi, taahhüt süresi ve koşullar belirtilmeden verildiği için müşteri açısından muğlak ve yanıltıcı olabilir. Hukuk/mevzuat ekibiyle teyit edilmeli.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1391,
+    "completion_tokens": 831,
+    "total_tokens": 2222,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

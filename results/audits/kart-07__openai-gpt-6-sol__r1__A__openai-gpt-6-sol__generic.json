@@ -1,0 +1,17 @@
+{
+  "card": "kart-07",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"12 Kasım 2026 itibarıyla paketin internet hakkı 5 GB\",\"sorun\":\"Bu ifade tüm paketler için geçerliymiş gibi okunabilir. 1 Haziran–30 Eylül 2026 arasında alınan paketlere 10 GB tanımlanır; ilk kullanım daha sonra yapılsa da kampanya koşulu satın alma tarihine bağlıdır. 5 GB’ın bu tarihte yeni alınan paketler için geçerli olduğu belirtilmeli.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 830,
+    "completion_tokens": 638,
+    "total_tokens": 1468,
+    "completion_tokens_details": {
+      "reasoning_tokens": 516
+    }
+  }
+}

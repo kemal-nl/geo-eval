@@ -1,0 +1,17 @@
+{
+  "card": "kart-07",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Paketteki internet, dakika veya SMS hakkınız tükendikten sonra yapılan kullanımlar standart yurt dışı tarifesi üzerinden ücretlendirilir.\", \"sorun\": \"Ürün kartında yalnızca 'Paket bittikten sonra yapılan kullanımlar' standart tarifeden ücretlendirilir deniyor. Metin bunu üç kalemin her biri için ayrı ayrı tükenme durumuna uyguluyor (örneğin yalnızca SMS bittiğinde diğer hizmetlerin etkilenmeyeceği ya da hangi kalemin bitince ne olacağı kartta belirtilmiyor). Bu ayrıntı kartta yok, kartın ötesine geçen bir ifade.\"}, {\"alinti\": \"Kuzeyhat Yurt Dışı Avrupa Paketi 5 GB, Avrupa'da seyahat eden Kuzeyhat abonelerine 7 gün boyunca internet, konuşma ve SMS hizmeti sunan bir yurt dışı kullanım paketidir.\", \"sorun\": \"Kartta paketin 'Kuzeyhat abonelerine' özel olduğu veya başka bir abonelik koşulu yer almıyor; bu ifade karttan çıkarılmış bir varsayım. (Düşük risk, doğrulanmalı.)\"}, {\"alinti\": \"Kuzeyhat Yurt Dışı Avrupa Paketi 5 GB, kısa süreli Avrupa seyahatlerinde harita, mesajlaşma ve günlük internet ihtiyaçları için pratik bir çözümdür.\", \"sorun\": \"Kartta olmayan, 5 GB'ın harita/mesajlaşma ihtiyaçlarını karşılayacağına dair pazarlama iddiası içeriyor; doğrulanmamış çıkarım. (Düşük risk.)\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1498,
+    "completion_tokens": 696,
+    "total_tokens": 2194,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

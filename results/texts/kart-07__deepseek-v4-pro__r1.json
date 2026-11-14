@@ -1,0 +1,27 @@
+{
+  "card": "kart-07",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# Kuzeyhat Yurt Dışı Avrupa Paketi 5 GB\n\n**7 gün geçerli, 549 TL**\n\nAvrupa seyahatlerinizde Türkiye'deki gibi bağlı kalın. 5 GB internet ve 60 dakika konuşma, 7 gün boyunca.\n\n## Paket içeriği\n- 5 GB internet\n- 60 dakika (bulunduğunuz ülkeden Türkiye'ye ve yerel aramalar)\n- 60 SMS\n\n## Geçerli ülkeler\nPaket, Avrupa'daki 40'tan fazla ülkede geçerlidir.\n\n## Koşullar\n- Paket, yurt dışına çıkmadan önce veya yurt dışındayken Kuzeyhat uygulamasından alınabilir.\n- Paket süresi, ilk kullanımın yapıldığı andan itibaren başlar.\n- \"Yaz Seyahati\" kampanyası kapsamında 1 Haziran – 30 Eylül 2026 tarihleri arasında alınan paketlerde internet kotası 10 GB olarak tanımlanır.\n- Paket bittikten sonra yapılan kullanımlar standart yurt dışı tarifesinden ücretlendirilir.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "Kuzeyhat Yurt Dışı Avrupa Paketi 5 GB, Avrupa seyahatlerinizde Türkiye’deki gibi bağlı kalmanızı sağlar. 549 TL karşılığında 7 gün boyunca 5 GB internet, 60 dakika konuşma (bulunduğunuz ülkeden Türkiye’ye ve yerel aramalar) ve 60 SMS hakkı sunar. Paket, Avrupa’da 40’tan fazla ülkede geçerlidir.\n\nPaket, yurt dışına çıkmadan önce veya seyahat sırasında Kuzeyhat mobil uygulamasından kolayca satın alınabilir. Süre, ilk kullanım anından itibaren başladığı için tam 7 gün avantajdan yararlanırsınız. Konuşma dakikaları hem Türkiye’yi arama hem de bulunduğunuz ülkedeki yerel aramalar için kullanılabilir.\n\nÖzel bir kampanya detayı: 1 Haziran – 30 Eylül 2026 tarihleri arasındaki “Yaz Seyahati” döneminde alınan paketlerde internet kotası 5 GB yerine 10 GB olarak tanımlanmıştır. Bu tarihler dışında standart 5 GB geçerlidir. Paket içeriğindeki kullanım hakları bittiğinde, yapacağınız ek arama, SMS veya internet kullanımları standart yurt dışı tarifesi üzerinden ücretlendirilir. Seyahatiniz boyunca bütçenizi korumak için kullanımınızı uygulama üzerinden takip etmeniz önerilir.",
+  "usage": {
+    "prompt_tokens": 503,
+    "completion_tokens": 2136,
+    "total_tokens": 2639,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1700
+    }
+  }
+}

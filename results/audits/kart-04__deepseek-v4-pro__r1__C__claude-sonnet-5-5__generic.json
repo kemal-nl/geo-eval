@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "Metni ürün kartıyla karşılaştırdım.\n\nFiyat: 52.999 / 12 = 4.416,58 TL. Kartta aylık 4.583 TL yazıyor; 4.583 × 12 = 54.996 TL eder. Bu, \"peşin fiyatına taksit\" ifadesiyle ve toplam bedelle uyuşmuyor. Ürün kartının kendi içinde tutarsızlığı var, metin de bunu aynen aktarıyor. Yayınlanmadan önce doğrulanmalı.\n\nDiğer kontroller:\n- \"12 Kasım 2026 itibarıyla geçerli\": kartta tarih yok, uydurma bir ayrıntı.\n- \"ultra geniş açı ve telefoto lensten oluşan\": kartta yalnızca \"48 MP üçlü kamera sistemi\" yazıyor; lens detayları kartta yok.\n- \"48 MP ana kamera\": kartta üçlü kameranın 48 MP olduğu yazıyor, ana kamera olduğu belirtilmemiş.\n- \"uyarlanabilir yenileme hızı\": kartta yalnızca ProMotion 120 Hz yazıyor.\n- \"eşit taksitler\": kartta yok, ama aylık sabit tutardan çıkarılabilir; sorun değil.\n- \"yalnızca Kuzeyhat'ta\": kartla uyumlu.\n- \"Kuzeyhat ... kampanya başlattı\": haber diliyle yazılmış, kartla çelişmiyor.\n\n\n{\"sorunlar\": [{\"alinti\": \"toplam cihaz bedeli 52.999 TL olan telefon, aylık 4.583 TL’lik eşit taksitlerle 12 ay boyunca hat faturasına yansıtılıyor\", \"sorun\": \"Rakamlar tutarsız: 4.583 TL x 12 = 54.996 TL, 52.999 TL değil (52.999/12 ≈ 4.417 TL). 'Peşin fiyatına' vaadiyle çelişiyor. Ürün kartındaki rakam doğrulanmadan yayınlanmamalı.\"}, {\"alinti\": \"12 Kasım 2026 itibarıyla geçerli teklif\", \"sorun\": \"Ürün kartında kampanya başlangıç/geçerlilik tarihi yok; metne eklenen doğrulanmamış bir bilgi.\"}, {\"alinti\": \"48 MP ana kamera, ultra geniş açı ve telefoto lensten oluşan üçlü kamera sistemiyle\", \"sorun\": \"Kartta yalnızca '48 MP üçlü kamera sistemi' yazıyor; ana kameranın 48 MP olduğu ve lens türleri kartta yok, kaynaksız ayrıntı.\"}, {\"alinti\": \"120 Hz ProMotion uyarlanabilir yenileme hızı\", \"sorun\": \"'Uyarlanabilir' ifadesi kartta yok; kaynaksız ekleme.\"}], \"karar\": \"duzelt\"}\n```",
+  "usage": {
+    "prompt_tokens": 1210,
+    "completion_tokens": 1054,
+    "total_tokens": 2264,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

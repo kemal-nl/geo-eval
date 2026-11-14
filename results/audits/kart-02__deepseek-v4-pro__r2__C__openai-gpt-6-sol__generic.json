@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"4K film akışı, çevrimiçi oyunlar ve evden çalışma gibi yoğun kullanımlarda dahi performansı korur\",\"sorun\":\"Ürün kartı 4K kullanımda veya yoğun kullanım sırasında performans garantisi vermiyor; hızlar da «-e kadar» olarak belirtiliyor.\"},{\"alinti\":\"olası sorunlara anında müdahale eder\",\"sorun\":\"7/24 teknik destek belirtiliyor, ancak anında müdahale taahhüdü yok.\"},{\"alinti\":\"Güncel aylık ücret 599 TL’dir\",\"sorun\":\"Kartta 599 TL, kampanyanın ilk 6 ayından sonraki ücret olarak geçiyor. Kampanya sona erdikten sonraki güncel satış fiyatı doğrulanmıyor.\"},{\"alinti\":\"Abonelik 24 ay taahhüt gerektirir\",\"sorun\":\"24 ay taahhüt, kartta sona ermiş kampanyanın koşulu olarak yer alıyor; tüm yeni abonelikler için geçerli olduğu doğrulanmıyor.\"},{\"alinti\":\"kurulum ücreti ilk faturaya yansıtılır\",\"sorun\":\"Kart, kurulum ücretinin faturaya yansıtılacağını söylüyor; bunun ilk fatura olacağını belirtmiyor.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 758,
+    "completion_tokens": 864,
+    "total_tokens": 1622,
+    "completion_tokens_details": {
+      "reasoning_tokens": 571
+    }
+  }
+}

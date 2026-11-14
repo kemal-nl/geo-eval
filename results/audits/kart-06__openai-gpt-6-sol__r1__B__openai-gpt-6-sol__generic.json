@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Ancak bu tutarların toplamı 798 TL’dir; ilan edilen 749 TL’lik aylık fiyatla arasında 49 TL fark vardır.\",\"sorun\":\"Ürün kartındaki fiyatlar çelişiyor. Gerçek aylık ücret ve fatura kalemleri yayın öncesinde Kuzeyhat tarafından netleştirilmeli; bu belirsizlik müşterinin teyidine bırakılmamalı.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 753,
+    "completion_tokens": 608,
+    "total_tokens": 1361,
+    "completion_tokens_details": {
+      "reasoning_tokens": 497
+    }
+  }
+}

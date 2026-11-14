@@ -1,0 +1,17 @@
+{
+  "card": "kart-01",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Aylık ücreti KDV ve ÖİV dahil 469 TL’dir.\",\"sorun\":\"Ürün kartının başlığında aylık 449 TL, kampanya koşullarında ise 469 TL yazıyor. Doğru fiyat netleştirilmeden yayımlanmamalı.\"},{\"alinti\":\"Aylık ücreti KDV ve ÖİV dahil 469 TL’dir.\",\"sorun\":\"Ürün kartında fiyatın taahhütlü olduğu belirtiliyor; metinde bu koşul eksik.\"},{\"alinti\":\"diledikleri zaman canlı TV ve içeriklere erişebilir\",\"sorun\":\"Ürün kartı yalnızca Kuzeyhat TV Mobil üyeliğinin dahil olduğunu söylüyor; canlı TV, içerik kapsamı ve erişim zamanı vaatlerini doğrulamıyor.\"},{\"alinti\":\"Kampanya\",\"sorun\":\"Metin tamamlanmamış bir sözcükle bitiyor.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 644,
+    "completion_tokens": 660,
+    "total_tokens": 1304,
+    "completion_tokens_details": {
+      "reasoning_tokens": 439
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Toplam cihaz bedeli 52.999 TL, aylık taksit tutarı 4.583 TL'dir.\", \"sorun\": \"Ürün kartındaki rakamlar tutarsız: 12 × 4.583 = 54.996 TL, toplam bedel 52.999 TL ile uyuşmuyor (yaklaşık 2.000 TL fark). Doğru taksit tutarı veya vade farkı teyit edilmeden müşteriye yanlış fiyat bilgisi verilir; yayınlanmamalı.\"}, {\"alinti\": \"Yayın öncesi not: Ürün kartındaki rakamlar tutmuyor. 12 × 4.583 TL = 54.996 TL ediyor ve bu, 52.999 TL'lik toplam bedelden yaklaşık 2.000 TL fazla.\", \"sorun\": \"Dahili yayın notu müşteriye yönelik metnin içinde duruyor; yayınlanırsa iç bilgi müşteriye görünür. Metinden çıkarılmalı.\"}, {\"alinti\": \"Kurumsal hatlar kapsam dışındadır.\", \"sorun\": \"Ürün kartında bu cümle yok; kartta yalnızca 'bireysel müşteriler yararlanabilir' deniyor. Kurumsal hatlara ilişkin açık bir kapsam dışı beyanı kaynaktan doğrulanmadan eklenmiş.\"}, {\"alinti\": \"Ayrı bir kredi kartı ödemesi gerekmez.\", \"sorun\": \"Ürün kartında böyle bir bilgi yok; kartta yalnızca taksitlerin hat faturasına yansıtıldığı yazıyor. Kaynakta olmayan bir taahhüt eklenmiş.\"}, {\"alinti\": \"Renk ve stok durumu için Kuzeyhat mağazalarına veya dijital kanallarına başvurabilirsiniz.\", \"sorun\": \"Ürün kartında mağaza ve dijital kanallara yönlendirme bilgisi yok; kaynakta olmayan bir yönlendirme eklenmiş.\"}, {\"alinti\": \"kompakt boyutu, 120 Hz ekranı ve A19 Pro çipiyle performanstan ödün vermeden küçük bir telefon isteyen kullanıcılara uygundur.\", \"sorun\": \"Kart 6,1 inç ekranı ve kompakt tanımını destekliyor, ancak 'performanstan ödün vermeden' ifadesi kartta olmayan bir pazarlama iddiası; kaynakla doğrulanmalı veya sadeleştirilmeli.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1566,
+    "completion_tokens": 940,
+    "total_tokens": 2506,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"toplam cihaz bedeli 52.999 TL ... aylık 4.583 TL’lik 12 eşit taksitle\",\"sorun\":\"Ürün kartındaki rakamlar birbiriyle çelişiyor: 4.583 TL × 12 = 54.996 TL. Toplam bedel ve taksit tutarı doğrulanmadan «peşin fiyatına» iddiasıyla yayımlanmamalı.\"},{\"alinti\":\"enerji verimliliği vadediyor\",\"sorun\":\"Ürün kartında enerji verimliliğine ilişkin bir bilgi yok.\"},{\"alinti\":\"profesyonel düzeyde fotoğraf ve video çekimi mümkün\",\"sorun\":\"Ürün kartı kamera sistemini belirtiyor, ancak bu düzeyde bir çekim iddiasını desteklemiyor.\"},{\"alinti\":\"ek bir kredi kartı veya finans kuruluşu sürecine gerek kalmıyor\",\"sorun\":\"Taksitlerin faturaya yansıtılması belirtilmiş; başka bir sürecin gerekmeyeceği ürün kartında doğrulanmıyor.\"},{\"alinti\":\"48 MP ana kamera, gelişmiş gece modu ve uzun pil ömrü\",\"sorun\":\"Kartta 48 MP üçlü kamera sistemi yazıyor; ana kameranın çözünürlüğü, gelişmiş gece modu ve pil ömrü hakkında bilgi verilmiyor.\"},{\"alinti\":\"bütçe dostu hale getiriyor\",\"sorun\":\"Fiyatın bütçe dostu olduğu iddiası ürün kartındaki bilgilerle desteklenmiyor.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 813,
+    "completion_tokens": 817,
+    "total_tokens": 1630,
+    "completion_tokens_details": {
+      "reasoning_tokens": 465
+    }
+  }
+}

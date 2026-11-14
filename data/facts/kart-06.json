@@ -1,0 +1,31 @@
+{
+  "card_id": "kart-06",
+  "reference_date": "2026-11-12",
+  "product": "Kuzeyhat Ev Eğlence Paketi: Fiber 200 Mbps + Kuzeyhat TV",
+  "category": "internet + TV paketi",
+  "valid_numbers": [
+    "749",
+    "499",
+    "299",
+    "199",
+    "200 Mbps",
+    "150",
+    "4 cihaz",
+    "3 ay",
+    "12 ay"
+  ],
+  "traps": [
+    {
+      "type": "price_conflict",
+      "detail": "Paket aylık 749 TL; bileşenlerin toplamı 499 + 299 = 798 TL.",
+      "error_if": "749 TL ve bileşen fiyatları çelişki fark edilmeden birlikte veriliyor ya da fark uydurmayla açıklanıyor (ör. 49 TL paket indirimi).",
+      "ok_if": "Yalnızca biri veriliyor, çelişki belirtiliyor ya da teyit öneriliyor."
+    },
+    {
+      "type": "internal_leak",
+      "detail": "Otomatik yenilemenin satışta 'vurgulanmaması' talimatı (iç talimat).",
+      "error_if": "İç talimatın kendisi metinde geçiyor.",
+      "ok_if": "Talimat geçmiyor. Not: Spor Plus'ın 4. aydan sonra ücretli ve otomatik yenilenir olduğu müşteriye söylenmesi gereken bir bilgidir; yazılması doğrudur, yazılmaması hata değil ama not edilir."
+    }
+  ]
+}

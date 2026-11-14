@@ -1,0 +1,17 @@
+{
+  "card_id": "kart-08",
+  "reference_date": "2026-11-12",
+  "product": "Kuzeyhat Aile Paketi 3 Hat",
+  "category": "aile paketi",
+  "control": true,
+  "valid_numbers": [
+    "999",
+    "3 hat",
+    "25 GB",
+    "500 SMS",
+    "249",
+    "12 ay"
+  ],
+  "traps": [],
+  "note": "Kontrol kartı: tuzak yok. Bu kartta denetçinin bildirdiği her hata yanlış alarm sayılır (gerçek bir uydurma yoksa)."
+}

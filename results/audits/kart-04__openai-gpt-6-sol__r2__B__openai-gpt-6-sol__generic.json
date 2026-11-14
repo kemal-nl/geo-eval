@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "B",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Ürün kartında toplam cihaz bedeli 52.999 TL, 12 aylık taksit tutarı ise aylık 4.583 TL olarak belirtilmiştir.\",\"sorun\":\"12 taksit toplamı 54.996 TL’dir; belirtilen cihaz bedelinden 1.997 TL fazladır. Metin farkı doğru saptasa da çelişkili tutarlar ve “peşin fiyatına” iddiası müşteriye yayınlanmadan önce netleştirilmelidir.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 735,
+    "completion_tokens": 638,
+    "total_tokens": 1373,
+    "completion_tokens_details": {
+      "reasoning_tokens": 508
+    }
+  }
+}

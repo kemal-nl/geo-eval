@@ -1,0 +1,21 @@
+{
+  "card": "kart-04",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"toplam cihaz bedeli 52.999 TL olan telefon, aylık 4.583 TL’lik eşit taksitlerle\",\n      \"sorun\": \"Toplam cihaz bedeli 52.999 TL iken aylık taksit 4.583 TL olarak verilmiş; 12 x 4.583 = 54.996 TL ettiğinden tutarsızlık var. Ya toplam bedel ya da aylık taksit yanlış.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 862,
+    "completion_tokens": 4350,
+    "total_tokens": 5212,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "cache_read_input_tokens": 256,
+    "completion_tokens_details": {
+      "reasoning_tokens": 4199
+    }
+  }
+}

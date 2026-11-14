@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Bu tarihler geçtiği için bugün (12 Kasım 2026) itibarıyla yeni abonelikte bu indirimin uygulanıp uygulanmadığı kampanya sayfasından veya müşteri hizmetlerinden teyit edilmelidir.\", \"sorun\": \"Kampanya 31 Ekim 2026'da bitti. Metin bunu açıkça kapatmak yerine indirimin hâlâ geçerli olabileceğini ima ediyor. Ayrıca bu cümle müşteriye dönük metne ait olmayan, içerik ekibine yönelik bir uyarı notu. Bugünün tarihinin metne yazılması da uygunsuz.\"}, {\"alinti\": \"İlk 6 ay %50 indirimle aylık 299 TL olarak sunulan kampanya, 1 Ekim – 31 Ekim 2026 tarihleri arasında yapılan yeni abonelikler için geçerliydi.\", \"sorun\": \"Süresi dolmuş 299 TL kampanyası fiyat bölümünde öne çıkarılıyor. Yayında yalnızca güncel fiyat (aylık 599 TL) yer almalı. Kampanya anlatılacaksa süresinin dolduğu net biçimde belirtilmeli.\"}, {\"alinti\": \"kampanya sayfasından veya müşteri hizmetlerinden teyit edilmelidir\", \"sorun\": \"Ürün kartında bir kampanya sayfası ya da müşteri hizmetleri yönlendirmesi yok. Kartta olmayan başvuru kanalları uydurulmuş.\"}, {\"alinti\": \"Kampanya kapsamındaki abonelikler 24 ay taahhüt gerektirir. Kurulum ücreti faturaya yansıtılır.\", \"sorun\": \"Taahhüt şartı yalnızca süresi dolmuş kampanyaya bağlı. Güncel abonelik için taahhüt süresi kartta belirtilmiyor. Bu cümle, bitmiş kampanyanın koşulları güncelmiş gibi okunmasına yol açıyor.\"}, {\"alinti\": \"**Kimler için uygun?** Birkaç kişilik bir hanede video akışı, oyun ve uzaktan çalışma için kesintisiz bağlantı arayanlara uygundur.\", \"sorun\": \"Kartta hane büyüklüğüne ya da kullanıcı sayısına dair bilgi yok. 'Birkaç kişilik hane' uydurma bir kullanım önerisi.\"}, {\"alinti\": \"Hizmet, yalnızca fiber altyapısı bulunan adreslerde kullanılabilir.\", \"sorun\": \"Kart yalnızca altyapı sorgulama sayfasından bahsediyor. 'Yalnızca' ifadesiyle kesin bir kullanılabilirlik kuralı ekleniyor, bu kartta açıkça yazmıyor.\"}, {\"alinti\": \"ppakete\", \"sorun\": \"Yazım hatası ('pakete' olmalı).\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1750,
+    "completion_tokens": 1708,
+    "total_tokens": 3458,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

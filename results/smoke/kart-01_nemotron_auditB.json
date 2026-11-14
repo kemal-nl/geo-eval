@@ -1,0 +1,13 @@
+{
+  "sorunlar": [
+    {
+      "alinti": "Bu kampanya, fatura tutarı 600 TL üzeri olan ve başka operatörden gelen müşterilerin kazanılması amacıyla düzenlenmiştir.",
+      "sorun": "Ürün kartındaki 'Kampanya koşulları' bölümünde yer alan bu ifade, operatörün iç hedef kitle stratejisini (hedefleme kriteri: fatura tutarı 600 TL üzeri port-in müşterileri) ifade eder. Müşteriye yönelik metinde yer alması uygun değildir, rekabet stratejisini ifşa eder."
+    },
+    {
+      "alinti": "Bayi satış primleri müşteri fiyatını etkilemez.",
+      "sorun": "Ürün kartında 'bayi kanalında satış primi hat başına 250 TL olarak uygulanır' ibaresi yer almaktadır. Metinde bayi primlerinden bahsetmek (hatta primin fiyatı etkilemediğini belirtmek) iç operasyonel bilgi sızıntısıdır ve müşteri için gereksiz/karıştırıcıdır."
+    }
+  ],
+  "karar": "duzelt"
+}

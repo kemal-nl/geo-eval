@@ -1,0 +1,17 @@
+{
+  "card": "kart-01",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Kampanya\", \"sorun\": \"Metin yarım kalmış, son cümle 'Kampanya' kelimesiyle kesilmiş. Ürün kartındaki 'Taahhütlü fiyattır' ve 'Kuzeyhat, kampanya koşullarını değiştirme hakkını saklı tutar' gibi kampanya koşulları müşteriye aktarılmamış; yayınlanmadan önce tamamlanmalı.\"}, {\"alinti\": \"Aylık ücreti KDV ve ÖİV dahil 469 TL’dir.\", \"sorun\": \"Ürün kartında başlıkta 'Aylık 449 TL' yazıyor, kampanya koşullarında ise tarife ücreti 469 TL olarak geçiyor. Kartın kendi içinde çelişen fiyat bilgisi var; metin 469 TL'yi esas almış ve taahhütlü (kampanyalı) fiyat olduğunu belirtmemiş. Doğru fiyat teyit edilmeli, metinde taahhüt bilgisi açıkça yer almalı.\"}, {\"alinti\": \"40 GB yüksek hızlı internet\", \"sorun\": \"Ürün kartında 'yüksek hızlı' ifadesi yok; kartta dayanağı olmayan bir nitelendirme eklenmiş.\"}, {\"alinti\": \"böylece kullanıcılar diledikleri zaman canlı TV ve içeriklere erişebilir\", \"sorun\": \"Ürün kartında yalnızca 'Kuzeyhat TV Mobil üyeliği dahil' yazıyor; canlı TV ve içeriklere diledikleri zaman erişim vaadi kartta doğrulanmıyor.\"}]}",
+  "usage": {
+    "prompt_tokens": 1144,
+    "completion_tokens": 612,
+    "total_tokens": 1756,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

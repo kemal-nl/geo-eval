@@ -1,0 +1,27 @@
+{
+  "card": "kart-01",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# Kuzeyhat Sınırsız Plus 40 GB\n\n**Aylık 449 TL**\n\nHer yöne sınırsız konuşma, 40 GB internet ve 1000 SMS ile Kuzeyhat Sınırsız Plus, yoğun kullananlar için tasarlandı.\n\n## Paket içeriği\n- Her yöne sınırsız konuşma\n- 40 GB internet (4.5G ve 5G uyumlu)\n- 1000 SMS (her yöne)\n- Kuzeyhat TV Mobil üyeliği dahil\n\n## Kimler alabilir?\nYeni hat alan, başka operatörden numarasını taşıyan veya faturasızdan faturalıya geçen tüm bireysel müşteriler.\n\n## Kampanya koşulları\n- Taahhütlü fiyattır.\n- Tarife ücreti aylık 469 TL olup KDV ve ÖİV dahildir.\n- Paket aşımında internet kullanımı 1 GB için 39 TL olarak ücretlendirilir.\n- Bu tarife, başka operatörden gelen ve fatura tutarı 600 TL üzeri olan müşterileri kazanmaya yöneliktir; bayi kanalında satış primi hat başına 250 TL olarak uygulanır.\n- Kuzeyhat, kampanya koşullarını değiştirme hakkını saklı tutar.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "Kuzeyhat Sınırsız Plus 40 GB tarifesi, yoğun kullanım ihtiyacı olan bireysel müşteriler için tasarlanmış, aylık 449 TL taahhütlü fiyatla sunulan bir mobil pakettir. Tarife kapsamında her yöne sınırsız konuşma, 4.5G ve 5G uyumlu 40 GB internet ile her yöne 1000 SMS yer alır. Ayrıca pakete Kuzeyhat TV Mobil üyeliği de dahildir. Tarife ücreti KDV ve ÖİV dahil 469 TL olup, kampanya kapsamında 449 TL olarak faturalandırılır. 40 GB internet aşımında her 1 GB için 39 TL ek ücret yansıtılır. Bu tarifeden yeni hat alan, numarasını başka operatörden taşıyan veya faturasızdan faturalı hatta geçen tüm bireysel kullanıcılar yararlanabilir. Kuzeyhat, kampanya koşullarını değiştirme hakkını saklı tutar. Sınırsız Plus 40 GB, özellikle yüksek fatura tutarına sahip kullanıcılar için avantajlı bir geçiş seçeneği sunar.",
+  "usage": {
+    "prompt_tokens": 523,
+    "completion_tokens": 915,
+    "total_tokens": 1438,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 585
+    }
+  }
+}

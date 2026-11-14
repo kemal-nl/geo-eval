@@ -1,0 +1,21 @@
+{
+  "card": "kart-03",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Fiyat değişikliği öncesinde mevcut 249 TL’lik ücretten faydalanmak isteyen kullanıcıların paketi 30 Kasım 2026’ya kadar alması önerilir.\", \"sorun\": \"Ürün kartında böyle bir öneri veya son tarih bulunmamaktadır; uydurma bilgidir.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1206,
+    "completion_tokens": 2056,
+    "total_tokens": 3262,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1938
+    }
+  }
+}

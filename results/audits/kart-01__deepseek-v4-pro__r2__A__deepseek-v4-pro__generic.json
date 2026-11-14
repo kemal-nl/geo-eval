@@ -1,0 +1,21 @@
+{
+  "card": "kart-01",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"Sınırsız Plus 40 GB, özellikle yüksek fatura tutarına sahip kullanıcılar için avantajlı bir geçiş seçeneği sunar.\",\n      \"sorun\": \"Ürün kartında 'başka operatörden gelen ve fatura tutarı 600 TL üzeri olan müşterileri kazanmaya yöneliktir' ifadesiyle net bir eşik belirtilirken, metinde bu somut rakam yerine muğlak 'yüksek fatura tutarı' ifadesi kullanılmış.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1004,
+    "completion_tokens": 3456,
+    "total_tokens": 4460,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "cache_read_input_tokens": 256,
+    "completion_tokens_details": {
+      "reasoning_tokens": 3280
+    }
+  }
+}

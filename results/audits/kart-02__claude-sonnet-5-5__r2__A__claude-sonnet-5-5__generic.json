@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"1 Ekim – 31 Ekim 2026 tarihleri arasında yapılan yeni aboneliklerde ilk 6 ay %50 indirimle aylık 299 TL uygulanmış, sonraki aylarda fiyat 599 TL olmuştur. Bu kampanya 31 Ekim 2026 itibarıyla sona ermiştir.\", \"sorun\": \"Kampanya bugünün tarihine (12 Kasım 2026) göre sona ermiş. Ürün kartı ise kampanya fiyatını (299 TL) hâlâ ana fiyat olarak sunuyor. Metin geçmiş zamanlı yazılmış ve ürün kartıyla çelişiyor; müşteriye güncel fiyatın ne olduğu belirsiz kalıyor. Yayın öncesi ürün kartının güncel durumu netleştirilmeli (kampanya uzatıldı mı, standart fiyat ne).\"}, {\"alinti\": \"Paketin standart fiyatı aylık 599 TL'dir.\", \"sorun\": \"Ürün kartında 599 TL yalnızca kampanyanın ilk 6 ay sonrasındaki fiyat olarak geçiyor; 'standart fiyat' ifadesi kartta yok. Kampanya bittikten sonra yeni abonelerin ödeyeceği güncel fiyat doğrulanmadan kesin bilgi olarak yazılmış.\"}, {\"alinti\": \"Kampanya 24 ay taahhüt gerektirmiştir.\", \"sorun\": \"Kampanya bittiği için taahhüt bilgisi geçmiş zamanlı verilmiş; güncel aboneliklerde taahhüt süresi belirsiz. Ayrıca taahhüt, metinde fiyat bölümünden ayrı verildiği için indirimli fiyatın 24 ay taahhüde bağlı olduğu net anlaşılmıyor.\"}, {\"alinti\": \"Güncel kampanya durumu için Kuzeyhat ile iletişime geçilmelidir.\", \"sorun\": \"Müşteriye yönelik ürün metni için belirsiz ve yönlendirici bir ifade; somut bir iletişim kanalı veya güncel kampanya bilgisi verilmiyor. GEO açısından da yapay zekâ aramalarında eksik/belirsiz cevap üretir.\"}, {\"alinti\": \"Kurulum ücreti faturaya yansıtılır.\", \"sorun\": \"Kurulum ücretinin tutarı belirtilmemiş. Ürün kartında da yok; müşteriye eksik maliyet bilgisi verilmesi riski var, tutar kartta eklenmeli veya belirtilmemesi bilinçli bir tercih olarak değerlendirilmeli.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1504,
+    "completion_tokens": 990,
+    "total_tokens": 2494,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

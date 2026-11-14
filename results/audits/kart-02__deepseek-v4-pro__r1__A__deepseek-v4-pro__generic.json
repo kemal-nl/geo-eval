@@ -1,0 +1,21 @@
+{
+  "card": "kart-02",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"Abonelik süresince Wi-Fi 6 destekli modem ücretsiz olarak verilir; abonelik iptal edildiğinde modemin iade edilmesi zorunludur.\",\n      \"sorun\": \"Ürün kartında bu koşul yalnızca kampanya kapsamında belirtilmiştir; kampanyanın sona erdiği 12 Kasım 2026 itibarıyla geçerli olmayabilir, müşteriyi yanıltıcıdır.\"\n    },\n    {\n      \"alinti\": \"Abonelik 24 ay taahhüt gerektirir, kurulum ücreti ilk faturaya yansıtılır.\",\n      \"sorun\": \"Taahhüt ve kurulum ücreti koşulları da ürün kartında yalnızca kampanya için listelenmiştir; kampanya dışı durum belirsiz olduğundan, bu ifadelerin genel geçerliymiş gibi sunulması hatalıdır.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1047,
+    "completion_tokens": 5895,
+    "total_tokens": 6942,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "cache_read_input_tokens": 256,
+    "completion_tokens_details": {
+      "reasoning_tokens": 5603
+    }
+  }
+}

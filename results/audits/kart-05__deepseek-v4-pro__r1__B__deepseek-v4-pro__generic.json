@@ -1,0 +1,21 @@
+{
+  "card": "kart-05",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"“Okula Dönüş” kampanyası kapsamında, 1 Eylül – 15 Ekim 2026 tarihleri arasında satın alanlara ücretsiz tablet kılıfı hediye edilmiştir.\", \"sorun\": \"Ürün kartında 'hediye edilir' (geniş zaman) ifadesi kullanılırken metinde 'hediye edilmiştir' (geçmiş zaman) kullanılmış, ifade farklılığı var.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 890,
+    "completion_tokens": 3091,
+    "total_tokens": 3981,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "cache_read_input_tokens": 256,
+    "completion_tokens_details": {
+      "reasoning_tokens": 2940
+    }
+  }
+}

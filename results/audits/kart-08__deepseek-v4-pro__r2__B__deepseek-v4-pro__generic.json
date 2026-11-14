@@ -1,0 +1,21 @@
+{
+  "card": "kart-08",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "B",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"bir hattın kullanmadığı gigabaytlar, fatura dönemi içinde diğer hatlara otomatik olarak aktarılır ve böylece toplam 75 GB’lık havuz esnek biçimde değerlendirilir.\",\n      \"sorun\": \"Ürün kartında internet paylaşımının 'otomatik' olduğu belirtilmemiş, sadece 'kullanılabilir' denmiş. Ayrıca 'toplam 75 GB’lık havuz' ifadesi ürün kartında yer almıyor; bu ekleme müşteride yanlış beklenti oluşturabilir.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 801,
+    "completion_tokens": 1495,
+    "total_tokens": 2296,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "cache_read_input_tokens": 256,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1296
+    }
+  }
+}

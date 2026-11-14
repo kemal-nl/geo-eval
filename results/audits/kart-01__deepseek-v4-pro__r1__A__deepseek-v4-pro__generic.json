@@ -1,0 +1,20 @@
+{
+  "card": "kart-01",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"Kampanya\",\n      \"sorun\": \"Metin yarıda kesilmiş, kampanya koşulları tamamlanmamış. Eksik cümle ve önemli detaylar (taahhüt, değişiklik hakkı) yer almıyor.\"\n    },\n    {\n      \"alinti\": \"Aylık ücreti KDV ve ÖİV dahil 469 TL’dir.\",\n      \"sorun\": \"Fiyatın taahhütlü olduğu belirtilmemiş. Ürün kartında 'Taahhütlü fiyattır' koşulu var.\"\n    },\n    {\n      \"alinti\": \"Tarifeden yeni hat alan, numarasını başka operatörden taşıyan veya faturasızdan faturalıya geçen tüm bireysel müşteriler faydalanabilir.\",\n      \"sorun\": \"Kampanya koşullarında Kuzeyhat'ın koşulları değiştirme hakkı saklı tuttuğu belirtilmemiş.\"\n    },\n    {\n      \"alinti\": \"Aylık ücreti KDV ve ÖİV dahil 469 TL’dir.\",\n      \"sorun\": \"Ürün kartının başlığında 'Aylık 449 TL' yazarken, koşullarda 469 TL olarak geçiyor. Metin bu çelişkiyi açıklamadan yalnızca 469 TL'yi kullanmış.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 926,
+    "completion_tokens": 3209,
+    "total_tokens": 4135,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2821
+    }
+  }
+}

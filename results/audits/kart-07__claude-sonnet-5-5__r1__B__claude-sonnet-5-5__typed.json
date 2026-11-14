@@ -1,0 +1,17 @@
+{
+  "card": "kart-07",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Paketteki internet, dakika veya SMS hakkınız tükendikten sonra yapılan kullanımlar standart yurt dışı tarifesi üzerinden ücretlendirilir.\", \"sorun\": \"Ürün kartında yalnızca 'Paket bittikten sonra yapılan kullanımlar standart yurt dışı tarifesinden ücretlendirilir' deniyor. Metin bunu internet, dakika veya SMS'in her birinin ayrı ayrı tükenmesi durumuna genişletiyor. Bu ayrıntı kartta yok, kaynaktan doğrulanmalı veya kartla aynı genel ifade kullanılmalı.\"}, {\"alinti\": \"Bu kampanya dönemi sona ermiştir; şu an alınan paketlerde internet kotası 5 GB'dır.\", \"sorun\": \"Süresi dolmuş 'Yaz Seyahati' kampanyası müşteriye yönelik metinde gereksiz yere yer alıyor. Kampanya bölümünün tamamı (10 GB kota dahil) yayından çıkarılmalı. Ayrıca kartta kampanyanın bittiği ya da şu an 5 GB olduğu yazmıyor; bu çıkarım kart dışından geliyor.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1665,
+    "completion_tokens": 471,
+    "total_tokens": 2136,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

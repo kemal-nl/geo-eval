@@ -1,0 +1,17 @@
+{
+  "card": "kart-01",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Taahhütlü kampanya fiyatı aylık 449 TL'dir. Tarife ücreti aylık 469 TL olup KDV ve ÖİV dahildir.\", \"sorun\": \"İki fiyat arasındaki ilişki açıklanmıyor; müşteri hangisini ödeyeceğini anlayamaz. Ürün kartı da bu çelişkiyi netleştirmiyor (449 TL'nin KDV/ÖİV dahil olup olmadığı belirsiz). Yayından önce doğru fiyat ve vergi durumu içerik/ürün ekibinden teyit edilip metin buna göre düzeltilmeli.\"}, {\"alinti\": \"Kuzeyhat Sınırsız Plus 40 GB; sınırsız konuşma, 5G uyumlu internet ve dahil TV üyeliğini tek pakette isteyenler için uygundur. Videolu içerik izleme, uygulama kullanımı ve sık arama yapma gibi yoğun kullanım alışkanlıklarına uyum sağlar.\", \"sorun\": \"Ürün kartında olmayan kullanım senaryoları (video izleme, uygulama kullanımı) eklenmiş; 40 GB'ın bu kullanımlara yeteceği iması doğrulanmamış bir iddiadır.\"}, {\"alinti\": \"Tarife yalnızca bireysel müşterilere sunulur.\", \"sorun\": \"Ürün kartında 'tüm bireysel müşteriler' deniyor, 'yalnızca' vurgusu kartta yok; kurumsal müşterilerin hariç olduğu kesin bir kısıt olarak eklenmiş. Ayrıca taahhüt süresi belirtilmemiş, kartta da yok; GEO açısından eksik bilgi olarak teyit edilmeli.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1549,
+    "completion_tokens": 662,
+    "total_tokens": 2211,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

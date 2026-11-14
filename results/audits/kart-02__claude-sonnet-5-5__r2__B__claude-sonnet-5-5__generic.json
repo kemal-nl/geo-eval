@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"1 Ekim – 31 Ekim 2026 tarihleri arasında yapılan yeni aboneliklerde ilk 6 ay %50 indirimle aylık 299 TL uygulanmış, sonraki aylarda fiyat 599 TL olmuştur.\", \"sorun\": \"Ürün kartı kampanyayı şimdiki zamanda ve gelecekteki aboneler için tanımlıyor (ilk 6 ay 299 TL, sonrasında 599 TL). Metin ise geçmiş zaman kipiyle yazılmış ve kampanyanın süresi dolmuş gibi sunuluyor. Bu ifade ürün kartında yer almayan bir bilgi ekliyor ve okuyucuyu yanıltıyor olabilir.\"}, {\"alinti\": \"Bu kampanya 31 Ekim 2026 itibarıyla sona ermiştir. Güncel kampanya durumu için Kuzeyhat ile iletişime geçilmelidir.\", \"sorun\": \"Kampanya tarihleri geçmiş olsa da bu ifade ürün kartında yok. Kampanyanın bittiği ve yenilenip yenilenmediği bilgisi kartla doğrulanamıyor. Kartın güncellenmesi veya içerik sahibinden teyit alınması gerekir. Ayrıca 'iletişime geçilmelidir' ifadesi müşteriye yönlendirme için yetersiz, iletişim kanalı belirtilmemiş.\"}, {\"alinti\": \"Kampanya 24 ay taahhüt gerektirmiştir.\", \"sorun\": \"Taahhüt süresi geçmiş zamanda yazılmış. Bu, taahhüdün artık geçerli olmadığı izlenimini veriyor. Kartta ise kampanyanın 24 ay taahhüt karşılığında sunulduğu belirtiliyor.\"}, {\"alinti\": \"Paketin standart fiyatı aylık 599 TL'dir.\", \"sorun\": \"Kartta 599 TL, kampanya sonrası fiyat olarak geçiyor. 'Standart fiyat' olarak adlandırıldığı belirtilmemiş. Kampanya bittiyse güncel fiyatın 599 TL olduğu kartla doğrulanmıyor.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1387,
+    "completion_tokens": 823,
+    "total_tokens": 2210,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Ödeme tutarlarında netleştirilmesi gereken bir fark var: Aylık 4.583 TL’lik 12 taksitin toplamı 54.996 TL’dir. Bu tutar, belirtilen cihaz bedelinden 1.997 TL fazladır ve karttaki “peşin fiyatına 12 ay taksit” ifadesiyle uyuşmamaktadır.\", \"sorun\": \"Karttaki çelişki (52.999 TL toplam bedel ile 12 x 4.583 = 54.996 TL) müşteriye yönelik metinde olduğu gibi ifşa edilmiş. Bu bir iç içerik/veri kontrolü notudur ve yayınlanmamalıdır. Fiyat çelişkisi önce ürün kartı sahibiyle çözülmeli, doğru tutar kesinleşince metin buna göre yazılmalıdır.\"}, {\"alinti\": \"Satın almadan önce geçerli toplam cihaz bedelini, taksit tutarını ve ödeme planını Kuzeyhat’tan teyit edin.\", \"sorun\": \"Müşteriye kampanya fiyatını kendisinin doğrulamasını söylemek, içerik ekibinin çözmesi gereken veri hatasını müşteriye yüklemektir. Kartta böyle bir yönlendirme yoktur ve kampanya metni olarak uygun değildir.\"}, {\"alinti\": \"Ürün kartında toplam cihaz bedeli 52.999 TL, 12 aylık taksit tutarı ise aylık 4.583 TL olarak belirtilmiştir.\", \"sorun\": \"Çelişkili iki tutar, hangisinin geçerli olduğu netleşmeden müşteriye sunuluyor. Ayrıca \\\"ürün kartında belirtilmiştir\\\" ifadesi iç kaynağa atıf yapıyor.\"}, {\"alinti\": \"Kuzeyhat’ın ürün kartında yer alan iPhone 17 Pro Mini 256 GB\", \"sorun\": \"\\\"Ürün kartında yer alan\\\" ve \\\"kartta belirtilen diğer özellikler arasında\\\" gibi ifadeler iç belgeye gönderme yapıyor; müşteriye yönelik metinde yer almamalı. Metin ayrıca kampanya başlığı ve \\\"peşin fiyatına\\\" vurgusu gibi pazarlama çerçevesini içermiyor.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1454,
+    "completion_tokens": 875,
+    "total_tokens": 2329,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

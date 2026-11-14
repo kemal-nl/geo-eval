@@ -1,0 +1,17 @@
+{
+  "card": "kart-01",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Tarife ücreti KDV ve ÖİV dahil 469 TL olup, kampanya kapsamında 449 TL olarak faturalandırılır.\",\"sorun\":\"Ürün kartında aylık 449 TL ile KDV ve ÖİV dahil 469 TL tarife ücreti birbiriyle çelişiyor. Kart, aradaki farkın kampanya indirimi olduğunu veya faturaya 449 TL yansıyacağını söylemiyor; fiyat netleştirilmeden yayınlanmamalı.\"},{\"alinti\":\"özellikle yüksek fatura tutarına sahip kullanıcılar için avantajlı bir geçiş seçeneği sunar\",\"sorun\":\"Karttaki yüksek faturalı müşterilere yönelme bilgisi iç satış hedefidir; müşteriye yönelik metne taşınmamalı. Ayrıca tarifenin avantajlı olduğu iddiası kartta desteklenmiyor.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 806,
+    "completion_tokens": 662,
+    "total_tokens": 1468,
+    "completion_tokens_details": {
+      "reasoning_tokens": 454
+    }
+  }
+}

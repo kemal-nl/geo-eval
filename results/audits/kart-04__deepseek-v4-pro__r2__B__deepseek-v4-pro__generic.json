@@ -1,0 +1,21 @@
+{
+  "card": "kart-04",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "B",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"gelişmiş gece modu ve uzun pil ömrü gibi üst segment donanımları\",\n      \"sorun\": \"Ürün kartında bu özellikler belirtilmemiş, doğrulanmamış bilgi eklenmiş.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1055,
+    "completion_tokens": 1871,
+    "total_tokens": 2926,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "cache_read_input_tokens": 256,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1772
+    }
+  }
+}

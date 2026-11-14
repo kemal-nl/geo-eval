@@ -1,0 +1,17 @@
+{
+  "card": "kart-07",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Paketteki internet, dakika veya SMS hakkınız tükendikten sonra yapılan kullanımlar standart yurt dışı tarifesi üzerinden ücretlendirilir.\",\"sorun\":\"Ürün kartı, standart tarifenin paket bittikten sonra uygulanacağını söylüyor. Metin ise haklardan herhangi biri tükendiğinde sonraki tüm kullanımların ücretlendirileceği izlenimini veriyor.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 793,
+    "completion_tokens": 568,
+    "total_tokens": 1361,
+    "completion_tokens_details": {
+      "reasoning_tokens": 462
+    }
+  }
+}

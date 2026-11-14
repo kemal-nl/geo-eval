@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"böylece ay boyunca tam hızda internetin keyfini çıkarabilirsiniz\",\"sorun\":\"Adil kullanım kotasının olmaması, sürekli tam hız garantisi vermez; ürün kartında hızlar 'varan' şeklinde belirtilmiştir.\"},{\"alinti\":\"güncel fiyat 599 TL olarak uygulanmaktadır\",\"sorun\":\"Ürün kartı 599 TL’yi kampanyanın ilk 6 ayından sonraki ücret olarak belirtir; kampanya bittikten sonra yeni aboneliklere uygulanacak güncel fiyatı doğrulamaz.\"},{\"alinti\":\"Abonelik 24 ay taahhüt gerektirir\",\"sorun\":\"Ürün kartına göre 24 ay taahhüt kampanyanın koşuludur; tüm abonelikler için zorunlu olduğu belirtilmemiştir.\"},{\"alinti\":\"kurulum ücreti ilk faturaya yansıtılır\",\"sorun\":\"Ürün kartında kurulum ücretinin faturaya yansıtılacağı yazılıdır, ancak ilk faturaya yansıtılacağı belirtilmez.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 721,
+    "completion_tokens": 761,
+    "total_tokens": 1482,
+    "completion_tokens_details": {
+      "reasoning_tokens": 516
+    }
+  }
+}

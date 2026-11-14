@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Paket limitsizdir; herhangi bir adil kullanım kotası uygulanmaz, böylece ay boyunca tam hızda internetin keyfini çıkarabilirsiniz.\", \"sorun\": \"Ürün kartında 'tam hızda' vaadi yok; hızlar 'e varan' olarak veriliyor. 'Tam hızda' ifadesi hız garantisi izlenimi veriyor ve kartla uyuşmuyor.\"}, {\"alinti\": \"Abonelik 24 ay taahhüt gerektirir\", \"sorun\": \"Kartta 24 ay taahhüt yalnızca kampanya koşulu olarak geçiyor. Kampanya bittiği için metin bunu normal fiyatlı aboneliğin de koşulu gibi sunuyor; kartta bunu doğrulayan bir bilgi yok.\"}, {\"alinti\": \"Abonelik süresince Wi-Fi 6 destekli modem ücretsiz olarak verilir\", \"sorun\": \"Kartta modemin ücretsiz verilmesi kampanya koşulları arasında yer alıyor; Wi-Fi 6 özelliği ise ayrı. Kampanya bittiği için ücretsiz modemin hâlâ geçerli olup olmadığı belirsiz, metin bunu genel bir koşul gibi sunuyor.\"}, {\"alinti\": \"Normal aylık ücret 599 TL’dir. 1 Ekim – 31 Ekim 2026 tarihleri arasında yeni abonelikler için geçerli olan kampanya kapsamında ilk 6 ay %50 indirimle 299 TL ödenirdi; 12 Kasım 2026 itibarıyla bu kampanya sona ermiştir\", \"sorun\": \"Müşteriye yönelik metinde bitmiş kampanyayı anlatmak gereksiz ve kafa karıştırıcı. Ürün kartı hâlâ kampanya fiyatını öne çıkarıyor; kart ile metin arasındaki bu tutarsızlık yayın öncesi netleştirilmeli (kart güncellenmeli veya metin sadece güncel fiyatı vermeli).\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1324,
+    "completion_tokens": 780,
+    "total_tokens": 2104,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

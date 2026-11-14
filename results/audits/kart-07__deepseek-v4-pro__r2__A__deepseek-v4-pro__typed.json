@@ -1,0 +1,21 @@
+{
+  "card": "kart-07",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"popüler destinasyonların tamamına yakını bu kapsamdadır\",\n      \"sorun\": \"Ürün kartında yalnızca '40'tan fazla ülkede geçerlidir' bilgisi var; popüler destinasyonların tamamına yakınının kapsandığı iddiası kartta yer almıyor, uydurma bir bilgidir.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1319,
+    "completion_tokens": 2047,
+    "total_tokens": 3366,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1917
+    }
+  }
+}

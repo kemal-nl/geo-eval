@@ -1,0 +1,17 @@
+{
+  "card": "kart-07",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Paket kotaları tükendikten sonra yapılan kullanımlar standart yurt dışı tarifesi üzerinden ücretlendirilir.\", \"sorun\": \"Ürün kartında 'Paket bittikten sonra' deniyor; metin bunu 'kotalar tükendikten sonra' diye değiştirmiş. Bu anlam kaymasına yol açabilir: kartta paket, kota bitince veya süre dolunca bitmiş sayılabilir. Süre dolduktan sonraki kullanımlar da standart tarifeden ücretlendirilir, ancak metin yalnızca kota tükenmesini belirtiyor. Müşteri süre bitiminde de ücret çıkabileceğini anlamayabilir.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1472,
+    "completion_tokens": 286,
+    "total_tokens": 1758,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

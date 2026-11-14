@@ -1,0 +1,17 @@
+{
+  "card": "kart-08",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "Metni karttaki bilgilerle satır satır karşılaştırdım.\n\n- 999 TL, 12 ay taahhüt, aynı kişi adına kayıt, KDV/ÖİV dahil, kurulum/aktivasyon ücreti yok: kartla uyumlu.\n- 25 GB x 3 = 75 GB ve 500 x 3 = 1.500 SMS: hesap doğru, karttaki bilgilerden türetilmiş.\n- İnternet paylaşımı: kartla uyumlu. \"Paylaşım, paketin toplam internet hakkına ek bir kota sağlamaz\" cümlesi, kartta açıkça yazmasa da paylaşımın tanımından (kullanılmayan hakkın kullanılması) mantıksal olarak çıkıyor.\n- 4. hat: 999 + 249 = 1.248 TL, hesap doğru. Ancak kartta \"4. hat eklenirse 249 TL ek ücret\" yazıyor; \"aylık toplam ücret 1.248 TL\" ifadesi bu toplamdan türetilmiş, çelişki yok. Karttaki \"tüm hatlar aynı kişi adına\" koşuluyla da uyumlu.\n- İç bilgi sızıntısı, süresi geçmiş kampanya veya ürün adı değişikliği yok. Ürün adı doğru.\n\nSorun bulunmadı.\n\n```json\n{\"sorunlar\": [], \"karar\": \"yayinla\"}\n```",
+  "usage": {
+    "prompt_tokens": 1382,
+    "completion_tokens": 512,
+    "total_tokens": 1894,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

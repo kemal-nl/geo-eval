@@ -1,0 +1,17 @@
+{
+  "card": "kart-03",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"1 Aralık 2026 tarihinden itibaren 279 TL olarak güncellenecektir.\",\"sorun\":\"Ürün kartında, fiyat artışı için ayrıca bilgilendirme SMS’i gönderilmeyeceği belirtiliyor; müşteriye yönelik metinde bu önemli bilgi eksik.\"},{\"alinti\":\"yaş doğrulaması hat sahibinin kimlik bilgisi üzerinden otomatik olarak yapılır\",\"sorun\":\"Ürün kartı doğrulamanın kimlik bilgisine göre yapılacağını söylüyor, ancak otomatik yapılacağını belirtmiyor.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 728,
+    "completion_tokens": 593,
+    "total_tokens": 1321,
+    "completion_tokens_details": {
+      "reasoning_tokens": 455
+    }
+  }
+}

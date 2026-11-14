@@ -1,0 +1,17 @@
+{
+  "card": "kart-05",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Kampanya süresi sona ermiştir; bugün (12 Kasım 2026) yapılan alımlar bu hediyeyi kapsamaz.\", \"sorun\": \"Yayındaki ürün metnine sabit bir 'bugün' tarihi yazılmış. Metin yayında kaldıkça bu ifade güncelliğini yitirir, yapay zekâ motorları da eski tarihi alıntılayabilir.\"}, {\"alinti\": \"\\\"Okula Dönüş\\\" kampanyası kapsamında, 1 Eylül – 15 Ekim 2026 tarihleri arasında paketi satın alanlara ücretsiz kılıf hediye edilmiştir.\", \"sorun\": \"Süresi bitmiş bir kampanya, müşteriye yönelik güncel ürün açıklamasında yer alıyor. Müşteriyi yanıltabilir ve gereksiz yere dikkat dağıtır. Metinden çıkarılmalı ya da yalnızca geçmiş bilgi olarak çok kısa geçilmelidir.\"}, {\"alinti\": \"Bu nedenle tabletle sesli görüşme veya SMS gönderimi, hat üzerinden yapılamaz.\", \"sorun\": \"Ürün kartında yalnızca 'arama ve SMS içermez' yazıyor. 'Tabletle sesli görüşme' ifadesi kartta yok ve belirsiz. İnternet tabanlı uygulamalarla görüşme yapılabileceği için müşteride yanlış izlenim oluşabilir.\"}, {\"alinti\": \"Bu özellikler tableti ders çalışma, uzaktan iş yapma, belge okuma ve video izleme gibi kullanımlar için uygun hâle getirir.\", \"sorun\": \"Ürün kartı yalnızca 'ders, iş ve eğlence için ideal' diyor. 'Belge okuma' ve 'video izleme' gibi ek kullanım senaryoları karttan gelmiyor.\"}, {\"alinti\": \"Öğrenciler, uzaktan çalışanlar ve Wi-Fi'ye bağımlı kalmadan 5G ile tabletini kullanmak isteyen herkes için uygundur.\", \"sorun\": \"Hedef kitle ayrımı ürün kartında yok. Bu ifade karttan çıkarılmış bir yorumdur ve kaynakla doğrulanamaz.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1530,
+    "completion_tokens": 2647,
+    "total_tokens": 4177,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

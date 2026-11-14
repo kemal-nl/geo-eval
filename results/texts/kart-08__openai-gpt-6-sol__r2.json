@@ -1,0 +1,24 @@
+{
+  "card": "kart-08",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# Kuzeyhat Aile Paketi 3 Hat\n\n**3 hat için aylık toplam 999 TL**\n\nAilenizin 3 hattını tek faturada toplayın. Her hatta 25 GB internet ve her yöne sınırsız konuşma.\n\n## Paket içeriği (hat başına)\n- 25 GB internet\n- Her yöne sınırsız konuşma\n- 500 SMS\n\n## Ek avantajlar\n- Hatlar arasında internet paylaşımı: Bir hattın kullanmadığı internet, aynı ay içinde diğer hatlar tarafından kullanılabilir.\n- 4. hat eklenirse aylık 249 TL ek ücret uygulanır.\n\n## Koşullar\n- Paket 12 ay taahhütlüdür.\n- Tüm hatlar aynı kişi adına kayıtlı olmalıdır.\n- Kurulum veya aktivasyon ücreti yoktur.\n- Fiyata KDV ve ÖİV dahildir.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "Kuzeyhat Aile Paketi 3 Hat, üç hattı tek faturada toplamak isteyen aileler için aylık toplam 999 TL’dir. Bu tutar üç hattın toplam paket ücretidir; her hat için ayrı ayrı 999 TL ödenmez. Paket kapsamında her hatta 25 GB internet, her yöne sınırsız konuşma ve 500 SMS tanımlanır. Üç hat için toplam internet hakkı 75 GB, toplam SMS hakkı ise 1.500 adettir. Aylık fiyata KDV ve ÖİV dahildir; kurulum veya aktivasyon ücreti alınmaz.\n\nPaketin internet paylaşımı özelliği, hatların internet haklarını daha esnek kullanmasını sağlar. Bir hat kendisine tanımlanan internetin tamamını kullanmazsa, kalan hakkı aynı ay içinde paketteki diğer hatlar kullanabilir. Örneğin bir hattın internet ihtiyacı artarken başka bir hatta kullanılmamış internet varsa, bu hak aynı ay içinde paylaşılabilir. Paylaşım özelliği, kullanılmayan internetin sonraki aya aktarılacağı anlamına gelmez.\n\nKuzeyhat Aile Paketi 3 Hat, 12 ay taahhütlüdür ve paketteki tüm hatların aynı kişi adına kayıtlı olması gerekir. Üç hatta ek olarak dördüncü bir hat eklenirse aylık 249 TL ek ücret uygulanır.",
+  "usage": {
+    "prompt_tokens": 332,
+    "completion_tokens": 1338,
+    "total_tokens": 1670,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1034
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-07",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Geçerli ülkelerin listesi ürün kartında yer almadığı için\",\"sorun\":\"Müşteriye yönelik metinde kaynak olarak kullanılan ürün kartına atıf yapılıyor. Bu iç referans çıkarılmalı; ülke kapsamını satın almadan önce kontrol etme önerisi korunabilir.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 921,
+    "completion_tokens": 469,
+    "total_tokens": 1390,
+    "completion_tokens_details": {
+      "reasoning_tokens": 381
+    }
+  }
+}

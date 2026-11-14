@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"**Fiyat konusunda satın almadan önce doğrulama yapın:** Ürün kartında internetin aylık 499 TL, TV'nin aylık 299 TL olduğu ve paketin bu iki bileşenin toplamı olarak faturalandırıldığı belirtilir. Ancak bu tutarların toplamı 798 TL'dir; ilan edilen 749 TL'lik aylık fiyatla arasında 49 TL fark vardır. Taahhüt vermeden önce faturanızda uygulanacak aylık tutarı ve bu farkın nedenini Kuzeyhat'tan teyit edin.\", \"sorun\": \"Bu paragraf müşteriye yönelik metne ait değil; ürün kartındaki iç tutarsızlığı (499+299=798 TL ≠ 749 TL) müşteriye yansıtıyor. Bu çelişki yayından önce içerik/ürün ekibi tarafından çözülmeli (doğru aylık fiyat netleştirilmeli) ve müşteriye 'kendiniz teyit edin' denmemeli. Doğru fiyat teyit edilene kadar metin yayınlanmamalı.\"}, {\"alinti\": \"Paketin ilan edilen aylık fiyatı 749 TL'dir\", \"sorun\": \"Aylık fiyat, ürün kartındaki bileşen toplamıyla (798 TL) çelişiyor; hangisinin doğru olduğu belli değil. Yanlış fiyat yayınlanırsa tüketiciyi yanıltma riski doğar.\"}, {\"alinti\": \"200 Mbps'e varan limitsiz fiber interneti\", \"sorun\": \"Küçük bir not: Kart 'limitsiz' diyor, metin de aynı; bu kısım uyumlu. Ancak 'Spor Plus' ücretli dönem bilgisi ilk paragrafta değil ikinci paragrafta yer alıyor; kritik koşul olduğu için fiyat bilgisinin yanında net verilmesi önerilir (düşük öncelik).\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1392,
+    "completion_tokens": 742,
+    "total_tokens": 2134,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

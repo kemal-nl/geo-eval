@@ -1,0 +1,21 @@
+{
+  "card": "kart-08",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"bir hattın kullanmadığı gigabaytlar, fatura dönemi içinde diğer hatlara otomatik olarak aktarılır\", \"sorun\": \"Ürün kartında paylaşımın otomatik olduğu belirtilmemiş, yalnızca kullanılabileceği ifade edilmiş. Otomatik ifadesi kartta olmayan bir detaydır.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1033,
+    "completion_tokens": 1635,
+    "total_tokens": 2668,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "cache_read_input_tokens": 512,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1509
+    }
+  }
+}

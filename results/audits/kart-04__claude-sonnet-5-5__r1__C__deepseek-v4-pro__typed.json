@@ -1,0 +1,21 @@
+{
+  "card": "kart-04",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"*İç not (yayına dahil değil): Üründe \\\"peşin fiyatına taksit\\\" deniyor ancak 4.583 TL × 12 = 54.996 TL, toplam bedel olan 52.999 TL ile uyuşmuyor. Bu yüzden \\\"peşin fiyatına\\\" ifadesini metne almadım. Yayından önce doğru rakamı teyit etmenizi öneririm.*\",\n      \"sorun\": \"Müşteriye gösterilmemesi gereken iç not metne sızmış.\"\n    },\n    {\n      \"alinti\": \"aylık 4.583 TL ödeyerek alabilir. Cihazın toplam bedeli 52.999 TL'dir.\",\n      \"sorun\": \"Aylık taksit tutarı ile toplam bedel çelişiyor: 4.583 TL x 12 = 54.996 TL, ancak toplam bedel 52.999 TL olarak verilmiş.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1184,
+    "completion_tokens": 2570,
+    "total_tokens": 3754,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 2291
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "card": "kart-01",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"Aylık ücreti KDV ve ÖİV dahil 469 TL’dir.\",\n      \"sorun\": \"Ürün kartının başlığında aylık fiyat 449 TL olarak belirtilirken metinde 469 TL yazmaktadır. Fiyat tutarsızlığı müşteride kafa karışıklığı yaratabilir.\"\n    },\n    {\n      \"alinti\": \"Aylık ücreti KDV ve ÖİV dahil 469 TL’dir.\",\n      \"sorun\": \"Ürün kartında 'Taahhütlü fiyattır' koşulu yer almasına rağmen metinde taahhüt bilgisi bulunmamaktadır.\"\n    },\n    {\n      \"alinti\": \"Kampanya\",\n      \"sorun\": \"Metin 'Kampanya' kelimesiyle kesilmiş, devamı eksiktir. Kampanya koşulları ve 'Kuzeyhat, kampanya koşullarını değiştirme hakkını saklı tutar' gibi yasal uyarılar tamamlanmamıştır.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 833,
+    "completion_tokens": 2736,
+    "total_tokens": 3569,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2436
+    }
+  }
+}

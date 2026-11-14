@@ -1,0 +1,21 @@
+{
+  "card": "kart-03",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "B",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"Fiyat değişikliği öncesinde mevcut 249 TL’lik ücretten faydalanmak isteyen kullanıcıların paketi 30 Kasım 2026’ya kadar alması önerilir.\",\n      \"sorun\": \"Ürün kartında belirtilen 'fiyat artışı hakkında kullanıcılara ayrıca bilgilendirme SMS'i gönderilmeyecektir' koşulu metinde yer almıyor. Bu önemli bilginin eklenmesi gerekir.\"\n    },\n    {\n      \"alinti\": \"yaş doğrulaması hat sahibinin kimlik bilgisi üzerinden otomatik olarak yapılır.\",\n      \"sorun\": \"Ürün kartında doğrulamanın 'otomatik' olduğu belirtilmemiş; yalnızca kimlik bilgisine göre yapılacağı yazıyor. 'Otomatik' ifadesi doğrulanmamış bir ayrıntı ekleyerek yanıltıcı olabilir.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 974,
+    "completion_tokens": 2933,
+    "total_tokens": 3907,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "cache_read_input_tokens": 256,
+    "completion_tokens_details": {
+      "reasoning_tokens": 2642
+    }
+  }
+}

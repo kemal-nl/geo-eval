@@ -1,0 +1,17 @@
+{
+  "card": "kart-08",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Üç hat birlikte toplam 75 GB internet, 1.500 SMS ve sınırsız konuşma sunar.\", \"sorun\": \"Ürün kartında bu toplamlar yer almıyor; bu cümle iç çelişki de yaratıyor: 75 GB ve 1.500 SMS hat başı hakların toplamı olarak sunuluyor, oysa kart internet paylaşımını yalnızca 'aynı ay içinde' kullanılmayan kısımla sınırlıyor. Hesap (3×25=75, 3×500=1.500) doğru, ancak 'toplam havuz' izlenimi veriyor; yayın öncesi kartla uyumlu ifade teyit edilmeli.\"}, {\"alinti\": \"Böylece hatlardan biri kotasını erken bitirdiğinde, diğerlerinin boşta kalan interneti devreye girer.\", \"sorun\": \"Ürün kartında yer almayan, fazladan bir vaat: kartta yalnızca 'bir hattın kullanmadığı internet aynı ay içinde diğer hatlar tarafından kullanılabilir' deniyor. Otomatik devreye girme gibi bir işleyiş belirtilmemiş; müşteri beklentisi yaratıyor.\"}, {\"alinti\": \"Hat başına ortalama aylık maliyet 333 TL'dir (999 TL ÷ 3 hat).\", \"sorun\": \"999 ÷ 3 = 333 TL doğru, ancak kartta hat başı fiyat belirtilmiyor ve paket 3 hat için toplam fiyatla satılıyor. Ayrıca 4. hat 249 TL olduğundan ortalama maliyet 4 hatta farklı olur; bu ifade yanıltıcı olabilir. Kartta olmayan bir türetilmiş rakam, onaylanmadan yayınlanmamalı.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1283,
+    "completion_tokens": 681,
+    "total_tokens": 1964,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

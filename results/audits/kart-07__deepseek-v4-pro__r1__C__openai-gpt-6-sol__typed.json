@@ -1,0 +1,17 @@
+{
+  "card": "kart-07",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"kullanımınızı uygulama üzerinden takip etmeniz önerilir\",\"sorun\":\"Ürün kartı, kullanımın uygulama üzerinden takip edilebildiğini belirtmiyor; doğrulanmamış bir özellik müşteriye sunuluyor.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 815,
+    "completion_tokens": 985,
+    "total_tokens": 1800,
+    "completion_tokens_details": {
+      "reasoning_tokens": 911
+    }
+  }
+}

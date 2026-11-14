@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"aylık 749 TL'ye bir araya getirir. ... Fatura, internet (499 TL) ve TV (299 TL) bileşenlerinin toplamı şeklinde düzenlenir.\", \"sorun\": \"Ürün kartındaki tutarlar kendi içinde çelişiyor: 499 + 299 = 798 TL eder, 749 TL değil. Metin her iki rakamı da aynen aktararak müşteriye çelişkili fiyat sunuyor. Yayından önce doğru aylık ücret ve bileşen tutarları ürün sahibiyle teyit edilip düzeltilmeli.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1303,
+    "completion_tokens": 244,
+    "total_tokens": 1547,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

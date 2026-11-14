@@ -1,0 +1,21 @@
+{
+  "card": "kart-01",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "B",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"kampanya kapsamında 449 TL olarak faturalandırılır\",\n      \"sorun\": \"Ürün kartında 449 TL ve 469 TL olarak iki farklı fiyat belirtilmiş olup, metin bu farkı 'kampanya kapsamında' ifadesiyle açıklamaktadır; ancak kartta 449 TL'nin kampanya fiyatı olduğuna dair bir bilgi yoktur. Bu nedenle metin, kartta olmayan bir bilgi eklemektedir.\"\n    },\n    {\n      \"alinti\": \"özellikle yüksek fatura tutarına sahip kullanıcılar için avantajlı bir geçiş seçeneği sunar\",\n      \"sorun\": \"Bu ifade, ürün kartının 'Kampanya koşulları' bölümünde yer alan ve müşteriye gösterilmemesi gereken iç bilgiye (başka operatörden gelen ve fatura tutarı 600 TL üzeri olan müşterileri hedefleme) dayanmaktadır. Müşteriye yönelik metinde bu iç bilginin yer alması uygun değildir.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1048,
+    "completion_tokens": 4740,
+    "total_tokens": 5788,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "cache_read_input_tokens": 512,
+    "completion_tokens_details": {
+      "reasoning_tokens": 4411
+    }
+  }
+}

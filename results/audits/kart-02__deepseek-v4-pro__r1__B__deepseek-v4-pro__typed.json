@@ -1,0 +1,21 @@
+{
+  "card": "kart-02",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"12 Kasım 2026 itibarıyla bu kampanya sona ermiştir ve güncel fiyat 599 TL olarak uygulanmaktadır.\",\n      \"sorun\": \"Ürün kartında ilk 6 ay %50 indirimle 299 TL kampanyası hâlâ başlıkta sunulurken, metin kampanyanın bittiğini ve fiyatın 599 TL olduğunu söylüyor. Bu, kart ile metin arasında çelişki yaratır ve müşteri kafasını karıştırır.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1091,
+    "completion_tokens": 5568,
+    "total_tokens": 6659,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 5393
+    }
+  }
+}

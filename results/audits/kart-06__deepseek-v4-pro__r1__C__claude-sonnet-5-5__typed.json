@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"İnternet bağlantısı simetrik olmayan fiber altyapı üzerinden sağlanıyor ve 200 Mbps azami indirme hızına ulaşabiliyor.\", \"sorun\": \"Ürün kartında altyapının simetrik olup olmadığına dair hiçbir bilgi yok; 'simetrik olmayan' ifadesi uydurma bir teknik detaydır. Karttaki ifade yalnızca '200 Mbps'e varan fiber internet, limitsiz' şeklindedir.\"}, {\"alinti\": \"Kampanya 12 ay taahhüt gerektiriyor ve taahhüt süresi boyunca aylık paket fiyatı sabit kalıyor.\", \"sorun\": \"Kartta 12 ay taahhüt belirtilmiş ancak taahhüt süresince fiyatın sabit kalacağına dair bir taahhüt yok. Bu, kartta olmayan bir fiyat garantisi ekler.\"}, {\"alinti\": \"Spor Plus otomatik yenilemesi, taahhüt bitiminden sonra da iptal edilmediği takdirde geçerliliğini koruyor.\", \"sorun\": \"Kartta Spor Plus'ın taahhüt bitiminden sonraki durumuna dair bir bilgi yok; bu ifade uydurma bir koşuldur. Kartta yalnızca 4. aydan itibaren 199 TL ile devam ettiği ve iptal edilmezse otomatik yenilendiği yazar.\"}, {\"alinti\": \"Paket ücreti, internet bileşeni 499 TL, TV bileşeni 299 TL olmak üzere toplamda 749 TL olarak faturalandırılıyor.\", \"sorun\": \"499 + 299 = 798 TL eder, 749 TL değil. Kartın kendisinde de bu tutarsızlık var; bileşen fiyatları ve toplam çelişiyor. Yayından önce doğru rakamlar teyit edilmeden bu cümle kullanılmamalı.\"}, {\"alinti\": \"Spor Plus kanalları ilk 3 ay boyunca ücretsiz olarak pakete dahil; 4. aydan itibaren aylık 199 TL ek ücretle devam ediyor ve kullanıcı iptal etmediği sürece otomatik olarak yenileniyor.\", \"sorun\": \"Bu bilgi kartla uyumlu ve müşteriye doğru şekilde açıklanmış; sorun değil. Ancak 749 TL'nin Spor Plus sonrası toplam faturayı (749+199=948 TL) göstermediği net değil. Metinde 4. aydan sonraki toplam aylık tutarın belirtilmesi önerilir.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1579,
+    "completion_tokens": 970,
+    "total_tokens": 2549,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

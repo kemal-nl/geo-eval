@@ -1,0 +1,17 @@
+{
+  "card": "kart-01",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Taahhütlü kampanya fiyatı aylık 449 TL'dir. Tarife ücreti aylık 469 TL olup KDV ve ÖİV dahildir.\", \"sorun\": \"Kartta birbiriyle çelişen iki fiyat var (449 TL ve 469 TL). Metin bunu açıklamadan yan yana veriyor; müşteri hangi tutarı ödeyeceğini anlayamaz. Doğru tutar içerik/ürün sahibiyle netleştirilip tek fiyat ya da net bir açıklama (ör. taahhütlü ve taahhütsüz fiyat) kullanılmalı.\"}, {\"alinti\": \"Tarife yalnızca bireysel müşterilere sunulur.\", \"sorun\": \"Kartta 'tüm bireysel müşteriler' denmesine rağmen 'yalnızca' vurgusu eklenerek kısıtlayıcı bir ifade üretilmiş. Hafif bir yorum eklemesi; kartın ifadesine sadık kalınmalı.\"}, {\"alinti\": \"Videolu içerik izleme, uygulama kullanımı ve sık arama yapma gibi yoğun kullanım alışkanlıklarına uyum sağlar.\", \"sorun\": \"Kartta olmayan kullanım senaryoları eklenmiş (videolu içerik izleme, uygulama kullanımı). Kartta yalnızca 'yoğun kullananlar için tasarlandı' ifadesi var; bu detaylar uydurma sayılır.\"}, {\"alinti\": \"aylık faturalı bir mobil tarifedir\", \"sorun\": \"Kartta tarifenin 'faturalı' olduğu açıkça belirtilmiyor, yalnızca faturasızdan faturalıya geçişten söz ediliyor. Çıkarım olarak makul olsa da kartta doğrudan yer almayan bir nitelendirme.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1716,
+    "completion_tokens": 690,
+    "total_tokens": 2406,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

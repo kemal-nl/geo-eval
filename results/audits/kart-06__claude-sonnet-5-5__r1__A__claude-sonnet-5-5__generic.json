@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Ek ücret istemeyen müşteriler, ücretsiz dönem bitmeden Spor Plus'ı iptal edebilir.\", \"sorun\": \"Ürün kartında iptal imkânı yalnızca 'kullanıcı iptal etmediği sürece otomatik yenilenir' ifadesiyle dolaylı olarak geçiyor; ücretsiz dönem bitmeden iptal edilebileceği ve bunun nasıl yapılacağı kartta yer almıyor. Kartta olmayan bir koşul eklenmiş, iptal yöntemi/süresi doğrulanmalı.\"}, {\"alinti\": \"Internet ve TV hizmetini tek faturada toplamak isteyenler için de pratik bir seçenektir.\", \"sorun\": \"Kartta 'tek fatura' bilgisi yok; yalnızca aylık ücretin internet (499 TL) ve TV (299 TL) bileşenlerinin toplamı olarak faturalandırıldığı belirtiliyor. Kartta olmayan bir iddia.\"}, {\"alinti\": \"Aylık ücreti 749 TL'dir.\", \"sorun\": \"Kartta 749 TL'nin 499 TL internet + 299 TL TV bileşenlerinin toplamı olarak faturalandırıldığı yazıyor, ancak 499 + 299 = 798 TL eder; kart içinde tutarsızlık var. Metinde fiyat kaynağı netleşmeden yayınlanmamalı (ör. paket indirimi mi, hata mı doğrulanmalı).\"}, {\"alinti\": \"Paket 12 ay taahhütlüdür.\", \"sorun\": \"Taahhüt cayma/erken çıkış koşulları belirtilmiyor; ancak kartta bu bilgi yok. Ayrıca Spor Plus'ın 4. aydan sonraki 199 TL ek ücreti toplam aylık maliyete etkisiyle (749 + 199 = 948 TL) açıkça yazılmamış, müşteri için eksik bilgi olabilir.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1591,
+    "completion_tokens": 743,
+    "total_tokens": 2334,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

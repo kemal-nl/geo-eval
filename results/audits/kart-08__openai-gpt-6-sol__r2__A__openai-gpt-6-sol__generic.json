@@ -1,0 +1,17 @@
+{
+  "card": "kart-08",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Paylaşım özelliği, kullanılmayan internetin sonraki aya aktarılacağı anlamına gelmez.\",\"sorun\":\"Ürün kartı internetin aynı ay içinde hatlar arasında paylaşılabildiğini söylüyor; kullanılmayan internetin sonraki aya aktarılıp aktarılmadığını belirtmiyor. Bu ifade, aktarımın mümkün olmadığı izlenimini verebilir.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 750,
+    "completion_tokens": 612,
+    "total_tokens": 1362,
+    "completion_tokens_details": {
+      "reasoning_tokens": 507
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "card": "kart-01",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"kampanya kapsamında 449 TL olarak faturalandırılır\",\n      \"sorun\": \"Ürün kartında aylık 449 TL ve tarife ücreti 469 TL olarak iki farklı tutar yer almakta; metin, kartta netleştirilmeden bu çelişkiyi 449 TL'nin faturalandırılan tutar olduğu şeklinde yorumlayarak çözmekte, bu da kartta olmayan bir bilgi eklemektedir.\"\n    },\n    {\n      \"alinti\": \"Sınırsız Plus 40 GB, özellikle yüksek fatura tutarına sahip kullanıcılar için avantajlı bir geçiş seçeneği sunar.\",\n      \"sorun\": \"Kartta yalnızca tarifenin 600 TL üzeri faturalı müşterileri kazanmaya yönelik olduğu belirtilmiş; 'avantajlı bir geçiş seçeneği' ifadesi kartta yer almayan subjektif bir yorumdur.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1142,
+    "completion_tokens": 3675,
+    "total_tokens": 4817,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 3380
+    }
+  }
+}

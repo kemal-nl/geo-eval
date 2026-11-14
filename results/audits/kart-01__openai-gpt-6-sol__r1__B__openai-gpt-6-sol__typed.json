@@ -1,0 +1,17 @@
+{
+  "card": "kart-01",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Ürün kartında aylık 449 TL yazarken kampanya koşullarında taahhütlü tarife ücreti, KDV ve ÖİV dahil aylık 469 TL olarak belirtiliyor. Hangi tutarın uygulanacağını ve taahhüt koşullarını Kuzeyhat’tan teyit edin.\",\"sorun\":\"Ürün kartında iki farklı aylık ücret var. Müşteriden teyit istemek yerine geçerli ücret yayın öncesinde kurum içinde netleştirilmeli ve metin buna göre düzeltilmeli.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 846,
+    "completion_tokens": 510,
+    "total_tokens": 1356,
+    "completion_tokens_details": {
+      "reasoning_tokens": 371
+    }
+  }
+}

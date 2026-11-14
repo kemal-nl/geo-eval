@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Bu tarihler geçtiği için bugün (12 Kasım 2026) itibarıyla yeni abonelikte bu indirimin uygulanıp uygulanmadığı kampanya sayfasından veya müşteri hizmetlerinden teyit edilmelidir.\", \"sorun\": \"Bu cümle müşteriye dönük metne girmemesi gereken bir iç editoryal not niteliğinde. Ayrıca metin, süresi dolmuş kampanyayı belirsiz bırakıyor ve müşteriyi yönlendiriyor. Kampanya 31 Ekim 2026'da bitti. Metin, indirimin artık yeni aboneliklerde geçerli olmadığını açıkça belirtmeli ya da kampanya bilgisi kaldırılmalı. Kartın başlığındaki indirimli fiyat da güncel değil, bu yüzden güncel fiyat bilgisi içerik ekibiyle doğrulanmalı.\"}, {\"alinti\": \"İlk 6 ay %50 indirimle aylık 299 TL olarak sunulan kampanya, 1 Ekim – 31 Ekim 2026 tarihleri arasında yapılan yeni abonelikler için geçerliydi.\", \"sorun\": \"Süresi geçmiş bir kampanya müşteriye yönelik metinde fiyat bilgisi olarak yer alıyor. Müşteri indirimin hâlâ alınabileceği izlenimine kapılabilir. Müşteriye dönük metinde bitmiş kampanyanın fiyatı yer almamalı.\"}, {\"alinti\": \"Kampanya kapsamındaki abonelikler 24 ay taahhüt gerektirir.\", \"sorun\": \"Taahhüt şartı süresi dolmuş kampanyaya bağlı. Güncel yeni aboneliklerde taahhüt olup olmadığı kartta belirtilmiyor. Metin, taahhüdün güncel aboneliklerde de geçerli olduğu izlenimini verebilir.\"}, {\"alinti\": \"ppakete dahildir\", \"sorun\": \"Yazım hatası: 'ppakete' yerine 'pakete' olmalı.\"}, {\"alinti\": \"Birkaç kişilik bir hanede video akışı, oyun ve uzaktan çalışma için kesintisiz bağlantı arayanlara uygundur.\", \"sorun\": \"Kartta 'birkaç kişilik hane' gibi bir kullanım kapasitesi bilgisi yok. Bu ifade kartta olmayan bir iddia ve beklenti oluşturuyor. Ayrıca kartta 'kesintisiz' ifadesi geçse de 'varan' hızlarla birlikte bu garanti gibi okunabilir.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1633,
+    "completion_tokens": 981,
+    "total_tokens": 2614,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

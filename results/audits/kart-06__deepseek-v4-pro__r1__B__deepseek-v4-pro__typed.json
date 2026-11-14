@@ -1,0 +1,21 @@
+{
+  "card": "kart-06",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"Paket ücreti, internet bileşeni 499 TL, TV bileşeni 299 TL olmak üzere toplamda 749 TL olarak faturalandırılıyor.\",\n      \"sorun\": \"499 TL ve 299 TL'nin toplamı 798 TL'dir, 749 TL değil. Fiyat çelişkisi var.\"\n    },\n    {\n      \"alinti\": \"İnternet bağlantısı simetrik olmayan fiber altyapı üzerinden sağlanıyor\",\n      \"sorun\": \"Ürün kartında simetrik olmayan fiber altyapı bilgisi yer almıyor, uydurma bilgi.\"\n    },\n    {\n      \"alinti\": \"taahhüt süresi boyunca aylık paket fiyatı sabit kalıyor\",\n      \"sorun\": \"Ürün kartında fiyatın taahhüt süresince sabit kalacağı belirtilmemiş, uydurma bilgi.\"\n    },\n    {\n      \"alinti\": \"Spor Plus otomatik yenilemesi, taahhüt bitiminden sonra da iptal edilmediği takdirde geçerliliğini koruyor.\",\n      \"sorun\": \"Ürün kartında taahhüt sonrasına dair bir bilgi yok, uydurma bilgi.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1133,
+    "completion_tokens": 3042,
+    "total_tokens": 4175,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 2682
+    }
+  }
+}

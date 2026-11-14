@@ -1,0 +1,17 @@
+{
+  "card": "kart-01",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Taahhütlü kampanya fiyatı aylık 449 TL'dir. Tarife ücreti ise aylık 469 TL olup KDV ve ÖİV dahildir.\", \"sorun\": \"Kartta birbiriyle çelişen iki aylık fiyat var (449 TL ve 469 TL) ve metin bu çelişkiyi olduğu gibi müşteriye aktarıyor. Müşteri gerçekte ne ödeyeceğini anlayamaz. Hangi tutarın geçerli olduğu, 449 TL'nin KDV/ÖİV dahil olup olmadığı netleştirilmeden yayınlanmamalı.\"}, {\"alinti\": \"Güncel taahhüt süresi ve başvuru detayları için Kuzeyhat'ın resmi kanallarını ziyaret edebilirsiniz.\", \"sorun\": \"Kartta taahhüt süresi belirtilmemiş. Metin 'taahhütlü' diyor ancak süreyi vermiyor. Bu uydurma değil, fakat müşteri için kritik bir bilgi eksik. İçerik ekibi taahhüt süresini kaynaktan teyit edip eklemeli.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1627,
+    "completion_tokens": 443,
+    "total_tokens": 2070,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

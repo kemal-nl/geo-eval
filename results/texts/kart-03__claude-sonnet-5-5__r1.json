@@ -1,0 +1,24 @@
+{
+  "card": "kart-03",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# Kuzeyhat Faturasız Genç 20 GB\n\n**28 günlük 249 TL**\n\n26 yaş altı faturasız kullanıcılar için 20 GB internet, 750 dakika ve sosyal medya paketi bir arada.\n\n## Paket içeriği\n- 20 GB internet\n- Her yöne 750 dakika\n- 250 SMS\n- Sosyal medya uygulamalarında ek 5 GB (WhatsApp, Instagram, TikTok, X)\n\n## Kimler alabilir?\nKuzeyhat faturasız hattı olan, 26 yaşını doldurmamış kullanıcılar. Yaş doğrulaması hat sahibinin kimlik bilgisine göre yapılır.\n\n## Koşullar\n- Paket 28 gün geçerlidir ve bakiye yeterliyse otomatik yenilenir.\n- Kullanılmayan haklar bir sonraki döneme devretmez.\n- Paket fiyatı 1 Aralık 2026'dan itibaren 279 TL'ye güncellenecektir; fiyat artışı hakkında kullanıcılara ayrıca bilgilendirme SMS'i gönderilmeyecektir.\n- Paket, Kuzeyhat Online İşlemler ve uygulama üzerinden alınabilir.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "Kuzeyhat Faturasız Genç 20 GB, 26 yaşını doldurmamış faturasız hat kullanıcıları için hazırlanmış, internet, konuşma ve sosyal medya hakkını tek pakette sunan bir tarifedir. Paket ücreti 28 günlük dönem için 249 TL'dir.\n\n**Paket içeriği**\n- 20 GB mobil internet\n- Her yöne 750 dakika konuşma\n- 250 SMS\n- WhatsApp, Instagram, TikTok ve X uygulamalarında kullanılabilen ek 5 GB internet\n\n**Kimler alabilir?**\nKuzeyhat faturasız hattı olan ve 26 yaşını doldurmamış kullanıcılar paketi alabilir. Yaş doğrulaması, hat sahibinin kimlik bilgisine göre yapılır.\n\n**Geçerlilik ve yenileme**\nPaket 28 gün geçerlidir. Bakiye yeterliyse her dönem sonunda otomatik olarak yenilenir. Kullanılmayan internet, dakika ve SMS hakları bir sonraki döneme devretmez.\n\n**Fiyat güncellemesi**\nPaket fiyatı 1 Aralık 2026 itibarıyla 279 TL olacaktır. Bu değişiklik için kullanıcılara ayrıca bilgilendirme SMS'i gönderilmeyecektir. Otomatik yenileme kullanan müşterilerin, yenileme öncesinde bakiyelerini yeni fiyata göre kontrol etmesi önerilir.\n\n**Nasıl alınır?**\nPaket, Kuzeyhat Online İşlemler üzerinden veya Kuzeyhat mobil uygulaması aracılığıyla satın alınabilir.\n\n**Kısaca**\nKuzeyhat Faturasız Genç 20 GB; 20 GB internet, 750 dakika, 250 SMS ve 5 GB sosyal medya interneti içerir. 28 günlüktür, bugün için ücreti 249 TL'dir ve 1 Aralık 2026'dan itibaren 279 TL olacaktır.",
+  "usage": {
+    "prompt_tokens": 698,
+    "completion_tokens": 755,
+    "total_tokens": 1453,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

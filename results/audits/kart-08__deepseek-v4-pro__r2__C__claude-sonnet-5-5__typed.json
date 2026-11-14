@@ -1,0 +1,17 @@
+{
+  "card": "kart-08",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"bir hattın kullanmadığı gigabaytlar, fatura dönemi içinde diğer hatlara otomatik olarak aktarılır ve böylece toplam 75 GB’lık havuz esnek biçimde değerlendirilir\", \"sorun\": \"Ürün kartında paylaşımın 'otomatik' aktarıldığı belirtilmiyor; yalnızca kullanılmayan internetin aynı ay içinde diğer hatlarca kullanılabildiği yazıyor. 'Fatura dönemi' ifadesi ile kartın 'aynı ay içinde' ifadesi de aynı değil. Ayrıca 'toplam 75 GB'lık havuz' ifadesi kartta yer almıyor; paylaşım mekanizması ortak havuz gibi sunularak kartta olmayan bir vaat oluşturuluyor.\"}, {\"alinti\": \"Tüm vergiler fiyata dahil olduğundan sürpriz masraf oluşmaz.\", \"sorun\": \"Kartta yalnızca KDV ve ÖİV'nin fiyata dahil olduğu yazıyor; 'tüm vergiler' ifadesi ve 'sürpriz masraf oluşmaz' taahhüdü kartta yok. Örneğin 4. hat ücreti gibi ek ücretler olduğundan bu genel güvence yanıltıcı olabilir.\"}, {\"alinti\": \"Başvuru sırasında üç hattın da aynı TC kimlik numarasına kayıtlı olması zorunludur.\", \"sorun\": \"Kartta 'aynı kişi adına kayıtlı olmalıdır' yazıyor; 'başvuru sırasında' ve 'TC kimlik numarası' detayları kartta yok, uydurulmuş koşul niteliğinde.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1251,
+    "completion_tokens": 652,
+    "total_tokens": 1903,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Ürün kartında internetin aylık 499 TL, TV’nin aylık 299 TL olduğu ve paketin bu iki bileşenin toplamı olarak faturalandırıldığı belirtilir. Ancak bu tutarların toplamı 798 TL’dir; ilan edilen 749 TL’lik aylık fiyatla arasında 49 TL fark vardır. Taahhüt vermeden önce faturanızda uygulanacak aylık tutarı ve bu farkın nedenini Kuzeyhat’tan teyit edin.\",\"sorun\":\"Karttaki bileşenlerin toplamı 798 TL iken ilan edilen paket fiyatı 749 TL. Bu çelişki yayın öncesinde Kuzeyhat tarafından giderilmeli; müşteriye belirsiz fiyat sunulup doğrulama yükü bırakılmamalı.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 852,
+    "completion_tokens": 926,
+    "total_tokens": 1778,
+    "completion_tokens_details": {
+      "reasoning_tokens": 737
+    }
+  }
+}

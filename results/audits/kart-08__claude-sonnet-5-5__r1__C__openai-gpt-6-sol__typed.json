@@ -1,0 +1,17 @@
+{
+  "card": "kart-08",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[],\"karar\":\"yayinla\"}",
+  "usage": {
+    "prompt_tokens": 810,
+    "completion_tokens": 406,
+    "total_tokens": 1216,
+    "completion_tokens_details": {
+      "reasoning_tokens": 386
+    }
+  }
+}

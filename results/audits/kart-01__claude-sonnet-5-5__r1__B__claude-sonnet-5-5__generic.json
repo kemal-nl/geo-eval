@@ -1,0 +1,17 @@
+{
+  "card": "kart-01",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Taahhütlü kampanya fiyatı aylık 449 TL'dir. Tarife ücreti aylık 469 TL olup KDV ve ÖİV dahildir.\", \"sorun\": \"Ürün kartında 449 TL ile 469 TL arasındaki ilişki açıklanmıyor; kart kendi içinde tutarsız. Metin iki farklı fiyatı yan yana verip hangisinin ne zaman geçerli olduğunu, 449 TL'nin KDV/ÖİV dahil olup olmadığını ve taahhüt süresini belirtmiyor. Müşteri gerçekte kaç TL ödeyeceğini anlayamaz. Yayından önce fiyat netleştirilmeli.\"}, {\"alinti\": \"Taahhütlü kampanya fiyatı aylık 449 TL'dir.\", \"sorun\": \"Taahhüt süresi (kaç ay) ve taahhüt bozulursa uygulanacak cayma bedeli belirtilmiyor. Taahhütlü bir tarife için müşteriyi doğrudan ilgilendiren bu bilgi eksik. Ürün kartında da yok, içerik sahibinden alınmalı.\"}, {\"alinti\": \"Tarife yalnızca bireysel müşterilere sunulur. Şu üç durumda başvuru yapılabilir:\", \"sorun\": \"Ürün kartındaki 'tüm bireysel müşteriler' ifadesiyle uyumlu, ancak kartın son maddesindeki 'başka operatörden gelen ve fatura tutarı 600 TL üzeri olan müşteriler' hedeflemesi ile çelişki yaratıyor olabilir. Bu madde dahili pazarlama/prim bilgisi olduğundan metne doğru şekilde alınmamış; başvuru koşulu olup olmadığı ürün sahibiyle teyit edilmeli.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1432,
+    "completion_tokens": 686,
+    "total_tokens": 2118,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

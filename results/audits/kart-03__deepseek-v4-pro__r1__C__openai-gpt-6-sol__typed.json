@@ -1,0 +1,17 @@
+{
+  "card": "kart-03",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"kullanıcıların güncel fiyatı takip etmesi gerekir\",\"sorun\":\"Ürün kartı, fiyatı takip etme yükümlülüğünü kullanıcıya yüklemiyor.\"},{\"alinti\":\"Yaş doğrulaması, hat sahibinin kimlik bilgisi üzerinden otomatik olarak yapılır.\",\"sorun\":\"Kart, doğrulamanın kimlik bilgisine göre yapıldığını söylüyor; otomatik olduğunu belirtmiyor.\"},{\"alinti\":\"Paket satın alımı yalnızca Kuzeyhat Online İşlemler veya resmî Kuzeyhat mobil uygulaması üzerinden gerçekleştirilebilir.\",\"sorun\":\"Kart bu kanallardan alınabildiğini belirtiyor, başka kanalların bulunmadığını söylemiyor.\"},{\"alinti\":\"bütçe dostu bir seçenek\",\"sorun\":\"Ürün kartında paketin bütçe dostu olduğu iddiasını destekleyen bir bilgi yok.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 848,
+    "completion_tokens": 1077,
+    "total_tokens": 1925,
+    "completion_tokens_details": {
+      "reasoning_tokens": 866
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-03",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Otomatik yenilemede 1 Aralık 2026'dan sonra 279 TL'lik yeni fiyat uygulanacaktır.\",\"sorun\":\"Ürün kartına göre 279 TL'lik fiyat 1 Aralık 2026'dan itibaren geçerlidir; 'sonra' ifadesi 1 Aralık'ı dışarıda bırakabilir. Yeni fiyat yalnızca otomatik yenilemeler için geçerliymiş gibi de anlaşılabilir.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 821,
+    "completion_tokens": 450,
+    "total_tokens": 1271,
+    "completion_tokens_details": {
+      "reasoning_tokens": 330
+    }
+  }
+}

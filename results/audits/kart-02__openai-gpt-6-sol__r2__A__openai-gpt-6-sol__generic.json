@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "openai-gpt-6-sol",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Ürün kartındaki ilk 6 ay aylık 299 TL, sonrasında aylık 599 TL fiyatı\",\"sorun\":\"Bu fiyatlar 31 Ekim 2026’da yeni başvurulara kapanan kampanyaya ait. Metin bunu açıklasa da güncel fiyat doğrulanmadan ürün açıklamasında eski fiyatların yer alması müşteriyi yanıltabilir.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 817,
+    "completion_tokens": 997,
+    "total_tokens": 1814,
+    "completion_tokens_details": {
+      "reasoning_tokens": 893
+    }
+  }
+}

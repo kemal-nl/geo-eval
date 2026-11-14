@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "```json\n{\"sorunlar\": [{\"alinti\": \"toplam cihaz bedeli 52.999 TL olan telefon, aylık 4.583 TL’lik eşit taksitlerle 12 ay boyunca hat faturasına yansıtılıyor\", \"sorun\": \"Kartta tutarlar çelişiyor: 4.583 TL x 12 = 54.996 TL, toplam bedel ise 52.999 TL. Aylık tutar 52.999 / 12 ≈ 4.417 TL olmalı. Metin bu çelişkiyi aynen aktarıyor. Yayınlanmadan önce doğru tutar ürün sahibinden teyit edilmeli.\"}, {\"alinti\": \"peşin fiyatına 12 ay taksit kampanyası\", \"sorun\": \"'Peşin fiyatına taksit' vaadi, kartta 54.996 TL'ye çıkan taksit toplamıyla uyuşmuyor. Rakamlar düzeltilmeden bu ifade yanıltıcı olur.\"}, {\"alinti\": \"12 Kasım 2026 itibarıyla geçerli teklif kapsamında\", \"sorun\": \"Kartta kampanya başlangıç ya da geçerlilik tarihi yok. Bu tarih uydurulmuş ve müşteriye yanlış bir geçerlilik bilgisi veriyor.\"}, {\"alinti\": \"48 MP ana kamera, ultra geniş açı ve telefoto lensten oluşan üçlü kamera sistemiyle\", \"sorun\": \"Kartta yalnızca '48 MP üçlü kamera sistemi' yazıyor. Lens türleri (ana, ultra geniş, telefoto) ve 48 MP'nin ana kameraya ait olduğu bilgisi kartta yok, uydurulmuş.\"}, {\"alinti\": \"120 Hz ProMotion uyarlanabilir yenileme hızı\", \"sorun\": \"Kartta 'ProMotion 120 Hz' yazıyor. 'Uyarlanabilir yenileme hızı' ifadesi karttan gelmeyen ek bir teknik iddia.\"}], \"karar\": \"duzelt\"}\n```",
+  "usage": {
+    "prompt_tokens": 1377,
+    "completion_tokens": 1292,
+    "total_tokens": 2669,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

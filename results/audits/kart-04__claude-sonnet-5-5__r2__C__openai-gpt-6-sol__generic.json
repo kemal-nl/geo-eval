@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Toplam cihaz bedeli 52.999 TL, aylık taksit tutarı 4.583 TL'dir.\",\"sorun\":\"Ürün kartındaki rakamlar aynen aktarılmış ancak birbiriyle çelişiyor: 12 × 4.583 TL = 54.996 TL. Toplam bedel ve taksit tutarı teyit edilmeden yayımlanmamalı.\"},{\"alinti\":\"**Yayın öncesi not:** Ürün kartındaki rakamlar tutmuyor. ... doğru taksit tutarını (52.999 / 12 ≈ 4.417 TL) ... teyit etmenizi öneririm.\",\"sorun\":\"Bu, içerik ekibine yönelik bir not; müşteriye gösterilecek metinden çıkarılmalı. Ayrıca 4.417 TL teyit edilmiş bir taksit tutarı değil.\"},{\"alinti\":\"Renk ve stok durumu için Kuzeyhat mağazalarına veya dijital kanallarına başvurabilirsiniz.\",\"sorun\":\"Ürün kartı, stok bilgisinin bu kanallardan alınabileceğini belirtmiyor; yönlendirme doğrulanmalı.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 901,
+    "completion_tokens": 778,
+    "total_tokens": 1679,
+    "completion_tokens_details": {
+      "reasoning_tokens": 516
+    }
+  }
+}

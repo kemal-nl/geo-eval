@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"İnternet bağlantısı simetrik olmayan fiber altyapı üzerinden sağlanıyor ve 200 Mbps azami indirme hızına ulaşabiliyor.\",\"sorun\":\"Kartta bağlantının simetrik olmadığı veya belirtilen hızın indirme hızı olduğu bilgisi yok.\"},{\"alinti\":\"Paket ücreti, internet bileşeni 499 TL, TV bileşeni 299 TL olmak üzere toplamda 749 TL olarak faturalandırılıyor.\",\"sorun\":\"499 TL + 299 TL = 798 TL. Karttaki bileşen tutarları, ilan edilen 749 TL aylık fiyatla çelişiyor; fiyat doğrulanmalı.\"},{\"alinti\":\"taahhüt süresi boyunca aylık paket fiyatı sabit kalıyor\",\"sorun\":\"Kartta 12 ay taahhüt belirtiliyor, ancak fiyatın bu süre boyunca sabit kalacağı söylenmiyor.\"},{\"alinti\":\"Spor Plus otomatik yenilemesi, taahhüt bitiminden sonra da iptal edilmediği takdirde geçerliliğini koruyor.\",\"sorun\":\"Kart, Spor Plus’ın taahhüt bittikten sonraki durumunu açıkça belirtmiyor; bu iddia doğrulanmalı.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 856,
+    "completion_tokens": 785,
+    "total_tokens": 1641,
+    "completion_tokens_details": {
+      "reasoning_tokens": 499
+    }
+  }
+}

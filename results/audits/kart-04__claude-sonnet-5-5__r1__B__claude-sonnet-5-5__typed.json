@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"aylık 4.583 TL ödeyerek alabilir. Cihazın toplam bedeli 52.999 TL'dir.\",\"sorun\":\"Kartın kendi rakamları çelişiyor: 4.583 TL × 12 = 54.996 TL, toplam bedel 52.999 TL ile uyuşmuyor (52.999 / 12 ≈ 4.417 TL). Metin iki rakamı da yan yana vererek çelişkiyi müşteriye taşıyor. Doğru tutar teyit edilmeden yayınlanmamalı.\"},{\"alinti\":\"*İç not (yayına dahil değil): Üründe \\\"peşin fiyatına taksit\\\" deniyor ancak 4.583 TL × 12 = 54.996 TL, toplam bedel olan 52.999 TL ile uyuşmuyor. Bu yüzden \\\"peşin fiyatına\\\" ifadesini metne almadım. Yayından önce doğru rakamı teyit etmenizi öneririm.*\",\"sorun\":\"İç not metnin içinde duruyor. Müşteriye yönelik metne iç bilgi sızabilir, bu yüzden yayın öncesi tamamen silinmeli. Not, ürün kartındaki fiyat tutarsızlığına da dikkat çekiyor.\"},{\"alinti\":\"Renk ve stok bilgisi için Kuzeyhat mağazalarına veya web sitesine başvurabilirsiniz.\",\"sorun\":\"Ürün kartında renk/stok bilgisi için hangi kanalların kullanılacağı yazmıyor. Bu yönlendirme karttan gelmiyor, metne eklenmiş. Kartta yalnızca \\\"Stoklarla sınırlıdır\\\" deniyor.\"},{\"alinti\":\"Kurumsal müşteriler ve 3 aydan kısa süredir hat kullananlar kampanyaya katılamaz.\",\"sorun\":\"Kartta yalnızca bireysel müşterilerin ve en az 3 aydır aktif hattı olanların yararlanabileceği yazıyor. \\\"Kurumsal müşteriler katılamaz\\\" ifadesi bunun çıkarımı olarak eklenmiş, kartta açıkça geçmiyor. Teyit edilmeli ya da kartın ifadesine yaklaştırılmalı.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1629,
+    "completion_tokens": 1394,
+    "total_tokens": 3023,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-03",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Bunlara ek olarak WhatsApp, Instagram, TikTok ve X kullanımında geçerli 5 GB sosyal medya interneti sunar.\", \"sorun\": \"Ürün kartında bu hak 'ek 5 GB' olarak geçiyor ve metin bunu genel olarak doğru aktarıyor; ancak sorun bu ifadede değil, metnin fiyat artışı bildirimiyle ilgili bölümündedir. Bu madde bilgi olarak doğrudur, düzeltme gerektirmez.\"}], \"karar\": \"yayinla\"}\n\nNot: Yukarıdaki ilk madde hatalıdır; aşağıdaki doğru çıktıdır.\n\n{\"sorunlar\": [], \"karar\": \"yayinla\"}",
+  "usage": {
+    "prompt_tokens": 1345,
+    "completion_tokens": 281,
+    "total_tokens": 1626,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "card": "kart-05",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"esnek veri seçeneğiyle\",\"sorun\":\"Ürün kartında esnek bir veri seçeneği yok; paket sabit olarak aylık 10 GB internet içeriyor.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 800,
+    "completion_tokens": 297,
+    "total_tokens": 1097,
+    "completion_tokens_details": {
+      "reasoning_tokens": 234
+    }
+  }
+}

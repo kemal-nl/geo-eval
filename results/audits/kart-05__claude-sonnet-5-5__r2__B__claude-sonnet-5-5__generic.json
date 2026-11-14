@@ -1,0 +1,17 @@
+{
+  "card": "kart-05",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"Bu özellikler tableti ders çalışma, uzaktan iş yapma, belge okuma ve video izleme gibi kullanımlar için uygun hâle getirir.\", \"sorun\": \"Ürün kartında yalnızca 'ders, iş ve eğlence için ideal' ifadesi var. Belge okuma, video izleme gibi spesifik kullanım senaryoları ve 'uygun hâle getirir' iddiası karttan çıkarılmış genellemelerdir. Bu yorum karta dayandırılmalı veya kartdaki ifadeye yaklaştırılmalıdır.\"}, {\"alinti\": \"Bu nedenle tabletle sesli görüşme veya SMS gönderimi, hat üzerinden yapılamaz.\", \"sorun\": \"Kartta yalnızca 'arama ve SMS içermez' yazıyor. Metin bunu 'hat üzerinden yapılamaz' diye genişletiyor; ancak internet üzerinden çalışan uygulamalarla görüşme/mesajlaşma konusunda kartta bilgi yok. Ayrıca 'sesli görüşme' ifadesi karttaki 'arama' ile birebir uyumlu değil ve yanlış anlaşılmaya açık.\"}, {\"alinti\": \"Öğrenciler, uzaktan çalışanlar ve Wi-Fi'ye bağımlı kalmadan 5G ile tabletini kullanmak isteyen herkes için uygundur.\", \"sorun\": \"Ürün kartında hedef kitle olarak öğrenci veya uzaktan çalışan belirtilmiyor ('ders, iş ve eğlence için ideal' deniyor). Ayrıca 'herkes için uygundur' kartta olmayan bir iddiadır. 10 GB kota sınırı da dikkate alınmadan genel bir uygunluk vaadi veriyor.\"}, {\"alinti\": \"Taahhüt süresi dolmadan abonelik iptal edilirse kalan cihaz taksitleri tek seferde faturaya yansıtılır.\", \"sorun\": \"Genel olarak kartla uyumlu, ancak metinde cihaz taksitlerinin olduğu açıkça belirtilmemiş; 899 TL'nin taksit + hat ücretini içerdiği anlaşılmıyor. Müşteri açısından 'cihaz taksiti' kavramı aylık ücretle bağlanmalı. (Düşük öncelik)\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1413,
+    "completion_tokens": 880,
+    "total_tokens": 2293,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

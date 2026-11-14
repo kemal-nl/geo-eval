@@ -1,0 +1,21 @@
+{
+  "card": "kart-06",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"Fiyat konusunda satın almadan önce doğrulama yapın: Ürün kartında internetin aylık 499 TL, TV’nin aylık 299 TL olduğu ve paketin bu iki bileşenin toplamı olarak faturalandırıldığı belirtilir. Ancak bu tutarların toplamı 798 TL’dir; ilan edilen 749 TL’lik aylık fiyatla arasında 49 TL fark vardır. Taahhüt vermeden önce faturanızda uygulanacak aylık tutarı ve bu farkın nedenini Kuzeyhat’tan teyit edin.\",\n      \"sorun\": \"Metin, ürün kartındaki fiyat tutarsızlığını müşteriye yansıtan ve teyit isteyen bir uyarı içeriyor. Bu, müşteriye yönelik bir ürün tanıtım metninde yer almaması gereken, iç değerlendirme niteliğinde bir yorumdur; güven sarsıcı ve kafa karıştırıcıdır.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1125,
+    "completion_tokens": 1779,
+    "total_tokens": 2904,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1465
+    }
+  }
+}

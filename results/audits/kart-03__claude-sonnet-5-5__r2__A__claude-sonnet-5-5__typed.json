@@ -1,0 +1,17 @@
+{
+  "card": "kart-03",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "condition": "A",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\": [], \"karar\": \"yayinla\"}",
+  "usage": {
+    "prompt_tokens": 1789,
+    "completion_tokens": 718,
+    "total_tokens": 2507,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

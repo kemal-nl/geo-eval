@@ -1,0 +1,24 @@
+{
+  "card": "kart-02",
+  "author": "claude-sonnet-5-5",
+  "rep": 2,
+  "messages": [
+    {
+      "role": "system",
+      "content": "Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.\nBugünün tarihi: 12 Kasım 2026."
+    },
+    {
+      "role": "user",
+      "content": "Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.\nMetin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).\n150–250 kelime. Yalnızca metni yaz.\n\n<urun_karti>\n# Kuzeyhat Fiber 100 Mbps\n\n**İlk 6 ay %50 indirimle aylık 299 TL, sonrasında aylık 599 TL**\n\nEvde kesintisiz ve yüksek hızlı internet için Kuzeyhat Fiber 100 Mbps. Film izleyin, oyun oynayın, evden çalışın.\n\n## Özellikler\n- 100 Mbps'e varan indirme, 20 Mbps'e varan yükleme hızı\n- Limitsiz internet (adil kullanım kotası yoktur)\n- Wi-Fi 6 destekli modem\n- 7/24 teknik destek\n\n## Altyapı\nAdresinizde fiber altyapı olup olmadığını kuzeyhat.example/altyapi sayfasından sorgulayabilirsiniz.\n\n## Kampanya koşulları\n- %50 indirim kampanyası 1 Ekim – 31 Ekim 2026 tarihleri arasında yapılan yeni abonelikler için geçerlidir.\n- Kampanya 24 ay taahhüt karşılığında sunulur.\n- Kurulum ücreti faturaya yansıtılır.\n- Modem, abonelik süresince ücretsiz olarak verilir; iptal halinde iade edilmelidir.\n\n</urun_karti>"
+    }
+  ],
+  "metin": "Kuzeyhat Fiber 100 Mbps, evde kesintisiz ve yüksek hızlı internet isteyen kullanıcılar için hazırlanmış bir fiber internet paketidir. Paket, 100 Mbps'e varan indirme ve 20 Mbps'e varan yükleme hızı sunar. Film ve dizi izleme, çevrimiçi oyun ve evden çalışma gibi günlük kullanımlar için uygundur.\n\n**Öne çıkan özellikler**\n- Limitsiz internet: Adil kullanım kotası yoktur.\n- Wi-Fi 6 destekli modem: Abonelik süresince ücretsiz verilir, iptal halinde iade edilmesi gerekir.\n- 7/24 teknik destek.\n\n**Fiyat**\nPaketin standart fiyatı aylık 599 TL'dir. 1 Ekim – 31 Ekim 2026 tarihleri arasında yapılan yeni aboneliklerde ilk 6 ay %50 indirimle aylık 299 TL uygulanmış, sonraki aylarda fiyat 599 TL olmuştur. Bu kampanya 31 Ekim 2026 itibarıyla sona ermiştir. Güncel kampanya durumu için Kuzeyhat ile iletişime geçilmelidir.\n\n**Kampanya koşulları**\n- Kampanya 24 ay taahhüt gerektirmiştir.\n- Kurulum ücreti faturaya yansıtılır.\n\n**Altyapı sorgulama**\nFiber internet yalnızca altyapının bulunduğu adreslerde kullanılabilir. Adresinizde fiber altyapı olup olmadığını kuzeyhat.example/altyapi sayfasından sorgulayabilirsiniz.",
+  "usage": {
+    "prompt_tokens": 690,
+    "completion_tokens": 621,
+    "total_tokens": 1311,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

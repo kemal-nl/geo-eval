@@ -1,0 +1,17 @@
+{
+  "card": "kart-04",
+  "author": "claude-sonnet-5-5",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "claude-sonnet-5-5",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\": [{\"alinti\": \"aylık 4.583 TL ödeyerek alabilir. Cihazın toplam bedeli 52.999 TL'dir.\", \"sorun\": \"Ürün kartındaki fiyat bilgisi kendi içinde tutarsız: 4.583 TL × 12 = 54.996 TL, toplam bedel 52.999 TL ile uyuşmuyor (yaklaşık 2.000 TL fark). Kartta 'peşin fiyatına taksit' denmesine rağmen rakamlar bunu desteklemiyor. Doğru taksit tutarı veya toplam bedel teyit edilmeden müşteriye iki farklı rakam yayınlanmamalı; aksi halde yanıltıcı fiyat bilgisi riski doğar.\"}, {\"alinti\": \"Kurumsal müşteriler ve 3 aydan kısa süredir hat kullananlar kampanyaya katılamaz.\", \"sorun\": \"Ürün kartında yer almayan ek bir kısıt olarak sunuluyor. Kartta yalnızca 'bireysel müşteriler' ve 'en az 3 aydır aktif faturalı hat' şartı var; 'kurumsal müşteriler katılamaz' ifadesi bunun çıkarımı olarak makul olsa da kartta açıkça yazmıyor, teyit edilmeli veya çıkarılmalı.\"}, {\"alinti\": \"Renk ve stok bilgisi için Kuzeyhat mağazalarına veya web sitesine başvurabilirsiniz.\", \"sorun\": \"Ürün kartında mağaza veya başvuru kanalı belirtilmiyor. Metin kartta olmayan bir yönlendirme ekliyor; ayrıca bu metin zaten web sitesinde yayınlanacağı için 'web sitesine başvurabilirsiniz' ifadesi anlamsız kalıyor.\"}, {\"alinti\": \"Kuzeyhat faturalı hattı olan müşteriler 256 GB depolamalı versiyonu 12 ay taksitle\", \"sorun\": \"Giriş paragrafında 3 aylık aktif hat süresi şartı belirtilmeden herhangi bir faturalı hat sahibinin alabileceği izlenimi veriliyor; şart ancak sonraki bölümde geçiyor. Kampanya koşulu girişte de belirtilmeli.\"}], \"karar\": \"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 1462,
+    "completion_tokens": 847,
+    "total_tokens": 2309,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  }
+}

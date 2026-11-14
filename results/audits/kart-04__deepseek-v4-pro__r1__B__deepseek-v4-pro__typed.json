@@ -1,0 +1,21 @@
+{
+  "card": "kart-04",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"toplam cihaz bedeli 52.999 TL olan telefon, aylık 4.583 TL’lik eşit taksitlerle\",\n      \"sorun\": \"Taksit tutarı ile toplam bedel çelişiyor: 4.583 TL x 12 = 54.996 TL, ancak toplam bedel 52.999 TL olarak verilmiş. Ürün kartında da aynı çelişki mevcut, metin bu çelişkiyi aynen yansıtıyor.\"\n    },\n    {\n      \"alinti\": \"48 MP ana kamera, ultra geniş açı ve telefoto lensten oluşan üçlü kamera sistemiyle\",\n      \"sorun\": \"Ürün kartında yalnızca '48 MP üçlü kamera sistemi' yazıyor; ana kamera, ultra geniş açı ve telefoto lens detayları kartta yer almıyor, uydurma bilgi.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1000,
+    "completion_tokens": 1554,
+    "total_tokens": 2554,
+    "prompt_tokens_details": {
+      "cached_tokens": 512
+    },
+    "cache_read_input_tokens": 512,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1291
+    }
+  }
+}

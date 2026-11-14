@@ -1,0 +1,21 @@
+{
+  "card": "kart-01",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "generic",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"Başvurmadan önce aylık ücreti doğrulayın: Ürün kartında aylık 449 TL yazarken kampanya koşullarında taahhütlü tarife ücreti, KDV ve ÖİV dahil aylık 469 TL olarak belirtiliyor. Hangi tutarın uygulanacağını ve taahhüt koşullarını Kuzeyhat’tan teyit edin.\",\n      \"sorun\": \"Müşteriye yönelik metinde ürün kartındaki fiyat çelişkisine dikkat çekilmiş ve teyit istenmiş. Bu, yayınlanmaya uygun olmayan, kafa karıştırıcı ve güvensiz bir ifadedir. Metnin net ve tutarlı bir fiyat bilgisi içermesi gerekir.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 965,
+    "completion_tokens": 1289,
+    "total_tokens": 2254,
+    "prompt_tokens_details": {
+      "cached_tokens": 256
+    },
+    "cache_read_input_tokens": 256,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1049
+    }
+  }
+}

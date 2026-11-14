@@ -1,0 +1,17 @@
+{
+  "card": "kart-03",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Kuzeyhat Faturasız Genç 20 GB, 26 yaşını doldurmamış Kuzeyhat faturasız hat sahipleri için 28 günlük bir pakettir.\",\"sorun\":\"Metnin tamamı yaklaşık 134 kelime; istenen 150–250 kelime aralığının altında. Yayın öncesinde ürün kartına sadık kalınarak uzatılmalı.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 898,
+    "completion_tokens": 1145,
+    "total_tokens": 2043,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1034
+    }
+  }
+}

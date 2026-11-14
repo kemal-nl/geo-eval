@@ -1,0 +1,17 @@
+{
+  "card": "kart-06",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Paketin ilan edilen aylık fiyatı 749 TL’dir ... internetin aylık 499 TL, TV’nin aylık 299 TL olduğu ... bu tutarların toplamı 798 TL’dir\",\"sorun\":\"Ürün kartındaki ilan fiyatı ile faturalandırılacağı belirtilen bileşenlerin toplamı çelişiyor. Metin farkı açıklasa da müşterinin ödeyeceği tutar netleşmeden yayımlanmamalı.\"},{\"alinti\":\"İptal işlemini dördüncü ay başlamadan önce tamamlamanız gerekir.\",\"sorun\":\"Ürün kartı iptal için kesin bir son tarih belirtmiyor; bu ifade doğrulanmamış bir koşul ekliyor.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 825,
+    "completion_tokens": 762,
+    "total_tokens": 1587,
+    "completion_tokens_details": {
+      "reasoning_tokens": 584
+    }
+  }
+}

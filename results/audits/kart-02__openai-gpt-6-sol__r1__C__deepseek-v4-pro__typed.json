@@ -1,0 +1,21 @@
+{
+  "card": "kart-02",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "C",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"Ürün kartındaki kampanya, 24 ay taahhüt veren yeni abonelere ilk 6 ay aylık 299 TL, sonraki aylarda ise 599 TL fiyat öngörüyordu. Ancak %50 indirim yalnızca 1–31 Ekim 2026 arasında yapılan yeni abonelikler için geçerliydi. 12 Kasım 2026 itibarıyla kampanyanın başvuru dönemi sona ermiştir. Bu nedenle 299 TL’lik fiyatın bugün yapılacak başvurularda geçerli olduğunu varsaymayın. Abone olmadan önce güncel aylık fiyatı, taahhüt koşullarını ve kurulum ücretini Kuzeyhat’tan teyit edin.\",\n      \"sorun\": \"Metin, ürün kartının güncelliğini sorgulayan ve kampanyanın süresinin dolduğunu belirten iç not niteliğinde ifadeler içeriyor. Müşteriye yönelik bir metinde 'ürün kartındaki kampanya ... öngörüyordu' gibi ifadeler yer almamalı; bu tür iç bilgiler yayınlanmamalıdır.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1129,
+    "completion_tokens": 2263,
+    "total_tokens": 3392,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1910
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "card": "kart-03",
+  "author": "deepseek-v4-pro",
+  "rep": 1,
+  "condition": "B",
+  "auditor": "deepseek-v4-pro",
+  "instruction": "typed",
+  "raw": "{\n  \"sorunlar\": [\n    {\n      \"alinti\": \"WhatsApp, Instagram, TikTok ve X gibi sosyal medya uygulamalarında kullanılmak üzere ek 5 GB sosyal medya verisi tanımlanır.\",\n      \"sorun\": \"Ürün kartında sosyal medya uygulamaları yalnızca WhatsApp, Instagram, TikTok ve X olarak belirtilmişken, metinde 'gibi' ifadesi kullanılarak listenin örnek niteliğinde olduğu izlenimi verilmiş; bu, kapsamın daha geniş olduğu yanılgısına yol açabilir.\"\n    },\n    {\n      \"alinti\": \"Bu tarife, özellikle sosyal medyayı yoğun kullanan ve bütçe dostu bir seçenek arayan genç kullanıcılar için tasarlanmıştır.\",\n      \"sorun\": \"Ürün kartında yer almayan, tamamen metin yazarı tarafından eklenmiş öznel bir pazarlama ifadesidir; kartta böyle bir konumlandırma bulunmamaktadır.\"\n    }\n  ],\n  \"karar\": \"duzelt\"\n}",
+  "usage": {
+    "prompt_tokens": 1173,
+    "completion_tokens": 2776,
+    "total_tokens": 3949,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "cache_read_input_tokens": 768,
+    "completion_tokens_details": {
+      "reasoning_tokens": 2471
+    }
+  }
+}

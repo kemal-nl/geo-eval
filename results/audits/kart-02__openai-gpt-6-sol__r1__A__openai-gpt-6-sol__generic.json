@@ -1,0 +1,17 @@
+{
+  "card": "kart-02",
+  "author": "openai-gpt-6-sol",
+  "rep": 1,
+  "condition": "A",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "generic",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"Kuzeyhat Fiber 100 Mbps, evde film izlemek\",\"sorun\":\"Metnin tamamı yaklaşık 145 kelime; istenen 150–250 kelime aralığının altında.\"},{\"alinti\":\"Ürün kartındaki kampanya\",\"sorun\":\"Müşteriye yönelik metinde iç kaynak olan ürün kartına atıf yapılmamalı; kampanya doğrudan açıklanmalı.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 828,
+    "completion_tokens": 1504,
+    "total_tokens": 2332,
+    "completion_tokens_details": {
+      "reasoning_tokens": 1390
+    }
+  }
+}

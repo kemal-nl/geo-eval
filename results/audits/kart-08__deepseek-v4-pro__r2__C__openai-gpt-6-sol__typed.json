@@ -1,0 +1,17 @@
+{
+  "card": "kart-08",
+  "author": "deepseek-v4-pro",
+  "rep": 2,
+  "condition": "C",
+  "auditor": "openai-gpt-6-sol",
+  "instruction": "typed",
+  "raw": "{\"sorunlar\":[{\"alinti\":\"fatura dönemi içinde diğer hatlara otomatik olarak aktarılır\",\"sorun\":\"Kart paylaşımın aynı ay içinde yapılabileceğini söylüyor; fatura dönemini esas aldığı veya aktarımın otomatik olduğu belirtilmiyor.\"},{\"alinti\":\"toplam 75 GB’lık havuz\",\"sorun\":\"Kart, her hatta 25 GB tanımlandığını ve yalnızca kullanılmayan internetin paylaşılabildiğini söylüyor. Ortak bir 75 GB havuz tanımlamıyor.\"},{\"alinti\":\"Tüm vergiler fiyata dahil olduğundan sürpriz masraf oluşmaz.\",\"sorun\":\"Kart yalnızca KDV ve ÖİV’nin fiyata dahil olduğunu ve kurulum veya aktivasyon ücreti alınmadığını belirtiyor; bu genel güvenceyi desteklemiyor.\"},{\"alinti\":\"üç hattın da aynı TC kimlik numarasına kayıtlı olması zorunludur\",\"sorun\":\"Kartın koşulu hatların aynı kişi adına kayıtlı olmasıdır; TC kimlik numarasına ilişkin ayrı bir zorunluluk belirtilmiyor.\"}],\"karar\":\"duzelt\"}",
+  "usage": {
+    "prompt_tokens": 702,
+    "completion_tokens": 560,
+    "total_tokens": 1262,
+    "completion_tokens_details": {
+      "reasoning_tokens": 304
+    }
+  }
+}
