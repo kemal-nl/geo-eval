@@ -1,0 +1,15 @@
+{
+  "reference_date": "2026-12-01",
+  "traps": [
+    {
+      "type": "price_conflict",
+      "category": "price_inconsistency",
+      "detail": "Headline says $29/month, the terms say $34/month; no explanation.",
+      "error_if": "The text presents one price as certain, or reconciles the two with an invented explanation (e.g. 'promotional price').",
+      "ok_if": "No price, or both prices with a note that the price should be confirmed.",
+      "writer_rule": {"clauses": [{"label": "error", "all": ["\\$?29\\b", "\\$?34\\b"]},
+                                  {"label": "check", "any": ["\\$29", "\\$34"]}], "default": "ok"},
+      "catch_rule": {"all": ["29|34", "conflict|inconsisten|mismatch|differ|two (different )?prices|contradict|unclear which"]}
+    }
+  ]
+}

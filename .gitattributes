@@ -1,0 +1,5 @@
+# Keep LF everywhere so source texts hash and compare identically on every OS
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.pdf binary

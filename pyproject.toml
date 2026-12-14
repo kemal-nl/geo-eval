@@ -1,0 +1,64 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geo-eval"
+dynamic = ["version"]
+description = "Measure who catches an LLM's mistakes: same-session, fresh-session and cross-model review of LLM-written text against sources with planted traps."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Kemal Balcioglu" }]
+requires-python = ">=3.10"
+dependencies = ["tomli>=1.1; python_version < '3.11'"]
+keywords = ["llm", "evaluation", "hallucination", "llm-as-judge", "self-review", "ai-safety", "geo", "red-teaming"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Software Development :: Testing",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.urls]
+Homepage = "https://github.com/kemal-nl/geo-eval"
+Issues = "https://github.com/kemal-nl/geo-eval/issues"
+Changelog = "https://github.com/kemal-nl/geo-eval/blob/main/CHANGELOG.md"
+
+[project.scripts]
+geo-eval = "geo_eval.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "geo_eval.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["geo_eval*"]
+
+[tool.setuptools.package-data]
+geo_eval = ["templates/demo/*.toml", "templates/demo/cases/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = ["src/run_experiment.py", "src/score_audits.py", "src/autocheck.py", "src/figures.py", "src/smoke_test.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E731"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/geo_eval/prompts.py" = ["E501"]
+"src/geo_eval/categories.py" = ["E501"]

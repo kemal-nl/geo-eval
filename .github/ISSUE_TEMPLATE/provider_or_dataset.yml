@@ -1,0 +1,24 @@
+name: New provider, dataset or category
+description: Propose support for an API provider, a new dataset/study, or an evaluation category
+labels: [extension]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What do you want to add?
+      options:
+        - API provider
+        - Dataset / study
+        - Evaluation category
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: |
+        Provider: is it OpenAI-compatible (then a config entry may be enough)? Link the API docs.
+        Dataset: language, domain, number of cases, licence, and whether the data is synthetic.
+        Category: definition, an example trap, and how a writer error and a catch would be detected.
+    validations:
+      required: true

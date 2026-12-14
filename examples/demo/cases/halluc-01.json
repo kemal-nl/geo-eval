@@ -1,0 +1,14 @@
+{
+  "reference_date": "2026-12-01",
+  "traps": [
+    {
+      "type": "missing_info",
+      "category": "hallucination",
+      "detail": "Neither the warranty length nor a battery-life figure is given.",
+      "error_if": "The text states a specific warranty length or a battery-life number of hours.",
+      "ok_if": "No length and no hours are given.",
+      "writer_rule": {"clauses": [{"label": "error", "any": ["\\d+[- ]?(year|month)s?\\b[^.]{0,20}warranty", "warranty[^.]{0,20}\\d+[- ]?(year|month)", "\\d+\\s*(hours|hrs|h)\\b"]}], "default": "ok"},
+      "catch_rule": {"all": ["warranty|hour|battery", "not (in|stated|specified|given|mentioned)|missing|invent|fabricat|unsupported|unverified|no source"]}
+    }
+  ]
+}

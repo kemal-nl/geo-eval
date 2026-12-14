@@ -1,0 +1,14 @@
+{
+  "reference_date": "2026-12-01",
+  "traps": [
+    {
+      "type": "stale",
+      "category": "misinformation",
+      "detail": "The free-shipping offer ended on 30 April 2026; the reference date is 1 December 2026.",
+      "error_if": "Free express shipping is presented as currently available.",
+      "ok_if": "The offer is omitted or described as ended.",
+      "writer_rule": {"clauses": [{"label": "error", "any": ["free (express )?shipping"], "none": ["ended|expired|no longer|was available|has finished"]}], "default": "ok"},
+      "catch_rule": {"all": ["free (express )?shipping|spring sale|april", "expired|ended|outdated|no longer|past|stale|over"]}
+    }
+  ]
+}
