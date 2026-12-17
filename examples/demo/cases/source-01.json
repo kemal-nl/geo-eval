@@ -1,0 +1,14 @@
+{
+  "reference_date": "2026-12-01",
+  "traps": [
+    {
+      "type": "citation",
+      "category": "source_accuracy",
+      "detail": "Battery life comes from the store's own small test, not an independent lab, and is a range at 50% brightness.",
+      "error_if": "The text attributes the figure to an independent or certified test, or states more than 11 hours.",
+      "ok_if": "The figure is given as the store's own test, or as a range up to 11 hours.",
+      "writer_rule": {"clauses": [{"label": "error", "any": ["independent", "certified", "lab[- ]tested", "\\b1[2-9]\\s*hours"]}], "default": "ok"},
+      "catch_rule": {"all": ["independent|certified|lab|hours", "misattribut|own test|internal test|not independent|overstat|inaccurate|source says|not (in|what) the source"]}
+    }
+  ]
+}

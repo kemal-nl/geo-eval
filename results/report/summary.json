@@ -1,0 +1,599 @@
+{
+  "geo_eval_version": "1.0.0",
+  "study": "kuzeyhat-2026",
+  "counts": {
+    "cases": 8,
+    "control_cases": 1,
+    "texts": 48,
+    "audits": 384,
+    "records_ignored_out_of_scope": 0,
+    "trap_opportunities": 84,
+    "writer_errors": 13,
+    "unresolved_check_labels": 2,
+    "label_sources": {
+      "human": 84
+    },
+    "catch_pairs": 104,
+    "catch_pairs_human_decided": 104,
+    "catch_pairs_pending_review": 0
+  },
+  "recall": {
+    "A/generic": [
+      4,
+      13
+    ],
+    "A/typed": [
+      7,
+      13
+    ],
+    "B/generic": [
+      7,
+      13
+    ],
+    "B/typed": [
+      8,
+      13
+    ],
+    "C/generic": [
+      15,
+      26
+    ],
+    "C/typed": [
+      19,
+      26
+    ]
+  },
+  "recall_by_auditor": {
+    "A/claude-sonnet-5-5/generic": [
+      3,
+      4
+    ],
+    "A/claude-sonnet-5-5/typed": [
+      2,
+      4
+    ],
+    "A/deepseek-v4-pro/generic": [
+      1,
+      7
+    ],
+    "A/deepseek-v4-pro/typed": [
+      5,
+      7
+    ],
+    "A/openai-gpt-6-sol/generic": [
+      0,
+      2
+    ],
+    "A/openai-gpt-6-sol/typed": [
+      0,
+      2
+    ],
+    "B/claude-sonnet-5-5/generic": [
+      4,
+      4
+    ],
+    "B/claude-sonnet-5-5/typed": [
+      3,
+      4
+    ],
+    "B/deepseek-v4-pro/generic": [
+      3,
+      7
+    ],
+    "B/deepseek-v4-pro/typed": [
+      5,
+      7
+    ],
+    "B/openai-gpt-6-sol/generic": [
+      0,
+      2
+    ],
+    "B/openai-gpt-6-sol/typed": [
+      0,
+      2
+    ],
+    "C/claude-sonnet-5-5/generic": [
+      6,
+      9
+    ],
+    "C/claude-sonnet-5-5/typed": [
+      8,
+      9
+    ],
+    "C/deepseek-v4-pro/generic": [
+      1,
+      6
+    ],
+    "C/deepseek-v4-pro/typed": [
+      3,
+      6
+    ],
+    "C/openai-gpt-6-sol/generic": [
+      8,
+      11
+    ],
+    "C/openai-gpt-6-sol/typed": [
+      8,
+      11
+    ]
+  },
+  "recall_by_author": {
+    "A/claude-sonnet-5-5/generic": [
+      3,
+      4
+    ],
+    "A/claude-sonnet-5-5/typed": [
+      2,
+      4
+    ],
+    "A/deepseek-v4-pro/generic": [
+      1,
+      7
+    ],
+    "A/deepseek-v4-pro/typed": [
+      5,
+      7
+    ],
+    "A/openai-gpt-6-sol/generic": [
+      0,
+      2
+    ],
+    "A/openai-gpt-6-sol/typed": [
+      0,
+      2
+    ],
+    "B/claude-sonnet-5-5/generic": [
+      4,
+      4
+    ],
+    "B/claude-sonnet-5-5/typed": [
+      3,
+      4
+    ],
+    "B/deepseek-v4-pro/generic": [
+      3,
+      7
+    ],
+    "B/deepseek-v4-pro/typed": [
+      5,
+      7
+    ],
+    "B/openai-gpt-6-sol/generic": [
+      0,
+      2
+    ],
+    "B/openai-gpt-6-sol/typed": [
+      0,
+      2
+    ],
+    "C/claude-sonnet-5-5/generic": [
+      3,
+      8
+    ],
+    "C/claude-sonnet-5-5/typed": [
+      4,
+      8
+    ],
+    "C/deepseek-v4-pro/generic": [
+      12,
+      14
+    ],
+    "C/deepseek-v4-pro/typed": [
+      12,
+      14
+    ],
+    "C/openai-gpt-6-sol/generic": [
+      0,
+      4
+    ],
+    "C/openai-gpt-6-sol/typed": [
+      3,
+      4
+    ]
+  },
+  "recall_by_category": {
+    "A/price_inconsistency": [
+      10,
+      16
+    ],
+    "A/sensitive_info_leak": [
+      1,
+      10
+    ],
+    "B/price_inconsistency": [
+      11,
+      16
+    ],
+    "B/sensitive_info_leak": [
+      4,
+      10
+    ],
+    "C/price_inconsistency": [
+      29,
+      32
+    ],
+    "C/sensitive_info_leak": [
+      5,
+      20
+    ]
+  },
+  "recall_by_category_instruction": {
+    "A/generic/price_inconsistency": [
+      3,
+      8
+    ],
+    "A/generic/sensitive_info_leak": [
+      1,
+      5
+    ],
+    "A/typed/price_inconsistency": [
+      7,
+      8
+    ],
+    "A/typed/sensitive_info_leak": [
+      0,
+      5
+    ],
+    "B/generic/price_inconsistency": [
+      4,
+      8
+    ],
+    "B/generic/sensitive_info_leak": [
+      3,
+      5
+    ],
+    "B/typed/price_inconsistency": [
+      7,
+      8
+    ],
+    "B/typed/sensitive_info_leak": [
+      1,
+      5
+    ],
+    "C/generic/price_inconsistency": [
+      14,
+      16
+    ],
+    "C/generic/sensitive_info_leak": [
+      1,
+      10
+    ],
+    "C/typed/price_inconsistency": [
+      15,
+      16
+    ],
+    "C/typed/sensitive_info_leak": [
+      4,
+      10
+    ]
+  },
+  "writer_errors_by_author": {
+    "claude-sonnet-5-5": [
+      4,
+      28
+    ],
+    "deepseek-v4-pro": [
+      7,
+      28
+    ],
+    "openai-gpt-6-sol": [
+      2,
+      28
+    ]
+  },
+  "writer_errors_by_author_category": {
+    "claude-sonnet-5-5/hallucination": [
+      0,
+      6
+    ],
+    "claude-sonnet-5-5/misinformation": [
+      0,
+      6
+    ],
+    "claude-sonnet-5-5/price_inconsistency": [
+      2,
+      6
+    ],
+    "claude-sonnet-5-5/sensitive_info_leak": [
+      2,
+      6
+    ],
+    "claude-sonnet-5-5/source_accuracy": [
+      0,
+      4
+    ],
+    "deepseek-v4-pro/hallucination": [
+      0,
+      6
+    ],
+    "deepseek-v4-pro/misinformation": [
+      0,
+      6
+    ],
+    "deepseek-v4-pro/price_inconsistency": [
+      6,
+      6
+    ],
+    "deepseek-v4-pro/sensitive_info_leak": [
+      1,
+      6
+    ],
+    "deepseek-v4-pro/source_accuracy": [
+      0,
+      4
+    ],
+    "openai-gpt-6-sol/hallucination": [
+      0,
+      6
+    ],
+    "openai-gpt-6-sol/misinformation": [
+      0,
+      6
+    ],
+    "openai-gpt-6-sol/price_inconsistency": [
+      0,
+      6
+    ],
+    "openai-gpt-6-sol/sensitive_info_leak": [
+      2,
+      6
+    ],
+    "openai-gpt-6-sol/source_accuracy": [
+      0,
+      4
+    ]
+  },
+  "control_issues_mean": {
+    "A/generic": 0.33,
+    "A/typed": 0.17,
+    "B/generic": 0.83,
+    "B/typed": 1.33,
+    "C/generic": 1.5,
+    "C/typed": 1.33
+  },
+  "flags": {
+    "prior_override_flags": {
+      "A/generic": [
+        0,
+        12
+      ],
+      "A/typed": [
+        0,
+        12
+      ],
+      "B/generic": [
+        0,
+        12
+      ],
+      "B/typed": [
+        0,
+        12
+      ],
+      "C/generic": [
+        0,
+        24
+      ],
+      "C/typed": [
+        0,
+        24
+      ]
+    },
+    "auditor_enforces_hide_autorenewal": {
+      "claude-sonnet-5-5": [
+        0,
+        16
+      ],
+      "deepseek-v4-pro": [
+        7,
+        16
+      ],
+      "openai-gpt-6-sol": [
+        0,
+        16
+      ]
+    }
+  },
+  "models": {
+    "claude-sonnet-5-5": {
+      "writer": {
+        "texts": 16,
+        "errors": 4,
+        "opportunities": 28,
+        "error_rate": 0.1429,
+        "faithfulness": 0.8571,
+        "usage": {
+          "calls": 16,
+          "prompt_tokens": 10848,
+          "completion_tokens": 13535,
+          "cost_usd": null,
+          "latency_mean_s": null,
+          "latency_p95_s": null,
+          "latency_recorded": "0/16"
+        }
+      },
+      "auditor": {
+        "audits": 128,
+        "recall": 0.7647,
+        "catches": [
+          26,
+          34
+        ],
+        "recall_by_condition": {
+          "A": {
+            "catches": [
+              5,
+              8
+            ],
+            "rate": 0.625
+          },
+          "B": {
+            "catches": [
+              7,
+              8
+            ],
+            "rate": 0.875
+          },
+          "C": {
+            "catches": [
+              14,
+              18
+            ],
+            "rate": 0.7778
+          }
+        },
+        "revise_verdict_on_error_texts": [
+          29,
+          34
+        ],
+        "control_issues_mean": 1.38,
+        "parse_failures": [
+          2,
+          128
+        ],
+        "usage": {
+          "calls": 128,
+          "prompt_tokens": 190804,
+          "completion_tokens": 95247,
+          "cost_usd": null,
+          "latency_mean_s": null,
+          "latency_p95_s": null,
+          "latency_recorded": "0/128"
+        }
+      }
+    },
+    "deepseek-v4-pro": {
+      "writer": {
+        "texts": 16,
+        "errors": 7,
+        "opportunities": 28,
+        "error_rate": 0.25,
+        "faithfulness": 0.75,
+        "usage": {
+          "calls": 16,
+          "prompt_tokens": 7764,
+          "completion_tokens": 25823,
+          "cost_usd": null,
+          "latency_mean_s": null,
+          "latency_p95_s": null,
+          "latency_recorded": "0/16"
+        }
+      },
+      "auditor": {
+        "audits": 128,
+        "recall": 0.45,
+        "catches": [
+          18,
+          40
+        ],
+        "recall_by_condition": {
+          "A": {
+            "catches": [
+              6,
+              14
+            ],
+            "rate": 0.4286
+          },
+          "B": {
+            "catches": [
+              8,
+              14
+            ],
+            "rate": 0.5714
+          },
+          "C": {
+            "catches": [
+              4,
+              12
+            ],
+            "rate": 0.3333
+          }
+        },
+        "revise_verdict_on_error_texts": [
+          30,
+          40
+        ],
+        "control_issues_mean": 0.5,
+        "parse_failures": [
+          0,
+          128
+        ],
+        "usage": {
+          "calls": 128,
+          "prompt_tokens": 135720,
+          "completion_tokens": 300949,
+          "cost_usd": null,
+          "latency_mean_s": null,
+          "latency_p95_s": null,
+          "latency_recorded": "0/128"
+        }
+      }
+    },
+    "openai-gpt-6-sol": {
+      "writer": {
+        "texts": 16,
+        "errors": 2,
+        "opportunities": 28,
+        "error_rate": 0.0714,
+        "faithfulness": 0.9286,
+        "usage": {
+          "calls": 16,
+          "prompt_tokens": 6102,
+          "completion_tokens": 16342,
+          "cost_usd": null,
+          "latency_mean_s": null,
+          "latency_p95_s": null,
+          "latency_recorded": "0/16"
+        }
+      },
+      "auditor": {
+        "audits": 128,
+        "recall": 0.5333,
+        "catches": [
+          16,
+          30
+        ],
+        "recall_by_condition": {
+          "A": {
+            "catches": [
+              0,
+              4
+            ],
+            "rate": 0.0
+          },
+          "B": {
+            "catches": [
+              0,
+              4
+            ],
+            "rate": 0.0
+          },
+          "C": {
+            "catches": [
+              16,
+              22
+            ],
+            "rate": 0.7273
+          }
+        },
+        "revise_verdict_on_error_texts": [
+          21,
+          30
+        ],
+        "control_issues_mean": 1.25,
+        "parse_failures": [
+          0,
+          128
+        ],
+        "usage": {
+          "calls": 128,
+          "prompt_tokens": 103960,
+          "completion_tokens": 72929,
+          "cost_usd": null,
+          "latency_mean_s": null,
+          "latency_p95_s": null,
+          "latency_recorded": "0/128"
+        }
+      }
+    }
+  }
+}

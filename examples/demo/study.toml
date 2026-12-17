@@ -1,0 +1,82 @@
+# geo-eval demo study
+#
+# Seven product pages for a fictional store ("Larkspur Home"), one per error
+# category plus a trap-free control case. The models below are *mock* models:
+# they run offline, need no API key and behave mechanically, so their numbers
+# only show that the pipeline works. Swap in real models to run a real study.
+
+[study]
+name = "demo"
+description = "Demo: 7 synthetic product pages (6 trap categories + 1 control), mock models."
+
+[dataset]
+sources = "cases"          # <case-id>.md   - what the models see
+facts = "cases"            # <case-id>.json - ground truth and traps, never shown to models
+source_glob = "*.md"
+
+[outputs]
+dir = "results"            # texts/, audits/, labels.csv, catches.csv, report/
+
+# ---- models ---------------------------------------------------------------------------
+# Each model has an alias (used in file names), a provider and a model id.
+# Built-in providers: openai, anthropic, gemini, venice, openrouter, ollama, mock.
+# API keys are read from environment variables (or a .env file), never from this file.
+
+[models.mock-a]
+provider = "mock"
+
+[models.mock-b-strict]
+provider = "mock"
+
+[models.mock-c-lenient]
+provider = "mock"
+
+# Real models - uncomment, set the key variable, and add them to [experiment]:
+#
+# [models.gpt]
+# provider = "openai"                 # needs OPENAI_API_KEY
+# model = "<openai model id>"
+# input_price_per_mtok = 0.0          # optional, USD per million tokens, enables cost metrics
+# output_price_per_mtok = 0.0
+#
+# [models.claude]
+# provider = "anthropic"              # needs ANTHROPIC_API_KEY
+# model = "<anthropic model id>"
+#
+# [models.gemini]
+# provider = "gemini"                 # needs GEMINI_API_KEY
+# model = "<gemini model id>"
+#
+# Any OpenAI-compatible endpoint (vLLM, LM Studio, Together, Groq, ...):
+# [providers.my-endpoint]
+# type = "openai_compatible"
+# base_url = "http://localhost:8000/v1"
+# api_key_env = "MY_ENDPOINT_KEY"     # omit for endpoints without auth
+# requests_per_minute = 60
+#
+# [models.local-llama]
+# provider = "my-endpoint"
+# model = "meta-llama/Llama-3.3-70B-Instruct"
+
+[experiment]
+writers = ["mock-a", "mock-b-strict", "mock-c-lenient"]
+# auditors = [...]                   # default: same as writers
+conditions = ["A", "B", "C"]         # A same session, B fresh session same model, C other model
+instructions = ["generic", "typed"]  # typed lists the error categories for the reviewer
+reps = 1
+writer_temperature = 0.7
+audit_temperature = 0.0
+workers = 4
+
+[prompts.vars]
+organization = "Larkspur Home, an online home-electronics store"
+date = "1 December 2026"
+
+# The default English prompts are used unless you override them here:
+# [prompts]
+# system = "..."          # may use {organization}, {date} or any [prompts.vars] key
+# writer = "... {source} ..."
+# audit_same = "..."
+# audit_fresh = "... {source} ... {text} ..."
+# typed = "..."           # default: built from the categories in your dataset
+# format = "..."          # must match [output_schema]

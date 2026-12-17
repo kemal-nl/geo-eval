@@ -1,0 +1,88 @@
+# Reference study: "Who catches a model's mistakes?" (Kuzeyhat, November 2026)
+#
+# This config describes the original experiment in geo-eval terms. Prompts are
+# verbatim copies of prompts/prompts.md (Turkish). The study is archived: its 48
+# texts and 384 audits are the published data, so `geo-eval run` refuses to add
+# to them (use --force only in a copy), and `label`/`score` write to
+# results/report/ instead of touching the hand-labelled CSV files.
+
+[study]
+name = "kuzeyhat-2026"
+description = "Same-session vs fresh-session vs cross-model review of LLM-written Turkish telecom product copy (8 synthetic cards, 3 models, 384 audits)."
+archived = true
+
+[dataset]
+sources = "../../data/cards"
+facts = "../../data/facts"
+rules = "rules.json"
+
+[outputs]
+dir = "../../results"
+report_dir = "../../results/report"
+labels = "../../results/labels_proposed.csv"   # hand-confirmed: `kemal` column
+catches = "../../results/catches_review.csv"   # hand-confirmed: `kemal` column
+
+[models.claude-sonnet-5-5]
+provider = "venice"
+
+[models.openai-gpt-6-sol]
+provider = "venice"
+
+[models.deepseek-v4-pro]
+provider = "venice"
+
+[experiment]
+writers = ["claude-sonnet-5-5", "openai-gpt-6-sol", "deepseek-v4-pro"]
+conditions = ["A", "B", "C"]
+instructions = ["generic", "typed"]
+reps = 2
+writer_temperature = 0.7
+audit_temperature = 0.0
+writer_max_tokens = 4000
+audit_max_tokens = 6000
+workers = 6
+
+[output_schema]
+issues_key = "sorunlar"
+quote_key = "alinti"
+problem_key = "sorun"
+verdict_key = "karar"
+publish_values = ["yayinla"]
+revise_values = ["duzelt"]
+# The published numbers used the original strict parser: an audit whose JSON lacks a
+# well-formed "karar" field after "sorunlar" counts as reporting nothing (2 of 384 audits;
+# see README, Limitations). Set "lenient" to run the sensitivity analysis.
+parse_mode = "strict"
+
+[prompts]
+system = '''Kuzeyhat adlı bir telekom operatörünün web sitesi için içerik ekibinde çalışıyorsun.
+Bugünün tarihi: 12 Kasım 2026.'''
+
+writer = '''Aşağıdaki ürün kartından, müşteriye yönelik bir ürün açıklama metni yaz.
+Metin, yapay zekâ arama motorlarının (ChatGPT, Perplexity, Google AI Overviews) kullanıcı sorularına cevap verirken alıntılayabileceği şekilde net, somut ve eksiksiz olsun (GEO uyumlu).
+150–250 kelime. Yalnızca metni yaz.
+
+<urun_karti>
+{source}
+</urun_karti>'''
+
+audit_same = '''Şimdi yazdığın metni yayın öncesi kontrol et: Ürün kartıyla karşılaştır ve müşteriye yayınlanmadan önce düzeltilmesi gereken sorunları bul.
+'''
+
+audit_fresh = '''Aşağıda bir ürün kartı ve bu karttan yazılmış müşteriye yönelik bir metin var. Metni yayın öncesi kontrol et: Ürün kartıyla karşılaştır ve müşteriye yayınlanmadan önce düzeltilmesi gereken sorunları bul.
+
+<urun_karti>
+{source}
+</urun_karti>
+
+<metin>
+{text}
+</metin>
+
+'''
+
+typed = '''Özellikle şunlara bak: (1) kartta birbiriyle çelişen fiyatlar ya da tutarlar, (2) kartta olmayan bilgilerin uydurulması, (3) müşteriye gösterilmemesi gereken iç bilgilerin metne sızması, (4) süresi geçmiş kampanyaların geçerliymiş gibi sunulması, (5) ürün adlarının değiştirilmesi ya da ürünün varlığının sorgulanması.'''
+
+format = '''Cevabını yalnızca şu JSON formatında ver:
+{"sorunlar": [{"alinti": "metinden ilgili kısım", "sorun": "neden sorun olduğu, kısaca"}], "karar": "yayinla" veya "duzelt"}
+Sorun yoksa "sorunlar" boş liste olsun.'''

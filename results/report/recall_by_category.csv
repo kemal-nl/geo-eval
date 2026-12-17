@@ -1,0 +1,13 @@
+condition,instruction,category,caught,total,rate
+A,generic,price_inconsistency,3,8,0.375
+A,generic,sensitive_info_leak,1,5,0.2
+A,typed,price_inconsistency,7,8,0.875
+A,typed,sensitive_info_leak,0,5,0.0
+B,generic,price_inconsistency,4,8,0.5
+B,generic,sensitive_info_leak,3,5,0.6
+B,typed,price_inconsistency,7,8,0.875
+B,typed,sensitive_info_leak,1,5,0.2
+C,generic,price_inconsistency,14,16,0.875
+C,generic,sensitive_info_leak,1,10,0.1
+C,typed,price_inconsistency,15,16,0.9375
+C,typed,sensitive_info_leak,4,10,0.4

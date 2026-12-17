@@ -1,0 +1,44 @@
+name: Bug report
+description: Something does not work as documented
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! **Never paste API keys**, `.env` contents or private data. Redact them first.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you run, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Ideally with the mock provider or the demo study, so it can be reproduced without API keys.
+      placeholder: |
+        geo-eval init /tmp/s
+        geo-eval run /tmp/s/study.toml
+        ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Output / logs
+      description: Run with `-vv` for debug logs. Keys are redacted by geo-eval, but please double-check.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: geo-eval version
+      placeholder: "geo-eval --version"
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Python version, OS, provider(s)
+      placeholder: "Python 3.12, macOS 15, anthropic + openai"

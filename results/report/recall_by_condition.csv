@@ -1,0 +1,7 @@
+condition,instruction,caught,total,rate
+A,generic,4,13,0.3077
+A,typed,7,13,0.5385
+B,generic,7,13,0.5385
+B,typed,8,13,0.6154
+C,generic,15,26,0.5769
+C,typed,19,26,0.7308

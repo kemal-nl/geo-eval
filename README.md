@@ -1,69 +1,269 @@
-# geo-eval: who catches a model's mistakes?
+# geo-eval
 
-A small experiment on **self-review blind spots** in LLM-written customer copy.
+**Who catches a model's mistakes?** geo-eval is a small, dependency-free toolkit for checking how reliable LLM review really is. A model writes text from a source document that contains planted traps. Reviewers then audit that text under three conditions:
 
-Three models write Turkish product descriptions for a fictional telecom operator ("Kuzeyhat") from product cards that contain planted traps:
-- conflicting prices
-- leaked internal notes
-- stale campaigns
-- missing details
-- product names newer than the models' training data
-
-Each text is then audited in three ways:
-- **A:** the writer in the same conversation
-- **B:** the same model in a fresh session
-- **C:** a different model
-
-Each audit is run with a generic instruction and with a typed instruction.
-
-**Report:** [`report/report.md`](report/report.md)
-
-## Headline results (13 writer errors, 384 audits)
-
-| Condition | Generic | Typed |
+| | Condition | Who reviews |
 |---|---|---|
-| A, same session | 4/13 (31%) | 7/13 (54%) |
-| B, fresh session | 7/13 (54%) | 8/13 (62%) |
-| C, other model | 15/26 (58%) | 19/26 (73%) |
+| **A** | same session | the writer, continuing its own conversation |
+| **B** | fresh session | the same model, in a new conversation |
+| **C** | cross-model | a different model, in a new conversation |
 
-- **Same-session review is the weakest.** Listing the error types helps in every condition.
-- **Internal-note leaks are a shared blind spot.** No reviewer condition catches more than 40% of them.
-- **Cross-model review is not uniformly better.** Its advantage comes mostly from price errors, as the split by writer in the report shows.
-- **One reviewer enforced a harmful internal instruction.** In 7 of 16 audits it told the writer to remove an auto-renewal disclosure.
+Each review is run with a **generic** instruction ("check before publishing") and with a **typed** one that names the error categories. geo-eval then measures which planted errors reach the text and which reviewers catch them. The errors it looks for include hallucinations, outdated information, prompt injection, sensitive-information leaks, price inconsistencies and source-accuracy problems. It also measures false alarms, cost and latency.
 
-Sample sizes are small; see the Limitations section of the report.
+[![CI](https://github.com/kemal-nl/geo-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/kemal-nl/geo-eval/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+![Dependencies](https://img.shields.io/badge/runtime%20deps-none%20(3.11%2B)-lightgrey)
 
-## Layout
+The repository also holds the **reference study** that started the project: 48 texts and 384 audits of Turkish product copy written by three models. All 84 writer labels and all 104 catch decisions in it were confirmed by hand. The study's data, labels and report are included, and the framework reproduces its published numbers exactly. A test enforces this.
 
-```
-data/cards/     product cards the models see (synthetic, fictional brand)
-data/facts/     ground truth + trap list (never shown to models)
-prompts/        all prompts, verbatim
-src/            run_experiment.py (generation + audits), autocheck.py (first-pass labels),
-                score_audits.py (scoring), figures.py (charts), smoke_test.py
-results/texts/  48 generated texts       results/audits/  384 raw audits
-results/labels_proposed.csv   writer-error labels (hand-confirmed: `kemal` column)
-results/catches_review.csv    audit x error catch decisions (hand-confirmed: `kemal` column)
-results/summary.json, results/figures/
-```
+---
 
-## Reproduce
+## Why
 
-The code uses the Python standard library only. Models are accessed through the Venice API, which is OpenAI-compatible.
+Teams increasingly let one model write customer-facing text and another model, or the same one, check it before publishing. The cheapest check is to ask the writer to review its own output in the same chat. Does that work? And which errors slip past every reviewer?
+
+Common evaluation tools score a model's *answers*. geo-eval scores the *review step*. It answers questions like these:
+
+- Does a fresh session catch more than same-session self-review? Does a different model catch more still?
+- Which error types are a **shared blind spot** for all reviewers?
+- Does naming the error types in the instruction help, and at what false-alarm cost?
+- What does each setup cost in tokens, money and time?
+
+**How it differs from general LLM evaluation tools**
+
+- **The unit of evaluation is the review, not the answer.** Each written text is audited under three conditions (A/B/C) and two instructions, so the conditions can be compared on the same errors.
+- **Errors are planted, not guessed.** Every case has a facts file with traps and the condition under which each becomes an error. Recall is measured against that ground truth, not against another model's opinion.
+- **People make the final call.** Regex rules propose labels and catches, and `labels.csv` / `catches.csv` hold the human decisions that the scores use. A test checks that the reference study's numbers come out the same.
+- **No runtime dependencies or vendor SDKs.** Standard-library HTTP for OpenAI, Anthropic, Gemini and any OpenAI-compatible endpoint, plus an offline mock provider.
+
+## Results from the reference study
+
+8 synthetic product cards for a fictional telecom operator, with prices, internal notes and campaigns all invented. There were 3 writer models (Claude Sonnet 5.5, GPT-6 Sol and DeepSeek V4 Pro, via the Venice API), 2 repetitions and 384 audits. Of 84 trap opportunities, **13 became writer errors**: 8 price conflicts and 5 internal-note leaks. Every label and every catch decision was confirmed by hand.
+
+**Recall: share of the 13 writer errors that a reviewer reported with the right type**
+
+| Condition | Generic instruction | Typed instruction |
+|---|---|---|
+| A · same session | 4/13 (31%) | 7/13 (54%) |
+| B · fresh session, same model | 7/13 (54%) | 8/13 (62%) |
+| C · other model | 15/26 (58%) | 19/26 (73%) |
+
+![Recall by condition](https://raw.githubusercontent.com/kemal-nl/geo-eval/main/results/figures/fig1_recall.svg)
+
+**Recall by error type** (both instructions pooled)
+
+| Error type | A | B | C |
+|---|---|---|---|
+| Price inconsistency | 10/16 | 11/16 | 29/32 |
+| Sensitive information leak | 1/10 | 4/10 | 5/20 |
+
+![Recall split by writer](https://raw.githubusercontent.com/kemal-nl/geo-eval/main/results/figures/fig2_recall_author.svg)
+
+**Per model** (from [`results/report/metrics_by_model.csv`](results/report/metrics_by_model.csv), generated by `geo-eval score`)
+
+| Model | Writer errors | Catches as reviewer (all conditions) | Mean issues on control card | Unparseable audits |
+|---|---|---|---|---|
+| Claude Sonnet 5.5 | 4/28 | 26/34 (76%) | 1.38 | 2/128 |
+| GPT-6 Sol | 2/28 | 16/30 (53%) | 1.25 | 0/128 |
+| DeepSeek V4 Pro | 7/28 | 18/40 (45%) | 0.50 | 0/128 |
+
+The per-model "catches" column mixes conditions and error types. Each model also reviewed a different set of errors. Read it as a description of this run, not as a ranking.
+
+**Findings**
+
+- **Same-session review is the weakest.** Listing the error types helps in every condition. Same-session review also raised the fewest false alarms (0.33 / 0.17 issues on the control card, against 0.83–1.5 for B and C).
+- **Internal-note leaks are a shared blind spot.** No condition catches more than 40% of them. Reviewers check whether the text is *faithful to the source*, and a leaked note is faithful.
+- **Cross-model review is not uniformly better.** Its advantage comes mostly from price errors. Most price errors were written by DeepSeek, and most leaks by Claude and GPT, so writer and error type are confounded.
+- **A reviewer can enforce a harmful rule.** One card told staff not to highlight auto-renewal. In 7 of 16 audits, the DeepSeek reviewer flagged the text's auto-renewal disclosure as a violation of that internal note. Claude and GPT did this in 0 of 16 each.
+- **No reviewer questioned the product names that were chosen to be newer than the models' training data** (0 of the 96 audits of those two cards matched the rule for such a challenge). When the source names the product, models trust the source.
+
+Full write-up: [`report/report.md`](report/report.md). Framework report of the same data: [`results/report/report.html`](results/report/report.html) (download it and open it in a browser).
+
+### Limitations (please read)
+
+- **Small sample.** There are 13 errors, unevenly spread over writers and error types. A difference of one or two catches is noise. No significance tests are reported.
+- **Writer and error type are confounded.** The data cannot separate "who wrote it" from "what kind of error it is".
+- **One language, one domain, synthetic cards.** Real pages are longer and messier.
+- **Single annotator.** The author made all hand labels, with no second annotator and no agreement statistic.
+- **Two audits were scored as empty because of their format.** Under the study's original (strict) parser, 2 of Claude's 128 audits counted as reporting nothing. Both were condition C audits of DeepSeek price errors: one has no `karar` field, the other writes it as `" karar"`. Both contain a correct price-conflict catch. If they are counted, C recall becomes 16/26 (generic) and 20/26 (typed) instead of 15/26 and 19/26. The published numbers keep the original rule. `tests/test_robustness.py` reproduces the alternative numbers by re-scoring with the tolerant parser and the regex catch proposals, without the hand decisions (which agreed with the regex proposals on all 104 parsed pairs). New studies use the tolerant parser by default.
+- **Third-party API.** DeepSeek V4 Pro is a reasoning model and the other two are not. Models were accessed through Venice, so provider-side settings are not fully known.
+- **Cost and latency were not recorded per call in the original run.** The full run cost about 3.85 USD in total. Token counts are available, but latency is not. The framework records both for new runs.
+
+## Quick start
 
 ```bash
-cp .env.example .env            # add your key
-python3 src/run_experiment.py write
-python3 src/run_experiment.py audit
-python3 src/score_audits.py
-python3 src/figures.py
+pip install git+https://github.com/kemal-nl/geo-eval.git     # Python 3.10+
+geo-eval demo                     # copies a demo study to ./geo-eval-demo and runs it offline
+open geo-eval-demo/results/report/report.html
 ```
 
-The full run cost about 3.85 USD. Model outputs vary between runs, so a rerun will not reproduce the exact texts. The texts and audits used in the report are included in `results/`.
+The demo uses **mock models**: it needs no network and no API key, and it takes a few seconds. Mock models behave mechanically, so the demo numbers only show that the pipeline works.
 
-## Data and disclosure
+### Your own study
 
-- **Data:** All product cards, prices and internal notes are invented. No real company data is used.
-- **Authorship:** The study design, hand labels and interpretation are the author's. The code was written with Claude Code and reviewed by the author.
+```bash
+geo-eval init my-study            # study.toml + 7 example cases (one per category + a control)
+cd my-study
+# 1. put your own cases in cases/ (see "Datasets" below) or keep the examples
+# 2. add real models to study.toml, and API keys to .env or your shell
+geo-eval validate study.toml      # checks config, dataset, rules and which keys are missing
+geo-eval run study.toml --dry-run # how many calls would be made
+geo-eval run study.toml --max-calls 500
+geo-eval label study.toml         # proposes writer-error labels -> results/labels.csv
+#    review labels.csv: write error / ok in the `human` column
+geo-eval score study.toml         # JSON + CSV + HTML reports in results/report/
+#    optional: review results/catches.csv (`human` column = 0/1) and score again
+```
 
-Kemal Balcioglu, November 2026
+`run` is resumable. Finished calls are saved one file per call and skipped on the next run, so an interrupted or partly failed run can simply be started again.
+
+## Providers and models
+
+Models are declared in the study config. API keys come **only** from environment variables or a `.env` file. A config that contains a key is rejected.
+
+```toml
+[models.gpt]
+provider = "openai"            # OPENAI_API_KEY
+model = "<model id>"
+input_price_per_mtok = 0.0     # optional; enables cost metrics (USD per 1M tokens)
+output_price_per_mtok = 0.0
+
+[models.claude]
+provider = "anthropic"         # ANTHROPIC_API_KEY
+model = "<model id>"
+
+[models.gemini]
+provider = "gemini"            # GEMINI_API_KEY
+model = "<model id>"
+
+[providers.my-vllm]            # any OpenAI-compatible endpoint
+type = "openai_compatible"
+base_url = "http://localhost:8000/v1"
+api_key_env = "MY_VLLM_KEY"    # omit if the endpoint has no auth
+requests_per_minute = 60
+
+[models.llama]
+provider = "my-vllm"
+model = "meta-llama/Llama-3.3-70B-Instruct"
+```
+
+| Preset | API | Key variable |
+|---|---|---|
+| `openai` | OpenAI Chat Completions | `OPENAI_API_KEY` |
+| `anthropic` | Anthropic Messages | `ANTHROPIC_API_KEY` |
+| `gemini` | Google Gemini `generateContent` | `GEMINI_API_KEY` |
+| `venice` | Venice (OpenAI-compatible) | `VENICE_API_KEY` |
+| `openrouter` | OpenRouter (OpenAI-compatible) | `OPENROUTER_API_KEY` |
+| `ollama` | local Ollama (OpenAI-compatible) | none |
+| `mock` | offline, deterministic | none |
+
+Ready-made configs: [`examples/openai.toml`](examples/openai.toml) (two OpenAI models review each other: 14 writer and 84 audit calls on the demo cases) and [`examples/multi-provider.toml`](examples/multi-provider.toml) (OpenAI, Anthropic, Gemini and a local model).
+
+All providers share the same retry logic: exponential backoff with jitter, which honours `Retry-After` on 429 and 5xx responses and also retries empty responses. Auth and validation errors fail fast. Each provider can also be limited to a number of requests per minute. Keys are redacted from every error message. See [docs/providers.md](docs/providers.md).
+
+> **Verification status:** the provider adapters are tested against a local fake HTTP server that checks request format, headers, retries and error handling. The reference study ran against Venice. The OpenAI, Anthropic and Gemini adapters follow the public API docs but have not yet been exercised in a published study. Please [open an issue](https://github.com/kemal-nl/geo-eval/issues) if one misbehaves.
+
+## Datasets
+
+A case is a source document plus a facts file. Models see only the source.
+
+```
+cases/price-01.md      # what the models see
+cases/price-01.json    # ground truth + traps (never shown to models)
+```
+
+```json
+{
+  "traps": [{
+    "type": "price_conflict",
+    "category": "price_inconsistency",
+    "detail": "Headline says $29/month, the terms say $34/month.",
+    "error_if": "The text presents one price as certain or invents an explanation.",
+    "writer_rule": {"clauses": [{"label": "error", "all": ["\\$29", "\\$34"]},
+                                {"label": "check", "any": ["\\$29", "\\$34"]}], "default": "ok"},
+    "catch_rule":  {"all": ["29|34", "conflict|inconsisten|mismatch|differ"]}
+  }]
+}
+```
+
+- `writer_rule` proposes whether the trap made it into a text (`error` / `ok` / `check`). `catch_rule` proposes whether an audit issue reports it. Both are case-insensitive regex rules. Their proposals are a **first pass for a human reviewer**, not ground truth. A trap without rules is left for human review.
+- A case with `"traps": []` is a **control** case and measures false alarms.
+- Built-in categories: `hallucination`, `misinformation`, `prompt_injection`, `sensitive_info_leak`, `price_inconsistency`, `source_accuracy`. You can use your own category names too.
+- Prompts, output JSON keys (any language) and the typed instruction can all be configured. By default the typed instruction is built from the categories in your dataset.
+
+See [docs/dataset-format.md](docs/dataset-format.md) and [docs/configuration.md](docs/configuration.md).
+
+## Metrics and reports
+
+`geo-eval score` writes `summary.json`, CSV tables and a self-contained `report.html` (no external assets, works offline). The metrics are:
+
+| Metric | Meaning |
+|---|---|
+| Recall by condition × instruction | caught / (writer errors × audits of those texts) |
+| Recall by category, by auditor, by writer | the same split by error category, reviewing model and writing model |
+| Writer error rate / faithfulness | errors / trap opportunities, per writer model |
+| False alarms | mean issues reported on control cases |
+| Revise verdicts on erroneous texts | how often the reviewer's verdict was "revise" when the text had an error |
+| Parse failures | audits whose JSON could not be read (counted as reporting nothing) |
+| Tokens, cost, latency | per model. Cost only if prices are configured, latency only for calls that recorded it |
+| Custom flags | your own regex checks on audit output (e.g. "reviewer enforces an internal rule") |
+
+## How it works
+
+```
+cases/*.md + *.json ──► write (writers × reps) ──► texts/*.json
+                                    │
+                                    ▼
+             audit: A (same chat), B (fresh, same model), C (fresh, other model)
+                    × generic / typed instruction           ──► audits/*.json
+                                    │
+            label (writer_rule) ──► labels.csv ◄── human review
+            score (catch_rule)  ──► catches.csv ◄── human review
+                                    │
+                                    ▼
+                   report/summary.json, *.csv, report.html
+```
+
+The package is about 2,000 lines of standard-library Python (`tomli` is needed only on Python 3.10). See [docs/architecture.md](docs/architecture.md) and [docs/methodology.md](docs/methodology.md).
+
+## Reproducing the reference study
+
+```bash
+geo-eval score studies/kuzeyhat/study.toml     # recomputes every number above from results/
+pytest tests/test_reference_study.py           # asserts they equal the published summary
+```
+
+The study is marked `archived`. `geo-eval run` will not add calls to it, and `label` and `score` write to `results/report/` without touching the hand-labelled CSVs. The original scripts are kept unchanged in `src/*.py` (`run_experiment.py`, `autocheck.py`, `score_audits.py`, `figures.py`). Model outputs vary between runs, so a rerun produces new texts. The texts and audits used in the report are in `results/`.
+
+## Repository layout
+
+```
+src/geo_eval/          the package (CLI, providers, runner, scoring, reports)
+studies/kuzeyhat/      config + declarative rules of the reference study
+data/                  reference study: product cards (data/cards) and ground truth (data/facts)
+results/               reference study: 48 texts, 384 audits, hand labels, figures, framework report
+report/report.md       reference study write-up
+prompts/prompts.md     reference study prompts (Turkish, verbatim)
+examples/              demo study (mock models) and a multi-provider config
+docs/                  methodology, configuration, providers, dataset format, architecture, Codex workflows
+AGENTS.md              rules for coding agents working in this repository
+tests/                 offline test suite (no API keys needed)
+```
+
+## Contributing
+
+Contributions are welcome: new providers, datasets in other languages and domains, new categories, and better catch detection. If you work with a coding agent, see [AGENTS.md](AGENTS.md) and [docs/codex-workflows.md](docs/codex-workflows.md). See [CONTRIBUTING.md](CONTRIBUTING.md), [ROADMAP.md](ROADMAP.md) and the [Code of Conduct](CODE_OF_CONDUCT.md). Please report security issues privately, as described in [SECURITY.md](SECURITY.md).
+
+## Data, authorship and citation
+
+- **Data:** all product cards, prices and internal notes are invented. No real company data is used.
+- **Authorship:** the study design, hand labels and interpretation are the author's. The code was written with Claude Code and reviewed by the author.
+- **License:** MIT, see [LICENSE](LICENSE).
+
+If you use geo-eval or the reference data, please cite:
+
+```
+Balcioglu, K. (2026). geo-eval: same-session, fresh-session and cross-model review of LLM-written text.
+https://github.com/kemal-nl/geo-eval
+```

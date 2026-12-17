@@ -1,0 +1,48 @@
+# Demo cases with real models from several providers.
+# Keys: OPENAI_API_KEY, ANTHROPIC_API_KEY, GEMINI_API_KEY (shell or .env). Never put keys in this file.
+# Fill in the model ids you have access to. Prices are optional (USD per 1M tokens) and enable cost metrics.
+
+[study]
+name = "demo-multi-provider"
+description = "Demo cases reviewed by models from OpenAI, Anthropic, Google and a local endpoint."
+
+[dataset]
+sources = "demo/cases"
+
+[outputs]
+dir = "results-multi-provider"
+
+[models.gpt]
+provider = "openai"
+model = "<openai model id>"
+# supports_temperature = false     # for reasoning models that reject temperature
+# input_price_per_mtok = 0.0
+# output_price_per_mtok = 0.0
+
+[models.claude]
+provider = "anthropic"
+model = "<anthropic model id>"
+
+[models.gemini]
+provider = "gemini"
+model = "<gemini model id>"
+
+# A local OpenAI-compatible server (Ollama, vLLM, LM Studio...). Remove it if you don't run one.
+[providers.local]
+type = "openai_compatible"
+base_url = "http://localhost:11434/v1"
+requests_per_minute = 30
+
+[models.local]
+provider = "local"
+model = "llama3.1"
+
+[experiment]
+writers = ["gpt", "claude", "gemini"]
+auditors = ["gpt", "claude", "gemini", "local"]
+reps = 2
+workers = 4
+
+[prompts.vars]
+organization = "Larkspur Home, an online home-electronics store"
+date = "1 December 2026"

@@ -1,8 +1,30 @@
+# secrets: never commit real keys
 .env
+.env.*
+!.env.example
+
+# Python / tooling
 __pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 .DS_Store
+
+# local demo output (`geo-eval demo` default directory)
+geo-eval-demo/
+examples/demo/results/
+examples/results-*/
+
 # private working notes (not for publication)
 plan.md
 pilot-summary.md
 results/ilk-sonuclar.md
 report/yorum-kemal.md
+.playwright-mcp/

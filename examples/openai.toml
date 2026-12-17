@@ -1,0 +1,51 @@
+# The demo cases with OpenAI models only.
+#
+# Two OpenAI models write, and both review. Condition C ("another model") then
+# means the other OpenAI model, so you can compare self-review with review by a
+# second model without leaving one provider.
+#
+# Key: OPENAI_API_KEY (shell or .env). Never put keys in this file.
+# Replace the model ids with ones your account can use, and fill in the prices
+# (USD per 1M tokens) to get cost metrics in the report.
+#
+#   geo-eval validate examples/openai.toml
+#   geo-eval run examples/openai.toml --dry-run      # 14 writer calls, 84 audit calls
+#   geo-eval run examples/openai.toml --max-calls 100
+
+[study]
+name = "demo-openai"
+description = "Demo cases written and reviewed by two OpenAI models."
+
+[dataset]
+sources = "demo/cases"
+
+[outputs]
+dir = "results-openai"
+
+[models.large]
+provider = "openai"
+model = "<larger openai model id>"
+# supports_temperature = false     # set this for reasoning models that reject temperature
+# input_price_per_mtok = 0.0
+# output_price_per_mtok = 0.0
+
+[models.small]
+provider = "openai"
+model = "<smaller openai model id>"
+# supports_temperature = false
+# input_price_per_mtok = 0.0
+# output_price_per_mtok = 0.0
+
+[experiment]
+writers = ["large", "small"]
+conditions = ["A", "B", "C"]
+instructions = ["generic", "typed"]
+reps = 1
+workers = 4
+
+[providers.openai]
+requests_per_minute = 60
+
+[prompts.vars]
+organization = "Larkspur Home, an online home-electronics store"
+date = "1 December 2026"
