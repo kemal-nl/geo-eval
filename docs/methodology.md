@@ -43,6 +43,8 @@ Condition C has more opportunities than A and B: each text gets one A audit and 
 - **Confounding.** Different writers make different errors, so a reviewer's recall depends on what it was given to review. Look at `recall_by_category` and `recall_by_author` before attributing a difference to the reviewer.
 - **Prompt sensitivity.** All prompts are in the config, and the exact messages are stored in every new text and audit file, so they can be audited. (Audit files of the reference study predate this and store only the output.)
 - **Format failures.** An audit whose JSON cannot be read counts as reporting nothing. The default `lenient` parser accepts any JSON object with a list under the issues key. `strict` reproduces the reference study's original rule. Report parse failures alongside recall.
+- **Parse failures and false alarms.** An unreadable audit also counts as 0 issues in the control-case false-alarm mean, so a model that often breaks the format can look more precise than it is. Check `parse_failures` per model before comparing false alarms.
+- **Human decisions are keyed by file name.** `labels.csv` and `catches.csv` match rows by text and audit id. If you delete results and run again into the same directory, move those two files aside first, or old decisions will be applied to new texts. `run` warns about this when it finds stale results.
 - **Provider settings.** Hosted APIs may add system prompts, safety layers or silent model updates. Record the date, the provider and the model id. geo-eval stores the provider, model and timestamp in every result file.
 
 ## Lessons from the reference study's pilot

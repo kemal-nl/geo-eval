@@ -21,7 +21,8 @@ Run `geo-eval providers` to see the presets and whether each key variable is set
 
 ## Reliability
 
-- **Retries.** HTTP 408/409/425/429 and all 5xx responses, network errors, timeouts, invalid JSON and empty responses are retried up to `max_retries` times. Waits follow exponential backoff (`backoff_base × 2^attempt`, capped at `backoff_max`, plus 0–10% jitter). A `Retry-After` header (seconds or HTTP date) is honoured when present.
+- **Retries.** HTTP 408/409/425/429 and all 5xx responses, network errors, timeouts, invalid JSON and empty responses are retried up to `max_retries` times. Waits follow exponential backoff (`backoff_base × 2^attempt`, capped at `backoff_max`, plus 0–10% jitter). A `Retry-After` header (seconds or HTTP date) is honoured when present, up to `backoff_max`, so one server asking for an hour cannot stall every worker. Connections dropped while reading the response are retried too.
+- **Truncated or blocked output is not retried.** An empty reply whose finish reason is the token limit, a content filter or a blocked prompt (OpenAI `finish_reason` `length`/`content_filter`, Anthropic `stop_reason` `max_tokens`/`refusal`, Gemini `finishReason` such as `MAX_TOKENS`/`SAFETY` or a `blockReason`) fails at once, because the same request would fail, and be billed, the same way. Reasoning models that spend the budget on thinking show up here: raise `writer_max_tokens` / `audit_max_tokens`.
 - **Fail fast.** Other HTTP errors, such as 400, 401, 403 and 404, are not retried. The error message includes the first 300 characters of the response body, with keys redacted.
 - **No redirects.** Redirects are refused, because following them would send the API key to another URL. Point `base_url` at the final endpoint.
 - **Latency** is the wall-clock time of the successful attempt. It excludes failed attempts and backoff waits.

@@ -1,8 +1,10 @@
 """Provider base class: HTTP, retries with backoff, rate limiting, errors."""
 from __future__ import annotations
 
+import http.client
 import json
 import logging
+import math
 import random
 import threading
 import time
@@ -38,7 +40,8 @@ def parse_retry_after(value: str | None) -> float | None:
     if not value:
         return None
     try:
-        return max(0.0, float(value))
+        v = float(value)
+        return max(0.0, v) if math.isfinite(v) else None
     except ValueError:
         pass
     try:
@@ -104,9 +107,9 @@ def post_json(url: str, headers: dict[str, str], body: dict[str, Any], timeout: 
         if e.code in RETRYABLE_STATUS or e.code >= 500:
             raise RetryableError(msg, parse_retry_after(e.headers.get("Retry-After") if e.headers else None)) from None
         raise ProviderError(msg) from None
-    except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+    except (OSError, http.client.HTTPException) as e:  # URLError, timeouts, resets, TLS errors, IncompleteRead
         raise RetryableError(f"network error calling {url.split('?')[0]}: {_short(str(e))}") from None
-    except json.JSONDecodeError as e:
+    except (json.JSONDecodeError, UnicodeDecodeError) as e:
         raise RetryableError(f"invalid JSON from {url.split('?')[0]}: {e}") from None
 
 
@@ -160,8 +163,10 @@ class Provider:
                 last = e
                 if attempt == self.max_retries:
                     break
-                delay = e.retry_after if e.retry_after is not None else min(
-                    self.backoff_max, self.backoff_base * 2 ** attempt)
+                # Retry-After is honoured, but never beyond backoff_max: a server asking for an hour
+                # (or sending garbage) must not stall every worker thread.
+                delay = min(self.backoff_max, e.retry_after if e.retry_after is not None
+                            else self.backoff_base * 2 ** attempt)
                 delay += random.uniform(0, delay * 0.1)
                 log.warning("%s/%s: %s (retry %d/%d in %.1fs)", self.name, model, redact(str(e)), attempt + 1,
                             self.max_retries, delay)

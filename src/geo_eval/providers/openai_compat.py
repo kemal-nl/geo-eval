@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from typing import Any
 
-from geo_eval.providers.base import Completion, Provider, RetryableError, _short, deep_merge, post_json
+from geo_eval.providers.base import Completion, Provider, ProviderError, RetryableError, _short, deep_merge, post_json
 
 
 class OpenAICompatibleProvider(Provider):
@@ -26,8 +26,13 @@ class OpenAICompatibleProvider(Provider):
             headers["Authorization"] = f"Bearer {key}"
         d = post_json(f"{self.base_url()}/chat/completions", headers, body, self.timeout)
         try:
-            text = d["choices"][0]["message"].get("content") or ""
+            choice = d["choices"][0]
+            text = choice["message"].get("content") or ""
         except (KeyError, IndexError, TypeError):
             raise RetryableError(f"{self.name}/{model}: unexpected response shape: {_short(str(d), 200)}") from None
+        if not text.strip() and choice.get("finish_reason") in ("length", "content_filter"):
+            # retrying the same request would fail (and be billed) the same way
+            raise ProviderError(f"{self.name}/{model}: empty response (finish_reason={choice['finish_reason']}); "
+                                f"for 'length' raise writer_max_tokens / audit_max_tokens")
         u = d.get("usage") or {}
         return Completion(text, dict(u))

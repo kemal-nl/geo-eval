@@ -206,3 +206,65 @@ def test_unexpected_response_is_redacted_before_truncation(api):
     with pytest.raises(ProviderError) as e:
         make("openai", api.url, max_retries=1).complete("m", MSGS, 0, 10)
     assert "sk-test" not in str(e.value)
+
+
+# ---- hardening (v1.0.0 review) --------------------------------------------------------
+
+def test_retry_after_is_capped_by_backoff_max(api):
+    slept = []
+    api.reply(429, {"error": "come back tomorrow"}, {"Retry-After": "86400"})
+    api.reply(200, {"choices": [{"message": {"content": "ok"}}]})
+    p = make("openai", api.url, backoff_max=30)
+    p._sleep = slept.append
+    assert p.complete("m", MSGS, 0, 10).text == "ok"
+    assert 30 <= slept[0] <= 33  # cap plus at most 10% jitter
+
+
+@pytest.mark.parametrize("value", ["inf", "nan", "-inf"])
+def test_retry_after_non_finite_is_ignored(value):
+    from geo_eval.providers.base import parse_retry_after
+    assert parse_retry_after(value) is None
+
+
+@pytest.mark.parametrize("name,payload", [
+    ("openai", {"choices": [{"message": {"content": ""}, "finish_reason": "length"}]}),
+    ("openai", {"choices": [{"message": {"content": None}, "finish_reason": "content_filter"}]}),
+    ("anthropic", {"content": [], "stop_reason": "max_tokens"}),
+    ("gemini", {"candidates": [{"content": {"parts": [{"text": "x", "thought": True}]},
+                                "finishReason": "MAX_TOKENS"}]}),
+    ("gemini", {"candidates": [{"finishReason": "SAFETY"}]}),
+    ("gemini", {"promptFeedback": {"blockReason": "SAFETY"}}),
+])
+def test_truncated_or_blocked_empty_response_is_not_retried(api, name, payload):
+    api.reply(200, payload)
+    with pytest.raises(ProviderError, match="empty response|blocked"):
+        make(name, api.url, max_retries=3).complete("m", MSGS, 0, 10)
+    assert len(api.requests) == 1  # one billed call, not max_retries + 1
+
+
+def test_connection_dropped_mid_body_is_retried(monkeypatch):
+    import http.client
+
+    from geo_eval.providers import base
+    calls = []
+
+    class Opener:
+        def open(self, req, timeout):
+            calls.append(1)
+            if len(calls) == 1:
+                raise http.client.IncompleteRead(b"{")
+
+            class R:
+                def __enter__(self):
+                    return self
+
+                def __exit__(self, *a):
+                    return False
+
+                def read(self):
+                    return json.dumps({"choices": [{"message": {"content": "ok"}}]}).encode()
+            return R()
+
+    monkeypatch.setattr(base, "_OPENER", Opener())
+    assert make("openai", "http://127.0.0.1:9").complete("m", MSGS, 0, 10).text == "ok"
+    assert len(calls) == 2

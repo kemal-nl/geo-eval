@@ -86,7 +86,9 @@ def cmd_run(args) -> int:
     stale = runner.stale_outputs()
     if stale and not args.force:
         print(f"{len(stale)} existing results do not match the current config, e.g.\n  " + "\n  ".join(stale[:5])
-              + "\nResuming would mix them with new results. Use a new [outputs].dir, delete them, or pass --force.",
+              + "\nResuming would mix them with new results. Use a new [outputs].dir, delete them, or pass --force."
+              + "\nIf you delete them, move labels.csv and catches.csv aside too: their human decisions are keyed"
+              + " by file name and would be applied to the new texts and audits.",
               file=sys.stderr)
         return 2
     if args.max_calls is not None:
@@ -149,6 +151,12 @@ def cmd_label(args) -> int:
 
 
 def cmd_score(args) -> int:
+    formats = [f.strip() for f in args.format.split(",") if f.strip()]
+    bad = [f for f in formats if f not in FORMATS]
+    if bad or not formats:
+        print(f"unknown report format(s) {', '.join(bad) or '(none)'}; choose from {', '.join(FORMATS)}",
+              file=sys.stderr)
+        return 2
     study, ds = _load(args.config)
     summary = score(study, ds)
     if not summary["counts"]["texts"]:
@@ -164,7 +172,6 @@ def cmd_score(args) -> int:
         rows = ann.keep_unmatched(rows, old, ("audit_id", "trap"))
     if rows:
         ann.write_rows(target, rows, ann.CATCH_FIELDS)
-    formats = [f.strip() for f in args.format.split(",") if f.strip()]
     out = pathlib.Path(args.out).resolve() if args.out else study.report_dir
     written = write_reports(summary, out, formats, study.description)
     c = summary["counts"]
@@ -253,7 +260,9 @@ def build_parser() -> argparse.ArgumentParser:
     s.add_argument("--dry-run", action="store_true", help="show how many calls would be made; call nothing")
     s.add_argument("--workers", type=int, help="parallel requests (default: config)")
     s.add_argument("--max-calls", type=int, help="refuse to start if more calls than this are planned")
-    s.add_argument("--force", action="store_true", help="allow running an archived study")
+    s.add_argument("--force", action="store_true",
+                   help="run an archived study, or resume although existing results no longer match "
+                        "the config (old and new results are then mixed)")
     s.set_defaults(func=cmd_run)
 
     s = sub.add_parser("label", help="propose writer-error labels for human review")

@@ -32,7 +32,7 @@ requests_per_minute = 60          # client-side rate limit (default: none)
 timeout = 300                     # seconds per request
 max_retries = 5                   # retries for 408/409/425/429/5xx, network errors, empty responses
 backoff_base = 5.0                # seconds; doubles each retry, capped at backoff_max
-backoff_max = 120.0
+backoff_max = 120.0                # also the longest Retry-After that is honoured
 
 [models.<alias>]                  # alias: letters, digits, . _ - (used in file names)
 provider = "openai"               # preset name or a [providers.<name>] table

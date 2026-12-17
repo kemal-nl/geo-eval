@@ -25,7 +25,7 @@ CATCH_FIELDS = ["audit_id", "trap", "category", "auto_caught", "evidence", "huma
 def read_rows(path: pathlib.Path) -> list[dict[str, str]]:
     if not path.is_file():
         return []
-    with path.open(newline="", encoding="utf-8") as f:
+    with path.open(newline="", encoding="utf-8-sig") as f:  # -sig: Excel adds a BOM
         return list(csv.DictReader(f))
 
 
@@ -58,7 +58,9 @@ def keep_unmatched(new_rows: list[dict[str, Any]], old_rows: list[dict[str, str]
     kept = []
     for r in old_rows:
         if (r.get(key[0]), r.get(key[1])) not in seen and human_value(r):
-            note = ((r.get("note") or "") + " [not in current run]").strip()
+            note = (r.get("note") or "").strip()
+            if "[not in current run]" not in note:
+                note = (note + " [not in current run]").strip()
             kept.append({**r, "human": human_value(r), "note": note})
     return new_rows + kept
 

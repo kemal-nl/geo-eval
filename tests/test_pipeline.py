@@ -117,3 +117,33 @@ def test_providers_command(capsys):
     out = capsys.readouterr().out
     for name in ("openai", "anthropic", "gemini", "venice", "openrouter", "ollama", "mock"):
         assert name in out
+
+
+def test_excel_bom_in_review_csv_and_dotenv(study, tmp_path, monkeypatch):
+    """Excel's "CSV UTF-8" and Notepad add a BOM; it must not break human review or key loading."""
+    from geo_eval import annotations as ann
+    from geo_eval.keys import load_dotenv
+    p = tmp_path / "labels.csv"
+    p.write_text("﻿text_id,trap,human\nt1,price,error\n", encoding="utf-8")
+    assert ann.read_rows(p)[0]["text_id"] == "t1"
+    env = tmp_path / ".env"
+    env.write_text("﻿GEO_EVAL_BOM_TEST=abc\n", encoding="utf-8")
+    monkeypatch.delenv("GEO_EVAL_BOM_TEST", raising=False)
+    load_dotenv(env)
+    import os
+    assert os.environ.get("GEO_EVAL_BOM_TEST") == "abc"
+    monkeypatch.delenv("GEO_EVAL_BOM_TEST", raising=False)
+
+
+def test_unknown_report_format_fails_before_writing(study, capsys):
+    assert main(["score", str(study), "--format", "json,pdf"]) == 2
+    assert "pdf" in capsys.readouterr().err
+    assert not (study.parent / "results" / "catches.csv").exists()
+
+
+def test_unmatched_note_is_not_repeated():
+    from geo_eval import annotations as ann
+    old = [{"text_id": "gone", "trap": "t", "human": "error", "note": "checked"}]
+    once = ann.keep_unmatched([], old, ("text_id", "trap"))
+    twice = ann.keep_unmatched([], once, ("text_id", "trap"))
+    assert twice[0]["note"] == "checked [not in current run]"

@@ -21,7 +21,7 @@ def load_dotenv(path: pathlib.Path) -> list[str]:
     if not path.is_file():
         return []
     loaded = []
-    for line in path.read_text(encoding="utf-8").splitlines():
+    for line in path.read_text(encoding="utf-8-sig").splitlines():
         line = line.strip()
         if not line or line.startswith("#") or "=" not in line:
             continue
